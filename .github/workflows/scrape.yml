@@ -64,7 +64,7 @@ jobs:
       matrix:
         include:
           - id: forever
-            name: WoW: Forever
+            name: "WoW: Forever"
             # 24,409 items; a full pass fits in one run.
             item_budget: "9000"
             npc_budget: "3000"
@@ -78,7 +78,7 @@ jobs:
             item_budget: "9000"
             npc_budget: "3000"
           - id: retail
-            name: Retail / Midnight
+            name: "Retail / Midnight"
             # 180,449 items: the slowest by far, so it gets the largest slice.
             item_budget: "12000"
             npc_budget: "4000"
