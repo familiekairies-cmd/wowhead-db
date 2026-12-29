@@ -28,13 +28,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      LOG_LEVEL: warn
+      # info, so a failed token mint is visible instead of silent.
+      LOG_LEVEL: info
       WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
+      MINT_DEADLINE_MS: "90000"
+      MINT_COOKIE_WAIT_MS: "40000"
       MINT_FAILURE_BACKOFF_MS: "60000"
-      WOWHEAD_WORKER_URL: ${{ inputs.via_relay && secrets.WOWHEAD_WORKER_URL || '' }}
-      WOWHEAD_WORKER_KEY: ${{ inputs.via_relay && secrets.WOWHEAD_WORKER_KEY || '' }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: restore the WAF token
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.wowhead-token
+          key: waf-token-${{ github.run_id }}
+          restore-keys: |
+            waf-token-
 
       - uses: actions/setup-node@v4
         with:
@@ -54,4 +63,14 @@ jobs:
 
       - name: probe through the relay
         if: ${{ inputs.via_relay }}
+        env:
+          WOWHEAD_WORKER_URL: ${{ secrets.WOWHEAD_WORKER_URL }}
+          WOWHEAD_WORKER_KEY: ${{ secrets.WOWHEAD_WORKER_KEY }}
         run: node scripts/probe-ip.mjs "${{ inputs.pages }}"
+
+      - name: save the WAF token
+        if: ${{ always() }}
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.wowhead-token
+          key: waf-token-${{ github.run_id }}
