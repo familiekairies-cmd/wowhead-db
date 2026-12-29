@@ -51,6 +51,8 @@ jobs:
           cache: npm
 
       - run: npm ci
+      # The scripts import from dist/, which npm ci does not produce.
+      - run: npm run build
 
       - name: report the egress IP Wowhead will see
         run: |
