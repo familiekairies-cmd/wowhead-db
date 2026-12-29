@@ -48,11 +48,25 @@ jobs:
       NPC_PAGE_BUDGET: ${{ inputs.npc_budget }}
       CRAWL_DEADLINE_MIN: "220"
       WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
-      MINT_FAILURE_BACKOFF_MS: "120000"
+      # A datacenter IP gets a slower, stricter WAF challenge than a home line.
+      MINT_DEADLINE_MS: "90000"
+      MINT_COOKIE_WAIT_MS: "40000"
+      MINT_FAILURE_BACKOFF_MS: "60000"
       LOG_LEVEL: warn
 
     steps:
       - uses: actions/checkout@v4
+
+      # The token is good for ~72h and is not bound to the IP that minted it, so
+      # one mint every few days is enough — instead of one per run, on a runner
+      # where headless Chrome is least likely to solve the challenge.
+      - name: restore the WAF token
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.wowhead-token
+          key: waf-token-${{ github.run_id }}
+          restore-keys: |
+            waf-token-
 
       - uses: actions/setup-node@v4
         with:
@@ -114,6 +128,13 @@ jobs:
           else
             echo "no changes"
           fi
+
+      - name: save the WAF token
+        if: ${{ always() }}
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.wowhead-token
+          key: waf-token-${{ github.run_id }}
 
       - name: keep the run's stats
         if: ${{ always() }}

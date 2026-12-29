@@ -235,6 +235,12 @@ export async function mintWithBrowser(chrome: string, url: string, opts: MintOpt
       '--no-sandbox',
       '--disable-gpu',
       '--disable-dev-shm-usage',
+      // Without this, navigator.webdriver is true and the AWS WAF challenge
+      // answers a headless browser with a page that never sets the cookie —
+      // which is how a mint on a CI runner used to come back empty.
+      '--disable-blink-features=AutomationControlled',
+      '--window-size=1920,1080',
+      '--lang=en-US',
       `--user-data-dir=${profile}`,
       'about:blank',
     ],
@@ -291,14 +297,22 @@ export async function mintWithBrowser(chrome: string, url: string, opts: MintOpt
     // Poll for the cookie rather than sleeping a fixed window: the challenge
     // usually lands in 1-3s, and waiting the full timeout on every mint is dead
     // time on the request that triggered it.
+    //
+    // A first load can come back challenged-but-cookieless on a datacenter IP;
+    // reloading once at the halfway mark is what turns those into tokens.
     const deadline = Date.now() + opts.cookieWaitMs;
     let token: string | undefined;
+    let reloaded = false;
     while (Date.now() < deadline) {
       const cookies = await call('Network.getAllCookies');
       token = (cookies?.result?.cookies ?? []).find(
         (c: { name: string; value: string }) => c.name === 'aws-waf-token',
       )?.value as string | undefined;
       if (token) break;
+      if (!reloaded && Date.now() > deadline - opts.cookieWaitMs / 2) {
+        reloaded = true;
+        await call('Page.reload', { ignoreCache: true });
+      }
       await sleep(400);
     }
 
