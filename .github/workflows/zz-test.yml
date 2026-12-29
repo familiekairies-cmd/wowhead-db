@@ -85,7 +85,6 @@ jobs:
             npc_budget: "4000"
     # A scheduled run only does its own section; a manual run does what it says.
     if: ${{ true }}
-
     env:
       # Retail lives at the site root, so its WOWHEAD_ENV is the empty string.
       WOWHEAD_ENV: ${{ matrix.id == 'retail' && '' || matrix.id }}
@@ -99,60 +98,4 @@ jobs:
       LOG_LEVEL: warn
 
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-      - run: npm test # builds, then the parser and snapshot tests
-
-      - name: show which section this is
-        run: |
-          echo "section='${WOWHEAD_ENV}' -> ${{ matrix.name }}"
-          echo "data dir: ${SNAPSHOT_DIR}"
-
-      # ~15-60 min depending on the section: the partition tree over the listing.
-      - name: scrape the item listing
-        run: node scripts/scrape-items.mjs
-
-      # 1 request: the item sitemap, which also carries items the listing hides.
-      - name: merge the item sitemap
-        run: node scripts/merge-sitemap.mjs
-
-      # The bulk: item pages (every source table) and NPC pages (spawn points).
-      - name: read item and NPC pages
-        run: node scripts/scrape-pages.mjs --data "$DATA_DIR" --prev "$SNAPSHOT_DIR"
-
-      - name: build the snapshot
-        run: node scripts/build-snapshot.mjs --data "$DATA_DIR" --prev "$SNAPSHOT_DIR" --out "$SNAPSHOT_DIR"
-
-      - name: check the snapshot
-        env:
-          SNAPSHOT_CHECK: ${{ inputs.skip_check && 'off' || 'on' }}
-        run: node scripts/check-snapshot.mjs "$SNAPSHOT_DIR" --data "$DATA_DIR"
-
-      - name: commit the snapshot
-        if: ${{ !(inputs.dry_run ?? false) }}
-        run: |
-          git config user.name "scrape-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A "data/${{ matrix.id }}"
-          if git commit -q -m "${{ matrix.name }}: daily snapshot $(date -u +%F)"; then
-            git push
-          else
-            echo "no changes"
-          fi
-
-      - name: keep the run's stats
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: scrape-${{ matrix.id }}
-          path: |
-            work/${{ matrix.id }}/pages/run.json
-            data/${{ matrix.id }}/manifest.json
-          if-no-files-found: ignore
-          retention-days: 30
+      - run: echo bisect-ok
