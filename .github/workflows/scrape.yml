@@ -48,15 +48,16 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: scrape-${{ matrix.id }}
-  cancel-in-progress: false
-
 jobs:
   scrape:
     name: ${{ matrix.name }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    # Two runs of one section must not overlap: they would fight over the same
+    # snapshot folder. Different sections stay independent.
+    concurrency:
+      group: scrape-${{ matrix.id }}
+      cancel-in-progress: false
     strategy:
       # One section failing must not cancel the other three.
       fail-fast: false
