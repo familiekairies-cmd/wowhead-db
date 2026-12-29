@@ -1,0 +1,28 @@
+{
+  "name": "wow-forever-scraper",
+  "version": "1.0.0",
+  "description": "Scrapes the Wowhead WoW: Forever database (items, every source table, NPC spawns) through a Cloudflare relay",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uposum/wow-forever-scraper.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "tsc && node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "pino": "^9.6.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
