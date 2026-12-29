@@ -53,8 +53,8 @@ jobs:
     uses: ./.github/workflows/scrape-one.yml
     with:
       section: forever
-      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '9000' }}
-      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '3000' }}
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '60000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '30000' }}
       dry_run: ${{ inputs.dry_run == true }}
       skip_check: ${{ inputs.skip_check == true }}
     secrets: inherit
@@ -64,8 +64,8 @@ jobs:
     uses: ./.github/workflows/scrape-one.yml
     with:
       section: classic
-      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '9000' }}
-      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '3000' }}
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '60000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '30000' }}
       dry_run: ${{ inputs.dry_run == true }}
       skip_check: ${{ inputs.skip_check == true }}
     secrets: inherit
@@ -75,8 +75,8 @@ jobs:
     uses: ./.github/workflows/scrape-one.yml
     with:
       section: mop-classic
-      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '9000' }}
-      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '3000' }}
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '60000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '30000' }}
       dry_run: ${{ inputs.dry_run == true }}
       skip_check: ${{ inputs.skip_check == true }}
     secrets: inherit
@@ -86,8 +86,8 @@ jobs:
     uses: ./.github/workflows/scrape-one.yml
     with:
       section: retail
-      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '12000' }}
-      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '4000' }}
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '200000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '70000' }}
       dry_run: ${{ inputs.dry_run == true }}
       skip_check: ${{ inputs.skip_check == true }}
     secrets: inherit

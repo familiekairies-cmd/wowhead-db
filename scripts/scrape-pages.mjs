@@ -70,6 +70,10 @@ const NPC_BUDGET = intEnv('NPC_PAGE_BUDGET', 4000);
 const CONCURRENCY = Math.max(1, intEnv('CRAWL_CONCURRENCY', 12));
 const PAUSE_MS = intEnv('CRAWL_PAUSE_MS', 50);
 const DEADLINE = Date.now() + intEnv('CRAWL_DEADLINE_MIN', 200) * 60_000;
+// Items are read first and NPCs after them, so a big item budget would eat the
+// whole deadline and every run would end with zero spawn points. Hold the last
+// N minutes back for NPCs instead.
+const NPC_RESERVE_MIN = intEnv('NPC_RESERVE_MIN', 45);
 const REFRESH_DAYS = { drops: 1, sources: 3, none: 14, npc: 7 };
 
 const env = loadEnv();
@@ -174,7 +178,8 @@ async function fetchPage(url, attempts) {
  * Run `work(id)` over `ids` with a worker pool. `work` returns 'ok' or 'failed'.
  * Ten failures in a row (across workers) pause everyone for a few minutes.
  */
-async function crawl(ids, work, { concurrency, label }) {
+async function crawl(ids, work, { concurrency, label, deadline }) {
+  const phaseDeadline = deadline ?? DEADLINE;
   const queue = [...ids];
   let streak = 0;
   let cooldownUntil = 0;
@@ -183,7 +188,7 @@ async function crawl(ids, work, { concurrency, label }) {
   const failed = [];
   const worker = async () => {
     for (let id = queue.shift(); id !== undefined; id = queue.shift()) {
-      if (Date.now() > DEADLINE) {
+      if (Date.now() > phaseDeadline) {
         stoppedAt ??= queue.length + 1;
         queue.length = 0;
         return;
@@ -210,7 +215,7 @@ async function crawl(ids, work, { concurrency, label }) {
 }
 
 /** Main pass, then the failures again: after a pause, with 4 workers and more attempts. */
-async function crawlWithRetry(ids, readOne, label) {
+async function crawlWithRetry(ids, readOne, label, deadline) {
   const stats = { attempted: 0, ok: 0, missing: 0, unparsed: 0, failedIds: [], errors: {}, notReached: 0 };
   const work = (attempts) => async (id) => {
     const r = await readOne(id, attempts);
@@ -227,15 +232,15 @@ async function crawlWithRetry(ids, readOne, label) {
     return 'ok';
   };
   stats.attempted = ids.length;
-  const first = await crawl(ids, work(3), { concurrency: CONCURRENCY, label });
+  const first = await crawl(ids, work(3), { concurrency: CONCURRENCY, label, deadline });
   stats.notReached = first.notReached;
   let failed = first.failed;
-  if (failed.length && Date.now() < DEADLINE) {
+  if (failed.length && Date.now() < (deadline ?? DEADLINE)) {
     log(`  ${label}: retrying ${failed.length} failed pages in 60 s with 4 workers...`);
     await sleep(60_000);
     stats.unparsed = 0;
     stats.errors = {};
-    const second = await crawl(failed, work(5), { concurrency: 4, label: `${label} retry` });
+    const second = await crawl(failed, work(5), { concurrency: 4, label: `${label} retry`, deadline });
     failed = second.failed;
   }
   stats.failedIds = failed.sort((a, b) => a - b);
@@ -282,7 +287,9 @@ async function readItem(id, attempts) {
   return r.missing ? { missing: true } : {};
 }
 
-const itemStats = await crawlWithRetry(itemTargets, readItem, 'item pages');
+// Stop the item pass early enough that NPCs still get their share of the run.
+const ITEM_DEADLINE = Math.min(DEADLINE, Date.now() + Math.max(0, DEADLINE - Date.now() - NPC_RESERVE_MIN * 60_000));
+const itemStats = await crawlWithRetry(itemTargets, readItem, 'item pages', ITEM_DEADLINE);
 itemStats.due = dueItems.length;
 itemStats.budget = ITEM_BUDGET;
 itemStats.skippedForBudget = Math.max(0, dueItems.length - itemTargets.length);
@@ -328,7 +335,7 @@ async function readNpc(id, attempts) {
   return r.missing ? { missing: true } : {};
 }
 
-const npcStats = await crawlWithRetry(npcTargets, readNpc, 'NPC pages');
+const npcStats = await crawlWithRetry(npcTargets, readNpc, 'NPC pages', DEADLINE);
 npcStats.referenced = npcIds.size;
 npcStats.due = dueNpcs.length;
 npcStats.budget = NPC_BUDGET;

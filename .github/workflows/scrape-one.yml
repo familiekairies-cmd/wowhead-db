@@ -81,10 +81,10 @@ jobs:
       - name: stagger the sections
         run: |
           case "${{ inputs.section }}" in
-            forever) SECONDS_TO_WAIT=0 ;;
-            classic) SECONDS_TO_WAIT=1200 ;;
-            mop-classic) SECONDS_TO_WAIT=2400 ;;
-            *) SECONDS_TO_WAIT=3600 ;;
+            retail) SECONDS_TO_WAIT=0 ;;
+            mop-classic) SECONDS_TO_WAIT=600 ;;
+            forever) SECONDS_TO_WAIT=1200 ;;
+            *) SECONDS_TO_WAIT=1800 ;;
           esac
           echo "waiting ${SECONDS_TO_WAIT}s before touching wowhead.com"
           sleep "$SECONDS_TO_WAIT"
@@ -129,12 +129,15 @@ jobs:
             echo "no changes"
           fi
 
+      # Keyed per section AND run: all four jobs share a run_id, and saving the
+      # same key twice makes cache/save fail.
       - name: save the WAF token
         if: ${{ always() }}
+        continue-on-error: true
         uses: actions/cache/save@v4
         with:
           path: ~/.wowhead-token
-          key: waf-token-${{ github.run_id }}
+          key: waf-token-${{ inputs.section }}-${{ github.run_id }}
 
       - name: keep the run's stats
         if: ${{ always() }}
