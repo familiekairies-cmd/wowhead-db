@@ -1,0 +1,105 @@
+name: zz-a.yml
+
+# Daily Wowhead snapshots, one job per site section, each writing to its own
+# folder so the four databases never collide:
+#
+#   data/retail/       Retail / Midnight   (wowhead.com/items)
+#   data/forever/      WoW: Forever        (wowhead.com/forever/items)
+#   data/classic/      Classic Era         (wowhead.com/classic/items)
+#   data/mop-classic/  MoP Classic         (wowhead.com/mop-classic/items)
+#
+# Runs on GitHub's runners, so the home IP never touches Wowhead. The sections
+# are staggered an hour apart: four jobs hitting Wowhead at once is four jobs
+# more likely to be throttled together.
+#
+# Commits only when scripts/check-snapshot.mjs finds nothing wrong.
+
+on:
+  push:
+  schedule:
+    - cron: "29 3 * * *" # Forever
+    - cron: "29 4 * * *" # Classic Era
+    - cron: "29 5 * * *" # MoP Classic
+    - cron: "29 6 * * *" # Retail / Midnight
+  workflow_dispatch:
+    inputs:
+      section:
+        description: Which section to scrape (empty = all)
+        type: choice
+        required: false
+        default: ""
+        options: ["", retail, forever, classic, mop-classic]
+      item_budget:
+        description: Item pages to read at most (empty = section default)
+        required: false
+        default: ""
+      npc_budget:
+        description: NPC pages to read at most (empty = section default)
+        required: false
+        default: ""
+      dry_run:
+        description: Build and check the snapshot, but don't commit it
+        type: boolean
+        default: false
+      skip_check:
+        description: Commit even if the snapshot check fails
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    # Two runs of one section must not overlap: they would fight over the same
+    # snapshot folder. Different sections stay independent.
+    concurrency:
+      group: scrape-${{ matrix.id }}
+      cancel-in-progress: false
+    strategy:
+      # One section failing must not cancel the other three.
+      fail-fast: false
+      matrix:
+        include:
+          - id: forever
+            name: "WoW: Forever"
+            # 24,409 items; a full pass fits in one run.
+            item_budget: "9000"
+            npc_budget: "3000"
+          - id: classic
+            name: Classic Era
+            item_budget: "9000"
+            npc_budget: "3000"
+          - id: mop-classic
+            name: Mists of Pandaria Classic
+            # 73,199 items: a full first pass takes several days.
+            item_budget: "9000"
+            npc_budget: "3000"
+          - id: retail
+            name: "Retail / Midnight"
+            # 180,449 items: the slowest by far, so it gets the largest slice.
+            item_budget: "12000"
+            npc_budget: "4000"
+    # A scheduled run only does its own section; a manual run does what it says.
+    if: ${{ true }}
+    env:
+      # Retail lives at the site root, so its WOWHEAD_ENV is the empty string.
+      WOWHEAD_ENV: ${{ matrix.id == 'retail' && '' || matrix.id }}
+      DATA_DIR: ${{ github.workspace }}/work/${{ matrix.id }}
+      SNAPSHOT_DIR: ${{ github.workspace }}/data/${{ matrix.id }}
+      ITEM_PAGE_BUDGET: ${{ inputs.item_budget != '' && inputs.item_budget || matrix.item_budget }}
+      NPC_PAGE_BUDGET: ${{ inputs.npc_budget != '' && inputs.npc_budget || matrix.npc_budget }}
+      CRAWL_DEADLINE_MIN: "240"
+      WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
+      MINT_FAILURE_BACKOFF_MS: "120000"
+      LOG_LEVEL: warn
+
+    steps:
+      - uses: actions/checkout@v4,
+      - uses: actions/setup-node@v4,        with:,          node-version: 22,          cache: npm,
+      - run: npm ci
+      - run: npm test # builds, then the parser and snapshot tests,
+      - name: show which section this is,        run: |,          echo "section='${WOWHEAD_ENV}' -> ${{ matrix.name }}",          echo "data dir: ${SNAPSHOT_DIR}",,      # ~15-60 min depending on the section: the partition tree over the listing.
