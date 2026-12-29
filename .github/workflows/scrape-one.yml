@@ -40,8 +40,6 @@ jobs:
       cancel-in-progress: false
 
     env:
-      # Retail lives at the site root, so its section prefix is empty.
-      WOWHEAD_ENV: ${{ inputs.section == 'retail' && '' || inputs.section }}
       DATA_DIR: ${{ github.workspace }}/work/${{ inputs.section }}
       SNAPSHOT_DIR: ${{ github.workspace }}/data/${{ inputs.section }}
       ITEM_PAGE_BUDGET: ${{ inputs.item_budget }}
@@ -56,6 +54,19 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
+      # Retail (Midnight) sits at the site root, so its section prefix is the
+      # empty string. That cannot be written as an expression: `a && '' || b`
+      # always falls through to b, because an empty string is falsy — which sent
+      # the retail job to /retail/items, a URL Wowhead does not have.
+      - name: resolve the section prefix
+        run: |
+          if [ "${{ inputs.section }}" = "retail" ]; then
+            echo "WOWHEAD_ENV=" >> "$GITHUB_ENV"
+          else
+            echo "WOWHEAD_ENV=${{ inputs.section }}" >> "$GITHUB_ENV"
+          fi
+          echo "WOWHEAD_ENV is now '${WOWHEAD_ENV}'"
 
       # The token is good for ~72h and is not bound to the IP that minted it, so
       # one mint every few days is enough — instead of one per run, on a runner
