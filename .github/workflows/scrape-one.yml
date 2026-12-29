@@ -134,11 +134,24 @@ jobs:
           git config user.name "scrape-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A "data/${{ inputs.section }}"
-          if git commit -q -m "${{ inputs.section }}: daily snapshot $(date -u +%F)"; then
-            git push
-          else
+          if ! git commit -q -m "${{ inputs.section }}: daily snapshot $(date -u +%F)"; then
             echo "no changes"
+            exit 0
           fi
+          # The four section jobs finish at different times but can still land in
+          # the same second, and a plain push loses to whichever got there first.
+          for attempt in 1 2 3 4 5; do
+            if git push -q origin HEAD; then
+              echo "pushed data/${{ inputs.section }}"
+              exit 0
+            fi
+            echo "push attempt $attempt lost a race; rebasing and retrying"
+            git fetch -q origin master
+            git rebase -q origin/master || git rebase --abort
+            sleep $((attempt * 15))
+          done
+          echo "::warning::could not push data/${{ inputs.section }} after 5 attempts"
+          exit 1
 
       # Keyed per section AND run: all four jobs share a run_id, and saving the
       # same key twice makes cache/save fail.
