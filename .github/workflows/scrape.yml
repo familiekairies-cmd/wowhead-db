@@ -8,11 +8,13 @@ name: scrape
 #   data/classic/      Classic Era         (wowhead.com/classic/items)
 #   data/mop-classic/  MoP Classic         (wowhead.com/mop-classic/items)
 #
-# Runs on GitHub's runners, so the home IP never touches Wowhead. The jobs are
-# staggered by strategy.job-index: four jobs arriving at Wowhead's edge at the
-# same instant are four jobs more likely to be throttled together.
+# Runs on GitHub's runners, so the home IP never touches Wowhead.
 #
 # Commits only when scripts/check-snapshot.mjs finds nothing wrong.
+#
+# The per-section work lives in scrape-one.yml. A job-level `if` cannot read
+# `matrix` (only github, inputs, needs and vars are available there), so the
+# sections are named as four jobs instead of one filtered matrix.
 
 on:
   schedule:
@@ -46,116 +48,46 @@ permissions:
   contents: write
 
 jobs:
-  scrape:
-    name: ${{ matrix.name }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    # Two runs of one section must not overlap: they would fight over the same
-    # snapshot folder. Different sections stay independent.
-    concurrency:
-      group: scrape-${{ matrix.id }}
-      cancel-in-progress: false
-    strategy:
-      # One section failing must not cancel the other three.
-      fail-fast: false
-      matrix:
-        include:
-          # env_value is what WOWHEAD_ENV must be: retail sits at the site root,
-          # so its section prefix is the empty string.
-          - id: forever
-            name: "WoW: Forever"
-            env_value: forever
-            item_budget: "9000"
-            npc_budget: "3000"
-          - id: classic
-            name: "Classic Era"
-            env_value: classic
-            item_budget: "9000"
-            npc_budget: "3000"
-          - id: mop-classic
-            name: "Mists of Pandaria Classic"
-            env_value: mop-classic
-            # 73,199 items: a full first pass takes several days.
-            item_budget: "9000"
-            npc_budget: "3000"
-          - id: retail
-            name: "Retail / Midnight"
-            env_value: ""
-            # 180,449 items: the slowest by far, so it gets the largest slice.
-            item_budget: "12000"
-            npc_budget: "4000"
-    # A manual run does only the section it names; a scheduled run does all four.
-    if: github.event_name == 'schedule' || inputs.section == 'all' || inputs.section == matrix.id
+  forever:
+    if: ${{ github.event_name == 'schedule' || inputs.section == 'all' || inputs.section == 'forever' }}
+    uses: ./.github/workflows/scrape-one.yml
+    with:
+      section: forever
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '9000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '3000' }}
+      dry_run: ${{ inputs.dry_run == true }}
+      skip_check: ${{ inputs.skip_check == true }}
+    secrets: inherit
 
-    env:
-      WOWHEAD_ENV: ${{ matrix.env_value }}
-      DATA_DIR: ${{ github.workspace }}/work/${{ matrix.id }}
-      SNAPSHOT_DIR: ${{ github.workspace }}/data/${{ matrix.id }}
-      ITEM_PAGE_BUDGET: ${{ inputs.item_budget != '' && inputs.item_budget || matrix.item_budget }}
-      NPC_PAGE_BUDGET: ${{ inputs.npc_budget != '' && inputs.npc_budget || matrix.npc_budget }}
-      CRAWL_DEADLINE_MIN: "220"
-      WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
-      MINT_FAILURE_BACKOFF_MS: "120000"
-      LOG_LEVEL: warn
+  classic:
+    if: ${{ github.event_name == 'schedule' || inputs.section == 'all' || inputs.section == 'classic' }}
+    uses: ./.github/workflows/scrape-one.yml
+    with:
+      section: classic
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '9000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '3000' }}
+      dry_run: ${{ inputs.dry_run == true }}
+      skip_check: ${{ inputs.skip_check == true }}
+    secrets: inherit
 
-    steps:
-      - uses: actions/checkout@v4
+  mop-classic:
+    if: ${{ github.event_name == 'schedule' || inputs.section == 'all' || inputs.section == 'mop-classic' }}
+    uses: ./.github/workflows/scrape-one.yml
+    with:
+      section: mop-classic
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '9000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '3000' }}
+      dry_run: ${{ inputs.dry_run == true }}
+      skip_check: ${{ inputs.skip_check == true }}
+    secrets: inherit
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-      - run: npm test # builds, then the parser and snapshot tests
-
-      - name: stagger the sections
-        run: sleep $(( ${{ strategy.job-index }} * 1200 ))
-
-      - name: show which section this is
-        run: |
-          echo "section='${WOWHEAD_ENV}' -> ${{ matrix.name }}"
-          echo "data dir: ${SNAPSHOT_DIR}"
-
-      # 15-60 min depending on the section: the partition tree over the listing.
-      - name: scrape the item listing
-        run: node scripts/scrape-items.mjs
-
-      # 1 request: the item sitemap, which also carries items the listing hides.
-      - name: merge the item sitemap
-        run: node scripts/merge-sitemap.mjs
-
-      # The bulk: item pages (every source table) and NPC pages (spawn points).
-      - name: read item and NPC pages
-        run: node scripts/scrape-pages.mjs --data "$DATA_DIR" --prev "$SNAPSHOT_DIR"
-
-      - name: build the snapshot
-        run: node scripts/build-snapshot.mjs --data "$DATA_DIR" --prev "$SNAPSHOT_DIR" --out "$SNAPSHOT_DIR"
-
-      - name: check the snapshot
-        env:
-          SNAPSHOT_CHECK: ${{ inputs.skip_check && 'off' || 'on' }}
-        run: node scripts/check-snapshot.mjs "$SNAPSHOT_DIR" --data "$DATA_DIR"
-
-      - name: commit the snapshot
-        if: inputs.dry_run != true
-        run: |
-          git config user.name "scrape-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A "data/${{ matrix.id }}"
-          if git commit -q -m "${{ matrix.name }}: daily snapshot $(date -u +%F)"; then
-            git push
-          else
-            echo "no changes"
-          fi
-
-      - name: keep the run's stats
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: scrape-${{ matrix.id }}
-          path: |
-            work/${{ matrix.id }}/pages/run.json
-            data/${{ matrix.id }}/manifest.json
-          if-no-files-found: ignore
-          retention-days: 30
+  retail:
+    if: ${{ github.event_name == 'schedule' || inputs.section == 'all' || inputs.section == 'retail' }}
+    uses: ./.github/workflows/scrape-one.yml
+    with:
+      section: retail
+      item_budget: ${{ inputs.item_budget != '' && inputs.item_budget || '12000' }}
+      npc_budget: ${{ inputs.npc_budget != '' && inputs.npc_budget || '4000' }}
+      dry_run: ${{ inputs.dry_run == true }}
+      skip_check: ${{ inputs.skip_check == true }}
+    secrets: inherit
