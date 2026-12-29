@@ -1,0 +1,57 @@
+name: probe-ip
+
+# "Does Wowhead accept this IP?" — fetches a few real item pages per section and
+# reports the statuses. Run it after any Wowhead layout or policy change, or
+# whenever a scrape starts failing, to tell a block from a parser bug.
+#
+#   Actions > probe-ip > Run workflow
+#
+# Set `via_relay` to compare a datacenter IP against the Cloudflare relay.
+
+on:
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: Item pages to fetch per section
+        required: false
+        default: "4"
+      via_relay:
+        description: Route through the Cloudflare relay (needs WOWHEAD_WORKER_URL/KEY secrets)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      LOG_LEVEL: warn
+      WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
+      MINT_FAILURE_BACKOFF_MS: "60000"
+      WOWHEAD_WORKER_URL: ${{ inputs.via_relay && secrets.WOWHEAD_WORKER_URL || '' }}
+      WOWHEAD_WORKER_KEY: ${{ inputs.via_relay && secrets.WOWHEAD_WORKER_KEY || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: report the egress IP Wowhead will see
+        run: |
+          echo "::group::egress IP"
+          curl -s --max-time 15 https://api.ipify.org || echo "(unknown)"
+          echo; echo "::endgroup::"
+
+      - name: probe every section
+        run: node scripts/probe-ip.mjs "${{ inputs.pages }}"
+
+      - name: probe through the relay
+        if: ${{ inputs.via_relay }}
+        run: node scripts/probe-ip.mjs "${{ inputs.pages }}"
