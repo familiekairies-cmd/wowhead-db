@@ -98,8 +98,13 @@ jobs:
       LOG_LEVEL: warn
 
     steps:
-      - uses: actions/checkout@v4,
-      - uses: actions/setup-node@v4,        with:,          node-version: 22,          cache: npm,
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
       - run: npm ci
-      - run: npm test # builds, then the parser and snapshot tests,
-      - name: show which section this is,        run: |,          echo "section='${WOWHEAD_ENV}' -> ${{ matrix.name }}",          echo "data dir: ${SNAPSHOT_DIR}",,      # ~15-60 min depending on the section: the partition tree over the listing.
+      - run: npm test # builds, then the parser and snapshot tests
+

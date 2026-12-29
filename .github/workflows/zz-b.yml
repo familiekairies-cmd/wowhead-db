@@ -98,11 +98,27 @@ jobs:
       LOG_LEVEL: warn
 
     steps:
-      - uses: actions/checkout@v4,
-      - uses: actions/setup-node@v4,        with:,          node-version: 22,          cache: npm,
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
       - run: npm ci
-      - run: npm test # builds, then the parser and snapshot tests,
-      - name: show which section this is,        run: |,          echo "section='${WOWHEAD_ENV}' -> ${{ matrix.name }}",          echo "data dir: ${SNAPSHOT_DIR}",,      # ~15-60 min depending on the section: the partition tree over the listing.
-      - name: scrape the item listing,        run: node scripts/scrape-items.mjs,,      # 1 request: the item sitemap, which also carries items the listing hides.
-      - name: merge the item sitemap,        run: node scripts/merge-sitemap.mjs,,      # The bulk: item pages (every source table) and NPC pages (spawn points).
-      - name: read item and NPC pages,        run: node scripts/scrape-pages.mjs --data "$DATA_DIR" --prev "$SNAPSHOT_DIR",
+      - run: npm test # builds, then the parser and snapshot tests
+
+      - name: show which section this is
+        run: |
+          echo "section='${WOWHEAD_ENV}' -> ${{ matrix.name }}"
+          echo "data dir: ${SNAPSHOT_DIR}"
+
+      # ~15-60 min depending on the section: the partition tree over the listing.
+      - name: scrape the item listing
+        run: node scripts/scrape-items.mjs
+
+      # 1 request: the item sitemap, which also carries items the listing hides.
+      - name: merge the item sitemap
+        run: node scripts/merge-sitemap.mjs
+
+      # The bulk: item pages (every source table) and NPC pages (spawn points).
