@@ -1,0 +1,16 @@
+name: zz-test
+on:
+  workflow_dispatch:
+    inputs:
+      section:
+        description: section
+        type: choice
+        required: false
+        default: ""
+        options: ["", retail, forever]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    if: ${{ inputs.section == '' || inputs.section == 'retail' }}
+    steps:
+      - run: echo "hello ${{ inputs.section }}"
