@@ -143,7 +143,8 @@ jobs:
         run: node scripts/check-snapshot.mjs "$SNAPSHOT_DIR" --data "$DATA_DIR"
 
       - name: commit the snapshot
-        if: ${{ !(inputs.dry_run ?? false) }}
+        # Inputs are empty on a scheduled run, which must still commit.
+        if: ${{ inputs.dry_run != true }}
         run: |
           git config user.name "scrape-bot"
           git config user.email "actions@users.noreply.github.com"
