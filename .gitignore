@@ -1,6 +1,7 @@
 node_modules/
 dist/
-data/
+work/
 .env
 *.log
 probe-sections.mjs
+.wowhead-token

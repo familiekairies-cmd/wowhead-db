@@ -119,7 +119,7 @@ const tokens = new WafTokenStore(
   env.WOWHEAD_CHROME_PATH || undefined,
   env.WOWHEAD_TOKEN_MAX_AGE_HOURS,
   {
-    mintUrl: env.WOWHEAD_MINT_URL || `${base}/items`,
+    mintUrl: env.WOWHEAD_MINT_URL || `${base}items`,
     deadlineMs: env.MINT_DEADLINE_MS,
     cookieWaitMs: env.MINT_COOKIE_WAIT_MS,
     callTimeoutMs: Math.max(5_000, Math.min(20_000, env.MINT_DEADLINE_MS - 5_000)),
@@ -269,7 +269,7 @@ let itemsWithoutListviews = 0;
 const freshItems = new Map(itemsDone);
 
 async function readItem(id, attempts) {
-  const r = await fetchPage(`${base}/item=${id}`, attempts);
+  const r = await fetchPage(`${base}item=${id}`, attempts);
   if (r.error) return r;
   let rec;
   if (r.missing) {
@@ -321,7 +321,7 @@ const npcTargets = dueNpcs.slice(0, NPC_BUDGET).map((d) => d.id);
 log(`NPCs referenced: ${npcIds.size}; due ${dueNpcs.length}; reading ${npcTargets.length} (budget ${NPC_BUDGET}).`);
 
 async function readNpc(id, attempts) {
-  const r = await fetchPage(`${base}/npc=${id}`, attempts);
+  const r = await fetchPage(`${base}npc=${id}`, attempts);
   if (r.error) return r;
   let rec;
   if (r.missing) {

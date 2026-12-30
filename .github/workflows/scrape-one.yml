@@ -32,7 +32,7 @@ jobs:
   scrape:
     name: ${{ inputs.section }}
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     # Two runs of one section must not overlap: they would fight over the same
     # snapshot folder. Different sections stay independent.
     concurrency:
@@ -44,8 +44,12 @@ jobs:
       SNAPSHOT_DIR: ${{ github.workspace }}/data/${{ inputs.section }}
       ITEM_PAGE_BUDGET: ${{ inputs.item_budget }}
       NPC_PAGE_BUDGET: ${{ inputs.npc_budget }}
-      CRAWL_DEADLINE_MIN: "220"
+      CRAWL_DEADLINE_MIN: "290"
       WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
+      # Absolute, not ~/.wowhead-token: whether the cache action expands a
+      # leading ~ was never established, and a token that silently fails to
+      # come back from the cache costs a mint under crawl load every run.
+      WOWHEAD_TOKEN_FILE: ${{ github.workspace }}/.wowhead-token
       # A datacenter IP gets a slower, stricter WAF challenge than a home line.
       MINT_DEADLINE_MS: "90000"
       MINT_COOKIE_WAIT_MS: "40000"
@@ -74,9 +78,10 @@ jobs:
       - name: restore the WAF token
         uses: actions/cache/restore@v4
         with:
-          path: ~/.wowhead-token
-          key: waf-token-${{ github.run_id }}
+          path: ${{ github.workspace }}/.wowhead-token
+          key: waf-token-${{ inputs.section }}-${{ github.run_id }}
           restore-keys: |
+            waf-token-${{ inputs.section }}-
             waf-token-
 
       - uses: actions/setup-node@v4
@@ -109,6 +114,14 @@ jobs:
           echo
 
       # 15-60 min depending on the section: the partition tree over the listing.
+      # Before the listing scrape, and well before the crawl: minting from
+      # inside a twelve-worker crawl is what cost 453 of 587 items last run.
+      - name: mint the WAF token
+        run: node scripts/mint-token.mjs
+        env:
+          MINT_ATTEMPTS: "6"
+          MINT_RETRY_BACKOFF_MS: "20000"
+
       - name: scrape the item listing
         run: node scripts/scrape-items.mjs
 
@@ -160,7 +173,7 @@ jobs:
         continue-on-error: true
         uses: actions/cache/save@v4
         with:
-          path: ~/.wowhead-token
+          path: ${{ github.workspace }}/.wowhead-token
           key: waf-token-${{ inputs.section }}-${{ github.run_id }}
 
       - name: keep the run's stats
