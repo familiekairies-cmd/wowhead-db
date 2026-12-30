@@ -44,7 +44,8 @@ jobs:
       SNAPSHOT_DIR: ${{ github.workspace }}/data/${{ inputs.section }}
       ITEM_PAGE_BUDGET: ${{ inputs.item_budget }}
       NPC_PAGE_BUDGET: ${{ inputs.npc_budget }}
-      CRAWL_DEADLINE_MIN: "290"
+      CRAWL_DEADLINE_MIN: "265"
+      LISTING_DEADLINE_MIN: "65"
       WOWHEAD_CHROME_PATH: /usr/bin/google-chrome
       # Absolute, not ~/.wowhead-token: whether the cache action expands a
       # leading ~ was never established, and a token that silently fails to

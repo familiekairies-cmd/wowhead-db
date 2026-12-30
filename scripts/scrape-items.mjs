@@ -82,6 +82,17 @@ const CAP = 1000; // Wowhead's own listing cap
 const PAUSE_MS = 600; // be polite; Wowhead's edge throttles rapid listing bursts
 const MAX_DEPTH = 20; // split depth guard: req-level needs ~7, item-level ~9
 
+// Retail's partition tree ran for 4¾ hours on the first real scrape without
+// reaching the end, which meant zero pages read that day: the crawl step never
+// started. This caps the listing so the sitemap can supply whatever ids the
+// tree did not reach. 0 (the default) leaves the tree unbounded.
+const LISTING_DEADLINE_MIN = Math.max(0, Number(process.env.LISTING_DEADLINE_MIN || 0));
+const LISTING_DEADLINE = LISTING_DEADLINE_MIN > 0 ? Date.now() + LISTING_DEADLINE_MIN * 60_000 : Infinity;
+const listingOutOfTime = () => Date.now() >= LISTING_DEADLINE;
+if (LISTING_DEADLINE_MIN > 0) {
+  console.error(`Listing deadline: ${LISTING_DEADLINE_MIN} minutes; whatever the tree has not reached is left to the sitemap.`);
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const warnings = [];
 
@@ -245,6 +256,10 @@ function absorb(tree, label, probeTotal) {
 
 // ── 2+3+4. Quality buckets, adaptively split ───────────────────────────────
 for (let q = 0; q < QUALITY_NAMES.length; q++) {
+  if (listingOutOfTime()) {
+    warnings.push(`Listing deadline reached after ${q}/${QUALITY_NAMES.length} quality buckets — the sitemap must cover the rest.`);
+    break;
+  }
   const label = QUALITY_NAMES[q];
   const probe = await fetchChunk([`quality:${q}`]);
   await sleep(PAUSE_MS);
@@ -269,7 +284,7 @@ for (let q = 0; q < QUALITY_NAMES.length; q++) {
 // ── 5. Safety net: a full pass without the quality filter ───────────────────
 // Qualities whose filter Wowhead ignores (Heirloom here) are invisible to the
 // buckets above; a plain req-level/item-level partition of /items covers them.
-if (leafTotalSum < grandTotal) {
+if (leafTotalSum < grandTotal && !listingOutOfTime()) {
   console.error(`\nQuality buckets account for ${leafTotalSum}/${grandTotal} — running a fallback pass over the unfiltered listing...`);
   const fallback = await scrapeTree([], [], [REQ_LEVEL, ITEM_LEVEL, ITEM_CLASS, SLOT]);
   absorb(fallback, '(fallback: no quality filter)', undefined);

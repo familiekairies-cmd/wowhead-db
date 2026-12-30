@@ -25,7 +25,7 @@ const root = join(here, '..');
 const outDir = process.env.DATA_DIR ? resolve(process.env.DATA_DIR) : join(root, 'data');
 const jsonFile = join(outDir, 'items.json');
 
-const { loadEnv } = await import(pathToFileURL(join(root, 'dist', 'config.js')));
+const { loadEnv, sectionPrefix } = await import(pathToFileURL(join(root, 'dist', 'config.js')));
 const { WowheadClient } = await import(pathToFileURL(join(root, 'dist', 'wowhead', 'client.js')));
 const { presentListingRow } = await import(pathToFileURL(join(root, 'dist', 'present.js')));
 
@@ -35,21 +35,47 @@ const globals = await client.globalNames();
 const ctx = { globals, names: new Map(), pageUrl: (p, id) => client.pageUrl(p, id) };
 
 // ── 1. Fetch the sitemap ────────────────────────────────────────────────────
-console.error('Fetching https://www.wowhead.com/forever/sitemap/item?page=1 ...');
-const res = await fetch('https://www.wowhead.com/forever/sitemap/item?page=1', {
-  headers: {
-    'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36',
-    accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-    'accept-language': 'en-US,en;q=0.9',
-    'sec-fetch-site': 'none',
-    'sec-fetch-mode': 'navigate',
-    'sec-fetch-dest': 'document',
-    'upgrade-insecure-requests': '1',
-  },
-  signal: AbortSignal.timeout(120_000),
-});
-if (!res.ok) throw new Error(`Sitemap fetch failed: HTTP ${res.status}`);
-const xml = await res.text();
+// The URL was hard-coded to /forever/, which silently handed Classic Era and
+// MoP Classic the Forever item list. Try this section's own sitemap first and
+// fall back to the site-wide one, saying which was used.
+const prefix = sectionPrefix(env);
+const candidates = [
+  `${env.WOWHEAD_BASE_URL}/${prefix}sitemap/item?page=1`,
+  `${env.WOWHEAD_BASE_URL}/sitemap/item?page=1`,
+].filter((u, i, a) => u && a.indexOf(u) === i);
+
+let xml = '';
+for (const url of candidates) {
+  console.error(`Fetching ${url} ...`);
+  let res;
+  try {
+    res = await fetch(url, {
+      headers: {
+        'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36',
+        accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        'accept-language': 'en-US,en;q=0.9',
+        'sec-fetch-site': 'none',
+        'sec-fetch-mode': 'navigate',
+        'sec-fetch-dest': 'document',
+        'upgrade-insecure-requests': '1',
+      },
+      signal: AbortSignal.timeout(120_000),
+    });
+  } catch (err) {
+    console.error(`  -> ${err.message}; trying the next candidate`);
+    continue;
+  }
+  const body = await res.text();
+  const found = [...body.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  if (!res.ok || found.length === 0) {
+    console.error(`  -> HTTP ${res.status}, ${found.length} URLs; trying the next candidate`);
+    continue;
+  }
+  xml = body;
+  console.error(`  -> using ${url}`);
+  break;
+}
+if (!xml) throw new Error('No item sitemap could be read; the listing must cover every id.');
 const entries = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 console.error(`Sitemap has ${entries.length} item URLs.`);
 
