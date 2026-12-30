@@ -70,6 +70,9 @@ const NPC_BUDGET = intEnv('NPC_PAGE_BUDGET', 4000);
 const CONCURRENCY = Math.max(1, intEnv('CRAWL_CONCURRENCY', 12));
 const PAUSE_MS = intEnv('CRAWL_PAUSE_MS', 50);
 const DEADLINE = Date.now() + intEnv('CRAWL_DEADLINE_MIN', 200) * 60_000;
+// How often the crawl publishes a progress annotation. Every 500 pages would
+// be ~40 annotations for a 20k crawl; every 2000 keeps it readable.
+const ANNOTATE_EVERY = intEnv('CRAWL_ANNOTATE_EVERY', 2000);
 // Items are read first and NPCs after them, so a big item budget would eat the
 // whole deadline and every run would end with zero spawn points. Hold the last
 // N minutes back for NPCs instead.
@@ -207,6 +210,17 @@ async function crawl(ids, work, { concurrency, label, deadline }) {
         streak = 0;
       }
       if (++processed % 500 === 0) log(`  ${label}: ${processed}/${ids.length} (failed so far: ${failed.length})`);
+      // The line above is invisible until the job ends: GitHub serves the log of
+      // a running step only over a websocket. An annotation, on the other hand,
+      // is published the moment the step emits it, so this is the only progress
+      // signal a live check can see.
+      if (processed % ANNOTATE_EVERY === 0 && ids.length > 0) {
+        const failPct = Math.round((failed.length / processed) * 100);
+        process.stdout.write(`::notice title=${label} Fortschritt::${processed}/${ids.length} gelesen, ${failed.length} fehlgeschlagen (${failPct} %)\n`);
+        if (failPct >= 40) {
+          process.stdout.write(`::warning title=${label} Fehlerquote::${failPct} % der Seiten sind fehlgeschlagen (${failed.length}/${processed})\n`);
+        }
+      }
       await sleep(PAUSE_MS);
     }
   };
