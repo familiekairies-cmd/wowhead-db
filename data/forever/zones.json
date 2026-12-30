@@ -1,0 +1,315 @@
+{
+ "1": {
+  "name": "Dun Morogh",
+  "uiMapId": 1426
+ },
+ "3": {
+  "uiMapId": 1418,
+  "name": "Badlands"
+ },
+ "4": {
+  "name": "Blasted Lands",
+  "uiMapId": 1419
+ },
+ "8": {
+  "name": "Swamp of Sorrows",
+  "uiMapId": 1435
+ },
+ "10": {
+  "name": "Duskwood",
+  "uiMapId": 1431
+ },
+ "11": {
+  "name": "Wetlands",
+  "uiMapId": 1437
+ },
+ "12": {
+  "name": "Elwynn Forest",
+  "uiMapId": 1429
+ },
+ "14": {
+  "name": "Durotar",
+  "uiMapId": 1411
+ },
+ "15": {
+  "name": "Dustwallow Marsh",
+  "uiMapId": 1445
+ },
+ "16": {
+  "name": "Azshara",
+  "uiMapId": 1447
+ },
+ "17": {
+  "name": "The Barrens",
+  "uiMapId": 1413
+ },
+ "28": {
+  "name": "Western Plaguelands",
+  "uiMapId": 1422
+ },
+ "33": {
+  "name": "Stranglethorn Vale",
+  "uiMapId": 1434
+ },
+ "36": {
+  "name": "Alterac Mountains",
+  "uiMapId": 1416
+ },
+ "38": {
+  "name": "Loch Modan",
+  "uiMapId": 1432
+ },
+ "40": {
+  "name": "Westfall",
+  "uiMapId": 1436
+ },
+ "41": {
+  "name": "Deadwind Pass"
+ },
+ "44": {
+  "name": "Redridge Mountains",
+  "uiMapId": 1433
+ },
+ "45": {
+  "name": "Arathi Highlands",
+  "uiMapId": 1417
+ },
+ "46": {
+  "name": "Burning Steppes",
+  "uiMapId": 1428
+ },
+ "47": {
+  "name": "The Hinterlands",
+  "uiMapId": 1425
+ },
+ "51": {
+  "uiMapId": 1427,
+  "name": "Searing Gorge"
+ },
+ "85": {
+  "name": "Tirisfal Glades",
+  "uiMapId": 1420
+ },
+ "130": {
+  "name": "Silverpine Forest",
+  "uiMapId": 1421
+ },
+ "139": {
+  "name": "Eastern Plaguelands",
+  "uiMapId": 1423
+ },
+ "141": {
+  "name": "Teldrassil",
+  "uiMapId": 1438
+ },
+ "148": {
+  "name": "Darkshore",
+  "uiMapId": 1439
+ },
+ "209": {
+  "name": "Shadowfang Keep"
+ },
+ "215": {
+  "name": "Mulgore",
+  "uiMapId": 1412
+ },
+ "267": {
+  "name": "Hillsbrad Foothills",
+  "uiMapId": 1424
+ },
+ "331": {
+  "name": "Ashenvale",
+  "uiMapId": 1440
+ },
+ "357": {
+  "name": "Feralas",
+  "uiMapId": 1444
+ },
+ "361": {
+  "name": "Felwood",
+  "uiMapId": 1448
+ },
+ "400": {
+  "name": "Thousand Needles",
+  "uiMapId": 1441
+ },
+ "405": {
+  "name": "Desolace",
+  "uiMapId": 1443
+ },
+ "406": {
+  "name": "Stonetalon Mountains",
+  "uiMapId": 1442
+ },
+ "440": {
+  "name": "Tanaris",
+  "uiMapId": 1446
+ },
+ "490": {
+  "name": "Un'Goro Crater",
+  "uiMapId": 1449
+ },
+ "491": {
+  "name": "Razorfen Kraul"
+ },
+ "493": {
+  "name": "Moonglade",
+  "uiMapId": 1450
+ },
+ "616": {
+  "name": "Mount Hyjal"
+ },
+ "618": {
+  "name": "Winterspring",
+  "uiMapId": 1452
+ },
+ "717": {
+  "name": "The Stockade"
+ },
+ "718": {
+  "name": "Wailing Caverns"
+ },
+ "719": {
+  "name": "Blackfathom Deeps"
+ },
+ "721": {
+  "name": "Gnomeregan"
+ },
+ "722": {
+  "name": "Razorfen Downs"
+ },
+ "796": {
+  "name": "Scarlet Monastery"
+ },
+ "1176": {
+  "name": "Zul'Farrak"
+ },
+ "1337": {
+  "name": "Uldaman"
+ },
+ "1377": {
+  "name": "Silithus"
+ },
+ "1477": {
+  "name": "The Temple of Atal'Hakkar"
+ },
+ "1497": {
+  "name": "Undercity",
+  "uiMapId": 1458
+ },
+ "1519": {
+  "name": "Stormwind City",
+  "uiMapId": 1453
+ },
+ "1537": {
+  "name": "Ironforge",
+  "uiMapId": 1455
+ },
+ "1581": {
+  "name": "The Deadmines"
+ },
+ "1583": {
+  "name": "Blackrock Spire"
+ },
+ "1584": {
+  "name": "Blackrock Depths"
+ },
+ "1637": {
+  "name": "Orgrimmar",
+  "uiMapId": 1454
+ },
+ "1638": {
+  "name": "Thunder Bluff",
+  "uiMapId": 1456
+ },
+ "1657": {
+  "name": "Darnassus",
+  "uiMapId": 1457
+ },
+ "1977": {
+  "name": "Zul'Gurub"
+ },
+ "2017": {
+  "name": "Stratholme"
+ },
+ "2057": {
+  "name": "Scholomance"
+ },
+ "2100": {
+  "name": "Maraudon"
+ },
+ "2437": {
+  "name": "Ragefire Chasm"
+ },
+ "2557": {
+  "name": "Dire Maul"
+ },
+ "2597": {
+  "name": "Alterac Valley"
+ },
+ "2677": {
+  "name": "Blackwing Lair"
+ },
+ "2717": {
+  "name": "Molten Core"
+ },
+ "3277": {
+  "name": "Warsong Gulch"
+ },
+ "3358": {
+  "name": "Arathi Basin"
+ },
+ "3428": {
+  "name": "Ahn'Qiraj"
+ },
+ "3429": {
+  "name": "Ruins of Ahn'Qiraj"
+ },
+ "3456": {
+  "name": "Naxxramas"
+ },
+ "16544": {
+  "name": "City of Dalaran"
+ },
+ "16550": {
+  "name": "The Drowned City"
+ },
+ "16554": {
+  "name": "Blackmaw Hold"
+ },
+ "16591": {
+  "name": "Riverglades",
+  "uiMapId": 2548
+ },
+ "16593": {
+  "name": "Zephras Isle"
+ },
+ "16597": {
+  "name": "Hyjal Summit"
+ },
+ "16611": {
+  "name": "Ruins of Lordaeron"
+ },
+ "16620": {
+  "name": "Alcaz Prison"
+ },
+ "16651": {
+  "name": "Shen'dralas",
+  "uiMapId": 2652
+ },
+ "16667": {
+  "name": "The Shaper's Terrace"
+ },
+ "16732": {
+  "name": "Excavation Site: Wetlands"
+ },
+ "16842": {
+  "name": "Krol'dok Stronghold"
+ },
+ "16871": {
+  "name": "The Barrow Deeps"
+ },
+ "16919": {
+  "name": "The Hall of Thanes"
+ }
+}
