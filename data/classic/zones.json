@@ -1,0 +1,266 @@
+{
+ "1": {
+  "name": "Dun Morogh"
+ },
+ "3": {
+  "name": "Badlands"
+ },
+ "4": {
+  "name": "Blasted Lands"
+ },
+ "8": {
+  "name": "Swamp of Sorrows"
+ },
+ "10": {
+  "name": "Duskwood"
+ },
+ "11": {
+  "name": "Wetlands"
+ },
+ "12": {
+  "name": "Elwynn Forest"
+ },
+ "14": {
+  "name": "Durotar"
+ },
+ "15": {
+  "name": "Dustwallow Marsh"
+ },
+ "16": {
+  "name": "Azshara"
+ },
+ "17": {
+  "name": "The Barrens"
+ },
+ "28": {
+  "name": "Western Plaguelands"
+ },
+ "33": {
+  "name": "Stranglethorn Vale"
+ },
+ "36": {
+  "name": "Alterac Mountains"
+ },
+ "38": {
+  "name": "Loch Modan"
+ },
+ "40": {
+  "name": "Westfall"
+ },
+ "41": {
+  "name": "Deadwind Pass"
+ },
+ "44": {
+  "name": "Redridge Mountains"
+ },
+ "45": {
+  "name": "Arathi Highlands"
+ },
+ "46": {
+  "name": "Burning Steppes"
+ },
+ "47": {
+  "name": "The Hinterlands"
+ },
+ "51": {
+  "name": "Searing Gorge"
+ },
+ "85": {
+  "name": "Tirisfal Glades"
+ },
+ "130": {
+  "name": "Silverpine Forest"
+ },
+ "139": {
+  "name": "Eastern Plaguelands"
+ },
+ "141": {
+  "name": "Teldrassil"
+ },
+ "148": {
+  "name": "Darkshore"
+ },
+ "209": {
+  "name": "Shadowfang Keep"
+ },
+ "215": {
+  "name": "Mulgore"
+ },
+ "267": {
+  "name": "Hillsbrad Foothills"
+ },
+ "331": {
+  "name": "Ashenvale"
+ },
+ "357": {
+  "name": "Feralas"
+ },
+ "361": {
+  "name": "Felwood"
+ },
+ "400": {
+  "name": "Thousand Needles"
+ },
+ "405": {
+  "name": "Desolace"
+ },
+ "406": {
+  "name": "Stonetalon Mountains"
+ },
+ "440": {
+  "name": "Tanaris"
+ },
+ "490": {
+  "name": "Un'Goro Crater"
+ },
+ "491": {
+  "name": "Razorfen Kraul"
+ },
+ "493": {
+  "name": "Moonglade"
+ },
+ "618": {
+  "name": "Winterspring"
+ },
+ "717": {
+  "name": "The Stockade"
+ },
+ "718": {
+  "name": "Wailing Caverns"
+ },
+ "719": {
+  "name": "Blackfathom Deeps"
+ },
+ "721": {
+  "name": "Gnomeregan"
+ },
+ "722": {
+  "name": "Razorfen Downs"
+ },
+ "796": {
+  "name": "Scarlet Monastery"
+ },
+ "1176": {
+  "name": "Zul'Farrak"
+ },
+ "1337": {
+  "name": "Uldaman"
+ },
+ "1377": {
+  "name": "Silithus"
+ },
+ "1477": {
+  "name": "The Temple of Atal'Hakkar"
+ },
+ "1497": {
+  "name": "Undercity"
+ },
+ "1519": {
+  "name": "Stormwind City"
+ },
+ "1537": {
+  "name": "Ironforge"
+ },
+ "1581": {
+  "name": "The Deadmines"
+ },
+ "1583": {
+  "name": "Blackrock Spire"
+ },
+ "1584": {
+  "name": "Blackrock Depths"
+ },
+ "1637": {
+  "name": "Orgrimmar"
+ },
+ "1638": {
+  "name": "Thunder Bluff"
+ },
+ "1657": {
+  "name": "Darnassus"
+ },
+ "1977": {
+  "name": "Zul'Gurub"
+ },
+ "2017": {
+  "name": "Stratholme"
+ },
+ "2057": {
+  "name": "Scholomance"
+ },
+ "2100": {
+  "name": "Maraudon"
+ },
+ "2437": {
+  "name": "Ragefire Chasm"
+ },
+ "2557": {
+  "name": "Dire Maul"
+ },
+ "2597": {
+  "name": "Alterac Valley"
+ },
+ "2677": {
+  "name": "Blackwing Lair"
+ },
+ "2717": {
+  "name": "Molten Core"
+ },
+ "3277": {
+  "name": "Warsong Gulch"
+ },
+ "3358": {
+  "name": "Arathi Basin"
+ },
+ "3428": {
+  "name": "Ahn'Qiraj"
+ },
+ "3429": {
+  "name": "Ruins of Ahn'Qiraj"
+ },
+ "3456": {
+  "name": "Naxxramas"
+ },
+ "15475": {
+  "name": "Demon Fall Canyon"
+ },
+ "15531": {
+  "name": "The Tainted Scar"
+ },
+ "15532": {
+  "name": "Storm Cliffs"
+ },
+ "15809": {
+  "name": "Felwood"
+ },
+ "15825": {
+  "name": "The Crystal Vale"
+ },
+ "15828": {
+  "name": "The Burning of Andorhal"
+ },
+ "15938": {
+  "name": "Starfall Village"
+ },
+ "16018": {
+  "name": "Feralas"
+ },
+ "16029": {
+  "name": "The Hinterlands"
+ },
+ "16074": {
+  "name": "Karazhan Crypts"
+ },
+ "16114": {
+  "name": "Deadwind Pass"
+ },
+ "16119": {
+  "name": "Duskwood"
+ },
+ "16169": {
+  "name": "Ashenvale"
+ },
+ "16236": {
+  "name": "Scarlet Enclave"
+ }
+}
