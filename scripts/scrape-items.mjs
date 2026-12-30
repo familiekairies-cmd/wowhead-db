@@ -93,6 +93,12 @@ if (LISTING_DEADLINE_MIN > 0) {
   console.error(`Listing deadline: ${LISTING_DEADLINE_MIN} minutes; whatever the tree has not reached is left to the sitemap.`);
 }
 
+// LISTING_MODE=sitemap skips the partition tree and takes the ids from the
+// item sitemap. Retail has to walk 180,449 ids in windows of 1,000; the
+// sitemap carries the same ids in one request.
+const SKIP_TREE = process.env.LISTING_MODE === 'sitemap';
+if (SKIP_TREE) console.error('LISTING_MODE=sitemap — item ids come from the sitemap, not the partition tree.');
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const warnings = [];
 
@@ -175,7 +181,11 @@ async function scrapeTree(prefix, pinned, dims, depth = 0) {
   await sleep(PAUSE_MS);
 
   const overCap = chunk.items.length >= CAP || chunk.truncated;
-  if (!overCap || depth >= MAX_DEPTH || dims.length === 0) {
+  // Past the listing deadline, stop splitting: a window that still holds more
+  // than the cap is kept as it is instead of spawning a subtree that would
+  // run for hours. The sitemap is what completes the list.
+  const outOfTime = overCap && listingOutOfTime();
+  if (!overCap || depth >= MAX_DEPTH || dims.length === 0 || outOfTime) {
     if (overCap) {
       warnings.push(`Filters [${filtersFor(dims[0]).join('/')}] still hold ${chunk.total} rows after all splits — results are partial there (${chunk.url})`);
     }
@@ -188,6 +198,7 @@ async function scrapeTree(prefix, pinned, dims, depth = 0) {
   if (dim.kind === 'values') {
     const merged = { items: [], leafTotals: [], appliedLeaves: 0 };
     for (const v of dim.values) {
+      if (listingOutOfTime()) break;
       const child = await scrapeTree([...prefix, `${dim.filter}:${v}`], pinned, rest, depth + 1);
       merged.items.push(...child.items);
       merged.leafTotals.push(...child.leafTotals);
@@ -255,7 +266,7 @@ function absorb(tree, label, probeTotal) {
 }
 
 // ── 2+3+4. Quality buckets, adaptively split ───────────────────────────────
-for (let q = 0; q < QUALITY_NAMES.length; q++) {
+for (let q = 0; !SKIP_TREE && q < QUALITY_NAMES.length; q++) {
   if (listingOutOfTime()) {
     warnings.push(`Listing deadline reached after ${q}/${QUALITY_NAMES.length} quality buckets — the sitemap must cover the rest.`);
     break;
@@ -284,7 +295,7 @@ for (let q = 0; q < QUALITY_NAMES.length; q++) {
 // ── 5. Safety net: a full pass without the quality filter ───────────────────
 // Qualities whose filter Wowhead ignores (Heirloom here) are invisible to the
 // buckets above; a plain req-level/item-level partition of /items covers them.
-if (leafTotalSum < grandTotal && !listingOutOfTime()) {
+if (!SKIP_TREE && leafTotalSum < grandTotal && !listingOutOfTime()) {
   console.error(`\nQuality buckets account for ${leafTotalSum}/${grandTotal} — running a fallback pass over the unfiltered listing...`);
   const fallback = await scrapeTree([], [], [REQ_LEVEL, ITEM_LEVEL, ITEM_CLASS, SLOT]);
   absorb(fallback, '(fallback: no quality filter)', undefined);
