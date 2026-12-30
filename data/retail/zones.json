@@ -219,7 +219,8 @@
   "name": "Uldaman"
  },
  "1377": {
-  "name": "Silithus"
+  "name": "Silithus",
+  "uiMapId": 81
  },
  "1477": {
   "name": "Sunken Temple"
@@ -272,6 +273,9 @@
  "2159": {
   "name": "Onyxia's Lair"
  },
+ "2257": {
+  "name": "Deeprun Tram"
+ },
  "2366": {
   "name": "The Black Morass"
  },
@@ -303,10 +307,12 @@
   "name": "Ruins of Ahn'Qiraj"
  },
  "3430": {
-  "name": "Eversong Woods (Burning Crusade)"
+  "name": "Eversong Woods (Burning Crusade)",
+  "uiMapId": 94
  },
  "3433": {
-  "name": "Ghostlands"
+  "name": "Ghostlands",
+  "uiMapId": 95
  },
  "3456": {
   "name": "Naxxramas"
@@ -315,43 +321,53 @@
   "name": "Karazhan"
  },
  "3483": {
-  "name": "Hellfire Peninsula"
+  "name": "Hellfire Peninsula",
+  "uiMapId": 100
  },
  "3487": {
-  "name": "Silvermoon City (Burning Crusade)"
+  "name": "Silvermoon City (Burning Crusade)",
+  "uiMapId": 110
  },
  "3510": {
   "name": "Amani Catacombs"
  },
  "3518": {
-  "name": "Nagrand"
+  "name": "Nagrand",
+  "uiMapId": 107
  },
  "3519": {
-  "name": "Terokkar Forest"
+  "name": "Terokkar Forest",
+  "uiMapId": 108
  },
  "3520": {
-  "name": "Shadowmoon Valley"
+  "name": "Shadowmoon Valley",
+  "uiMapId": 104
  },
  "3521": {
-  "name": "Zangarmarsh"
+  "name": "Zangarmarsh",
+  "uiMapId": 102
  },
  "3522": {
   "name": "Blade's Edge Mountains"
  },
  "3523": {
-  "name": "Netherstorm"
+  "name": "Netherstorm",
+  "uiMapId": 109
  },
  "3524": {
-  "name": "Azuremyst Isle"
+  "name": "Azuremyst Isle",
+  "uiMapId": 97
  },
  "3525": {
-  "name": "Bloodmyst Isle"
+  "name": "Bloodmyst Isle",
+  "uiMapId": 106
  },
  "3537": {
   "name": "Borean Tundra"
  },
  "3557": {
-  "name": "The Exodar"
+  "name": "The Exodar",
+  "uiMapId": 103
  },
  "3562": {
   "name": "Hellfire Ramparts"
@@ -363,7 +379,8 @@
   "name": "Serpentshrine Cavern"
  },
  "3703": {
-  "name": "Shattrath City"
+  "name": "Shattrath City",
+  "uiMapId": 111
  },
  "3711": {
   "name": "Sholazar Basin"
@@ -373,6 +390,9 @@
  },
  "3714": {
   "name": "The Shattered Halls"
+ },
+ "3715": {
+  "name": "The Steamvault"
  },
  "3716": {
   "name": "The Underbog"
@@ -431,6 +451,12 @@
  "4197": {
   "name": "Wintergrasp"
  },
+ "4228": {
+  "name": "The Oculus"
+ },
+ "4264": {
+  "name": "Halls of Stone"
+ },
  "4265": {
   "name": "The Nexus"
  },
@@ -443,8 +469,14 @@
  "4298": {
   "name": "Plaguelands: The Scarlet Enclave"
  },
+ "4384": {
+  "name": "Strand of the Ancients"
+ },
  "4395": {
   "name": "Dalaran"
+ },
+ "4415": {
+  "name": "The Violet Hold"
  },
  "4416": {
   "name": "Gundrak"
@@ -465,11 +497,17 @@
   "name": "Southern Barrens",
   "uiMapId": 199
  },
+ "4710": {
+  "name": "Isle of Conquest"
+ },
  "4714": {
   "name": "Gilneas"
  },
  "4720": {
   "name": "The Lost Isles"
+ },
+ "4723": {
+  "name": "Trial of the Champion"
  },
  "4737": {
   "name": "Kezan"
@@ -479,6 +517,9 @@
  },
  "4755": {
   "name": "Gilneas City"
+ },
+ "4809": {
+  "name": "The Forge of Souls"
  },
  "4812": {
   "name": "Icecrown Citadel"
@@ -523,6 +564,9 @@
  "5094": {
   "name": "Blackwing Descent"
  },
+ "5095": {
+  "name": "Tol Barad"
+ },
  "5144": {
   "name": "Shimmering Expanse"
  },
@@ -546,6 +590,9 @@
  "5351": {
   "name": "Ruins of Gilneas City"
  },
+ "5389": {
+  "name": "Tol Barad Peninsula"
+ },
  "5396": {
   "name": "Lost City of the Tol'vir"
  },
@@ -557,6 +604,9 @@
  },
  "5695": {
   "name": "Ahn'Qiraj: The Fallen Kingdom"
+ },
+ "5723": {
+  "name": "Firelands"
  },
  "5736": {
   "name": "The Wandering Isle"
@@ -572,6 +622,9 @@
  },
  "5841": {
   "name": "Kun-Lai Summit"
+ },
+ "5842": {
+  "name": "Townlong Steppes"
  },
  "5844": {
   "name": "Hour of Twilight"
@@ -613,6 +666,9 @@
  "6176": {
   "name": "Coldridge Valley"
  },
+ "6298": {
+  "name": "Brawl'gar Arena"
+ },
  "6450": {
   "uiMapId": 460,
   "name": "Shadowglen"
@@ -634,14 +690,19 @@
   "name": "Deathknell"
  },
  "6455": {
-  "name": "Sunstrider Isle"
+  "name": "Sunstrider Isle",
+  "uiMapId": 467
  },
  "6456": {
-  "name": "Ammen Vale"
+  "name": "Ammen Vale",
+  "uiMapId": 468
  },
  "6457": {
   "name": "New Tinkertown",
   "uiMapId": 469
+ },
+ "6507": {
+  "name": "Isle of Thunder"
  },
  "6510": {
   "name": "The Deadmines"
@@ -694,6 +755,9 @@
  "7004": {
   "name": "Frostwall"
  },
+ "7025": {
+  "name": "Tanaan Jungle"
+ },
  "7078": {
   "name": "Lunarfall"
  },
@@ -745,6 +809,9 @@
  "8443": {
   "name": "Return to Karazhan"
  },
+ "8485": {
+  "name": "Ashran"
+ },
  "8499": {
   "name": "Zuldazar"
  },
@@ -759,6 +826,9 @@
  },
  "8568": {
   "name": "Boralus"
+ },
+ "8638": {
+  "name": "Antorus, the Burning Throne"
  },
  "8670": {
   "name": "Dazar'alor"
@@ -838,6 +908,9 @@
  "10473": {
   "name": "Arcantina"
  },
+ "10488": {
+  "name": "Vision of Stormwind"
+ },
  "10522": {
   "name": "Ny'alotha, the Waking City"
  },
@@ -849,6 +922,9 @@
  },
  "10581": {
   "name": "Darkmaul Citadel"
+ },
+ "10638": {
+  "name": "Karazhan Catacombs"
  },
  "10833": {
   "name": "Uldum"
@@ -888,6 +964,9 @@
  },
  "13647": {
   "name": "Thaldraszus"
+ },
+ "13844": {
+  "name": "Traitor's Rest"
  },
  "13862": {
   "name": "Valdrakken"
@@ -971,6 +1050,9 @@
  "15543": {
   "name": "The Wandering Isle"
  },
+ "15716": {
+  "name": "Arathi Highlands"
+ },
  "15781": {
   "name": "Tazavesh, the Veiled Market"
  },
@@ -982,6 +1064,9 @@
  },
  "15921": {
   "name": "The Den"
+ },
+ "15942": {
+  "name": "Vision of Stormwind"
  },
  "15947": {
   "name": "Zul'Aman"

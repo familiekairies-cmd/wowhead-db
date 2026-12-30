@@ -1,4 +1,5 @@
 {"id":119,"name":"Abercrombie's Crate","type":3,"zones":[10]}
+{"id":249,"name":"Crate of Foodstuffs","type":3,"zones":[490]}
 {"id":271,"name":"Miners' League Crates","type":3,"zones":[38]}
 {"id":272,"name":"MacGrann's Meat Locker","type":3,"zones":[1]}
 {"id":276,"name":"Shimmerweed Basket","type":3,"zones":[1]}
@@ -26,7 +27,11 @@
 {"id":1765,"name":"Worn Wooden Chest","type":3,"zones":[36,267]}
 {"id":2040,"name":"Mithril Deposit","type":-4,"skill":1,"zones":[3,51,400]}
 {"id":2041,"name":"Liferoot","type":-3,"skill":1,"zones":[28,33,139]}
+{"id":2042,"name":"Fadeleaf","type":-3,"skill":1,"zones":[15,357,5287]}
 {"id":2043,"name":"Khadgar's Whisker","type":-3,"skill":1,"zones":[28,139,357]}
+{"id":2044,"name":"Dragon's Teeth","type":-3,"skill":1,"zones":[3,6109]}
+{"id":2045,"name":"Stranglekelp","type":-3,"skill":1,"zones":[11,40,400]}
+{"id":2046,"name":"Goldthorn","type":-3,"skill":1,"zones":[15,45,47]}
 {"id":2047,"name":"Truesilver Deposit","type":-4,"skill":1,"zones":[46,400,618]}
 {"id":2068,"name":"Pupellyverbos Port","type":3,"zones":[47]}
 {"id":2086,"name":"Bloodsail Charts","type":3,"zones":[5287,5339]}
@@ -121,6 +126,7 @@
 {"id":123848,"name":"Ooze Covered Thorium Vein","type":-4,"skill":1,"zones":[357,490]}
 {"id":124388,"name":"Garrett Family Chest","type":3,"zones":[1337]}
 {"id":125477,"name":"Conspicuous Urn","type":3,"zones":[1337]}
+{"id":126158,"name":"Tallonkai's Dresser","type":3,"zones":[141]}
 {"id":126260,"name":"Ancient Chest","type":3,"zones":[1337]}
 {"id":128308,"name":"Shallow Grave","type":3,"zones":[1176]}
 {"id":131978,"name":"Large Mithril Bound Chest","type":-8,"zones":[1337]}
@@ -139,18 +145,87 @@
 {"id":142191,"name":"Horde Supply Crate","type":3,"zones":[47,6134]}
 {"id":142344,"name":"Artificial Extrapolator","type":3,"zones":[721]}
 {"id":142477,"name":"Thermaplugg's Safe","type":3,"zones":[721]}
+{"id":144064,"name":"Gordunni Dirt Mound","type":3,"zones":[357]}
 {"id":148499,"name":"Felix's Box","type":3,"zones":[1,6176]}
 {"id":152608,"name":"Kolkar's Booty","type":3,"zones":[17]}
+{"id":152620,"name":"Azsharite Formation","type":3,"zones":[16]}
 {"id":153123,"name":"Kim'jael's Equipment","type":3,"zones":[16]}
 {"id":153468,"name":"Large Mithril Bound Chest","type":-5,"skill":15,"zones":[1583,2017,2557]}
+{"id":154357,"name":"Glinting Mud","type":3,"zones":[44]}
+{"id":157936,"name":"Un'Goro Dirt Pile","type":3,"zones":[490]}
+{"id":160836,"name":"Relic Coffer","type":3,"zones":[1584]}
 {"id":160845,"name":"Dark Coffer","type":3,"zones":[1584]}
+{"id":161513,"name":"Farm Chicken Egg","type":-8,"zones":[12,40,85]}
+{"id":161527,"name":"Dinosaur Bone","type":3,"zones":[490]}
+{"id":164658,"name":"Blue Power Crystal","type":3,"zones":[1,490]}
+{"id":164659,"name":"Green Power Crystal","type":3,"zones":[1,490]}
+{"id":164660,"name":"Red Power Crystal","type":3,"zones":[1,490]}
+{"id":164661,"name":"Yellow Power Crystal","type":3,"zones":[490]}
+{"id":164690,"name":"Krom'zar's Banner","type":3,"zones":[17]}
+{"id":164798,"name":"Evoroot","type":3,"zones":[357]}
+{"id":164958,"name":"Bloodpetal Sprout","type":3,"zones":[1,490]}
+{"id":165554,"name":"Heart of the Mountain","type":3,"zones":[1584]}
 {"id":165658,"name":"Dark Iron Deposit","type":-4,"skill":1,"zones":[1584,2717]}
+{"id":165738,"name":"Dark Iron Ale Mug","type":3,"zones":[1584]}
+{"id":165739,"name":"Grim Guzzler Boar","type":3,"zones":[1584]}
+{"id":166863,"name":"Fresh Threshadon Carcass","type":3,"zones":[490]}
+{"id":169243,"name":"Chest of The Seven","type":-8,"zones":[1584]}
+{"id":173232,"name":"Blacksmithing Plans","type":3,"zones":[1584,2017]}
+{"id":175382,"name":"Doomrigger's Coffer","type":3,"zones":[1583]}
+{"id":175385,"name":"Darkstone Tablet","type":3,"zones":[1583]}
 {"id":175404,"name":"Rich Thorium Vein","type":-4,"skill":1,"zones":[8,618,1377]}
+{"id":175588,"name":"Spire Spider Egg","type":3,"zones":[1583]}
+{"id":175708,"name":"Crossroads Supply Crate","type":3,"zones":[1,17]}
+{"id":175886,"name":"Roughshod Pike","type":3,"zones":[1583]}
+{"id":175949,"name":"Fifth Mosh'aru Tablet","type":3,"zones":[1583]}
+{"id":175950,"name":"Sixth Mosh'aru Tablet","type":3,"zones":[1583]}
+{"id":175965,"name":"Frostwhisper's Embalming Fluid","type":3,"zones":[2057]}
+{"id":175966,"name":"Enchanted Scarlet Thread","type":3,"zones":[2017]}
+{"id":175970,"name":"Unforged Runic Breastplate","type":3,"zones":[1583]}
+{"id":176089,"name":"Unfired Plate Gauntlets","type":3,"zones":[1583]}
+{"id":176116,"name":"Pamela's Doll's Head","type":50,"skill":0,"zones":[139]}
+{"id":176142,"name":"Pamela's Doll's Left Side","type":50,"skill":0,"zones":[139]}
+{"id":176143,"name":"Pamela's Doll's Right Side","type":50,"skill":0,"zones":[139]}
+{"id":176145,"name":"Joseph Redpath's Monument","type":3,"zones":[28]}
+{"id":176150,"name":"Musty Tome","type":3,"zones":[28]}
+{"id":176206,"name":"Davil's Libram","type":3,"zones":[28,139]}
+{"id":176207,"name":"Redpath's Shield","type":3,"zones":[28,139]}
+{"id":176208,"name":"Horgus' Skull","type":3,"zones":[139]}
+{"id":176209,"name":"Shattered Sword of Marduk","type":3,"zones":[139]}
+{"id":176215,"name":"Cannonball Stack","type":3,"zones":[2017,5389]}
+{"id":176249,"name":"Scourge Data","type":3,"zones":[2017]}
+{"id":176360,"name":"Postbox Parcel","type":3,"zones":[2017]}
+{"id":176484,"name":"The Deed to Brill","type":3,"zones":[2057]}
+{"id":176485,"name":"The Deed to Caer Darrow","type":3,"zones":[2057]}
+{"id":176486,"name":"The Deed to Southshore","type":3,"zones":[2057]}
+{"id":176487,"name":"The Deed to Tarren Mill","type":3,"zones":[2057]}
 {"id":176582,"name":"Shellfish Trap","type":3,"zones":[405]}
+{"id":176583,"name":"Golden Sansam","type":-3,"skill":1,"zones":[8,361,3483]}
+{"id":176584,"name":"Dreamfoil","type":-3,"skill":1,"zones":[4,361,1377]}
+{"id":176586,"name":"Mountain Silversage","type":-3,"skill":1,"zones":[490,618,3483]}
+{"id":176587,"name":"Sorrowmoss","type":-3,"skill":1,"zones":[8]}
+{"id":176588,"name":"Icecap","type":-3,"skill":1,"zones":[1,618]}
+{"id":176589,"name":"Black Lotus","type":-3,"skill":1,"zones":[4,139,1377]}
+{"id":176630,"name":"Keepsake of Remembrance","type":3,"zones":[45]}
+{"id":176751,"name":"Kodo Bones","type":3,"zones":[405]}
+{"id":176785,"name":"Ammo Crate","type":3,"zones":[1]}
 {"id":176793,"name":"Bundle of Wood","type":3,"zones":[12]}
 {"id":176944,"name":"Old Treasure Chest","type":-8,"zones":[2057]}
+{"id":177287,"name":"Unfinished Painting","type":3,"zones":[2017]}
 {"id":177388,"name":"Ooze Covered Rich Thorium Vein","type":-4,"skill":215,"zones":[1377]}
+{"id":177784,"name":"Giant Softshell Clam","type":3,"zones":[405]}
+{"id":177789,"name":"Augustus' Receipt Book","type":3,"zones":[139]}
+{"id":177964,"name":"Fathom Stone","type":3,"zones":[719]}
 {"id":178084,"name":"Felix's Chest","type":3,"zones":[1,6176]}
+{"id":178085,"name":"Felix's Bucket of Bolts","type":3,"zones":[1,6176]}
+{"id":178087,"name":"Thazz'ril's Pick","type":3,"zones":[14]}
+{"id":178144,"name":"Troll Chest","type":3,"zones":[1,331]}
+{"id":178227,"name":"Murgut's Totem Basket","type":3,"zones":[331]}
+{"id":178609,"name":"Holiday Snow","type":3,"zones":[1,267,618]}
+{"id":178784,"name":"Coldtooth Supplies","type":3,"zones":[2597,10458]}
+{"id":178785,"name":"Irondeep Supplies","type":3,"zones":[2597,10458]}
+{"id":179024,"name":"Stormpike Banner","type":3,"zones":[2597,10458]}
+{"id":179025,"name":"Frostwolf Banner","type":3,"zones":[2597,10458]}
 {"id":179486,"name":"Battered Footlocker","type":-8,"zones":[11]}
 {"id":179487,"name":"Waterlogged Footlocker","type":-8,"zones":[44,331]}
 {"id":179488,"name":"Battered Footlocker","type":-8,"zones":[11]}
@@ -160,9 +235,31 @@
 {"id":179496,"name":"Dented Footlocker","type":-8,"zones":[440]}
 {"id":179498,"name":"Scarlet Footlocker","type":-8,"zones":[139]}
 {"id":179501,"name":"Knot Thimblejack's Cache","type":3,"zones":[2557]}
+{"id":179526,"name":"Warpwood Pod","type":3,"zones":[2557]}
+{"id":179545,"name":"The Prince's Chest","type":3,"zones":[2557]}
 {"id":179547,"name":"A Dusty Tome","type":3,"zones":[2557]}
+{"id":179553,"name":"Core Fragment","type":3,"zones":[1584]}
+{"id":179559,"name":"Felvine Shard","type":3,"zones":[2557]}
 {"id":179564,"name":"Gordok Tribute","type":3,"zones":[2557]}
 {"id":179697,"name":"Arena Treasure Chest","type":3,"zones":[5287,5339]}
+{"id":179703,"name":"Cache of the Firelord","type":-8,"zones":[2717,5723]}
+{"id":179828,"name":"Dark Iron Pillow","type":3,"zones":[51]}
+{"id":179832,"name":"Pillamaster's Ornate Pillow","type":3,"zones":[51]}
+{"id":179914,"name":"Pile of Bones","type":3,"zones":[47,210]}
+{"id":179922,"name":"Vessel of Tainted Blood","type":3,"zones":[47]}
+{"id":180370,"name":"Harvest Fruit","type":3,"zones":[1,14]}
+{"id":180371,"name":"Harvest Fish","type":3,"zones":[1,14]}
+{"id":180372,"name":"Harvest Boar","type":3,"zones":[1,14]}
+{"id":180373,"name":"Harvest Nectar","type":3,"zones":[1,14]}
+{"id":180435,"name":"Noggle's Satchel","type":3,"zones":[1377]}
+{"id":180436,"name":"Twilight Tablet Fragment","type":3,"zones":[1,1377]}
+{"id":180510,"name":"Solanian's Scrying Orb","type":-8,"zones":[3430,6455]}
+{"id":180511,"name":"Scroll of Scourge Magic","type":-8,"zones":[3430,6455]}
+{"id":180512,"name":"Solanian's Journal","type":-8,"zones":[3430,6455]}
+{"id":180523,"name":"Apple Bob","type":-9,"zones":[4395,9598,14753]}
+{"id":181068,"name":"Small Obsidian Chunk","type":-4,"skill":1,"zones":[3428,3429]}
+{"id":181069,"name":"Large Obsidian Chunk","type":-4,"skill":1,"zones":[3428,3429]}
+{"id":181085,"name":"Stratholme Supply Crate","type":-8,"zones":[2017]}
 {"id":181248,"name":"Copper Vein","type":-4,"skill":1,"zones":[3433]}
 {"id":181249,"name":"Tin Vein","type":-4,"skill":1,"zones":[3433]}
 {"id":181665,"name":"Burial Chest","type":-8,"zones":[3433,3510]}
@@ -170,11 +267,20 @@
 {"id":181757,"name":"Stillpine Grain","type":3,"zones":[3524]}
 {"id":181771,"name":"Corrupted Crystal","type":-8,"zones":[3525]}
 {"id":181798,"name":"Fel Iron Chest","type":3,"zones":[3483,3519,3521]}
+{"id":181800,"name":"Heavy Fel Iron Chest","type":3,"zones":[3483,3518,3522]}
+{"id":181802,"name":"Adamantite Bound Chest","type":3,"zones":[3518,3519,3523]}
+{"id":181804,"name":"Felsteel Chest","type":3,"zones":[3518,3523]}
+{"id":184716,"name":"Coilskar Chest","type":3,"zones":[3520]}
+{"id":184740,"name":"Wicker Chest","type":-8,"zones":[3521]}
+{"id":184741,"name":"Dented Footlocker","type":-8,"zones":[3518]}
 {"id":184793,"name":"Primitive Chest","type":-8,"zones":[3433]}
 {"id":184980,"name":"Felhound Poo","type":3,"zones":[3483]}
 {"id":185168,"name":"Reinforced Fel Iron Chest","type":3,"zones":[3562]}
+{"id":185219,"name":"Bloodstone Signal Fire","type":-9,"zones":[3519]}
 {"id":185523,"name":"Mound of Dirt","type":3,"zones":[3525,15947]}
+{"id":187432,"name":"Alliance Flag","type":-9,"zones":[2597,4384,4710]}
 {"id":190173,"name":"Frozen Herb","type":-3,"skill":1,"zones":[65,66,4197]}
+{"id":190663,"name":"Dark Runed Chest","type":3,"zones":[4100]}
 {"id":194431,"name":"Dead Fish","type":-8,"zones":[8499,8670]}
 {"id":195111,"name":"Oso's Chest","type":3,"zones":[331]}
 {"id":195224,"name":"Stolen Silver Lockbox","type":3,"zones":[17]}
@@ -182,6 +288,7 @@
 {"id":196472,"name":"Grandma's Good Clothes","type":3,"zones":[4714,4755,5351]}
 {"id":196810,"name":"Shipwright's Tools","type":3,"zones":[4714,4755,5351]}
 {"id":201594,"name":"Koroth's Banner","type":3,"zones":[4714,4755,5351]}
+{"id":201616,"name":"Gas Release Valve","type":-9,"zones":[4812]}
 {"id":201939,"name":"Worn Coffer","type":3,"zones":[4714,4755,5351]}
 {"id":201977,"name":"The Biggest Egg Ever","type":3,"zones":[4720]}
 {"id":202553,"name":"Kaja'Cola Zero-One","type":3,"zones":[4720]}
@@ -191,6 +298,7 @@
 {"id":202648,"name":"Kul Tiras Treasure","type":3,"zones":[1,14]}
 {"id":203129,"name":"Pilfered Supplies","type":3,"zones":[1,5841]}
 {"id":203130,"name":"Pilfered Supplies","type":3,"zones":[1]}
+{"id":203229,"name":"Allistarjian Vault","type":3,"zones":[4]}
 {"id":204591,"name":"Muddy Journal Page","type":3,"zones":[10]}
 {"id":205098,"name":"Ball and Chain","type":-9,"zones":[1581,5042,6510]}
 {"id":206085,"name":"Frozen Herb","type":-3,"skill":1,"zones":[267]}
@@ -238,22 +346,36 @@
 {"id":235986,"name":"Gold Coins","type":3,"zones":[7078,13862,14771]}
 {"id":235987,"name":"Gold Coins","type":3,"zones":[10565,13862,14771]}
 {"id":241908,"name":"Prince's Plunder","type":3,"zones":[7334]}
+{"id":243911,"name":"Snow Mound","type":-8,"zones":[6720]}
 {"id":245232,"name":"Ending Treasure Chest","type":3,"zones":[1537,4395,13862]}
 {"id":246387,"name":"Torch","type":-9,"zones":[7502]}
 {"id":246518,"name":"Waterlogged Chest","type":-8,"zones":[7334]}
 {"id":248854,"name":"Desmond's Lockbox","type":-8,"zones":[7502]}
+{"id":253069,"name":"Blacker Lotus","type":-3,"skill":1,"zones":[139]}
 {"id":259803,"name":"Recipe Fragment","type":-9,"zones":[130]}
+{"id":276401,"name":"Alliance Banner","type":-9,"zones":[2597]}
+{"id":289540,"name":"Horde Banner","type":-9,"zones":[2597]}
 {"id":310709,"name":"Waterlogged Chest","type":-8,"zones":[12]}
 {"id":325419,"name":"Purse","type":50,"skill":0,"zones":[10052]}
 {"id":326651,"name":"Catapult","type":-9,"zones":[10424]}
 {"id":327146,"name":"Harpy Totem","type":-9,"zones":[10424]}
 {"id":339770,"name":"Abandoned Treasure Chest","type":-8,"zones":[10424]}
+{"id":358375,"name":"Snow Patch","type":3,"zones":[1519,7502,14771]}
+{"id":375244,"name":"Frigid Bubble Poppy","type":50,"skill":0,"zones":[13644,13645,13646]}
+{"id":380533,"name":"Snow Covered Scroll","type":3,"zones":[13646]}
+{"id":381200,"name":"Frigid Writhebark","type":50,"skill":0,"zones":[13645,13646,13844]}
+{"id":381201,"name":"Frigid Saxifrage","type":50,"skill":0,"zones":[13644,13646,14433]}
+{"id":381214,"name":"Frigid Hochenblume","type":50,"skill":0,"zones":[13644,13645,13646]}
+{"id":382075,"name":"Frozen Herb","type":50,"skill":0,"zones":[13644,13645,13646]}
 {"id":382399,"name":"Fishing Pole","type":3,"zones":[13646]}
+{"id":387500,"name":"Chilly Snowman","type":3,"zones":[14433]}
 {"id":398698,"name":"Squeaking Swiss","type":3,"zones":[14022]}
 {"id":404260,"name":"Riddle Solved!","type":3,"zones":[13644]}
 {"id":409458,"name":"Lost Fishing Supplies","type":50,"skill":0,"zones":[14529]}
 {"id":469985,"name":"Ice Block","type":-9,"zones":[4742]}
 {"id":476071,"name":"Unsupervised Takeout","type":3,"zones":[15347]}
+{"id":547286,"name":"Snow Patch","type":3,"zones":[1537,1637,15969]}
+{"id":547288,"name":"Snow Mound","type":3,"zones":[1537,14771,15969]}
 {"id":571494,"name":"Giant Growth Potion","type":3,"zones":[10473]}
 {"id":571495,"name":"Savory Deviate Delight","type":3,"zones":[10473]}
 {"id":571554,"name":"Giant Growth Potion","type":3,"zones":[10473]}
