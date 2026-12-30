@@ -60,7 +60,8 @@
   "uiMapId": 52
  },
  "41": {
-  "name": "Deadwind Pass"
+  "name": "Deadwind Pass",
+  "uiMapId": 42
  },
  "44": {
   "name": "Redridge Mountains",
@@ -79,7 +80,8 @@
   "uiMapId": 26
  },
  "51": {
-  "name": "Searing Gorge"
+  "name": "Searing Gorge",
+  "uiMapId": 32
  },
  "65": {
   "name": "Dragonblight"
@@ -136,7 +138,8 @@
   "uiMapId": 69
  },
  "361": {
-  "name": "Felwood"
+  "name": "Felwood",
+  "uiMapId": 77
  },
  "394": {
   "uiMapId": 116,
@@ -155,10 +158,12 @@
   "uiMapId": 65
  },
  "440": {
-  "name": "Tanaris"
+  "name": "Tanaris",
+  "uiMapId": 71
  },
  "490": {
-  "name": "Un'Goro Crater"
+  "name": "Un'Goro Crater",
+  "uiMapId": 78
  },
  "491": {
   "name": "Razorfen Kraul"
@@ -199,11 +204,15 @@
  "1176": {
   "name": "Zul'Farrak"
  },
+ "1196": {
+  "name": "Utgarde Pinnacle"
+ },
  "1337": {
   "name": "Uldaman"
  },
  "1377": {
-  "name": "Silithus"
+  "name": "Silithus",
+  "uiMapId": 81
  },
  "1477": {
   "name": "The Temple of Atal'Hakkar"
@@ -255,6 +264,9 @@
  },
  "2159": {
   "name": "Onyxia's Lair"
+ },
+ "2257": {
+  "name": "Deeprun Tram"
  },
  "2366": {
   "name": "The Black Morass"
@@ -323,7 +335,8 @@
   "uiMapId": 108
  },
  "3520": {
-  "name": "Shadowmoon Valley"
+  "name": "Shadowmoon Valley",
+  "uiMapId": 104
  },
  "3521": {
   "name": "Zangarmarsh"
@@ -340,7 +353,8 @@
   "uiMapId": 97
  },
  "3525": {
-  "name": "Bloodmyst Isle"
+  "name": "Bloodmyst Isle",
+  "uiMapId": 106
  },
  "3537": {
   "name": "Borean Tundra"
@@ -393,6 +407,12 @@
  "3805": {
   "name": "Zul'Aman"
  },
+ "3820": {
+  "name": "Eye of the Storm"
+ },
+ "3836": {
+  "name": "Magtheridon's Lair"
+ },
  "3845": {
   "name": "Tempest Keep"
  },
@@ -425,6 +445,9 @@
  },
  "4196": {
   "name": "Drak'Tharon Keep"
+ },
+ "4197": {
+  "name": "Wintergrasp"
  },
  "4228": {
   "name": "The Oculus"
@@ -462,6 +485,9 @@
  "4494": {
   "name": "Ahn'kahet: The Old Kingdom"
  },
+ "4500": {
+  "name": "The Eye of Eternity"
+ },
  "4603": {
   "name": "Vault of Archavon"
  },
@@ -479,11 +505,17 @@
  "4720": {
   "name": "The Lost Isles"
  },
+ "4722": {
+  "name": "Trial of the Crusader"
+ },
  "4723": {
   "name": "Trial of the Champion"
  },
  "4737": {
   "name": "Kezan"
+ },
+ "4742": {
+  "name": "Hrothgar's Landing"
  },
  "4755": {
   "name": "Gilneas City"
@@ -514,6 +546,12 @@
  },
  "4950": {
   "name": "Grim Batol"
+ },
+ "4987": {
+  "name": "The Ruby Sanctum"
+ },
+ "5004": {
+  "name": "Throne of the Tides"
  },
  "5034": {
   "name": "Uldum",
@@ -572,6 +610,9 @@
  "5842": {
   "name": "Townlong Steppes"
  },
+ "5844": {
+  "name": "Hour of Twilight"
+ },
  "5861": {
   "name": "Darkmoon Island"
  },
@@ -612,6 +653,12 @@
  "6176": {
   "name": "Coldridge Valley"
  },
+ "6214": {
+  "name": "Siege of Niuzao Temple"
+ },
+ "6298": {
+  "name": "Brawl'gar Arena"
+ },
  "6450": {
   "uiMapId": 460,
   "name": "Shadowglen"
@@ -633,7 +680,8 @@
   "name": "Deathknell"
  },
  "6455": {
-  "name": "Sunstrider Isle"
+  "name": "Sunstrider Isle",
+  "uiMapId": 467
  },
  "6456": {
   "uiMapId": 468,
@@ -646,6 +694,9 @@
  "6500": {
   "name": "Dustwallow Marsh"
  },
+ "6507": {
+  "name": "Isle of Thunder"
+ },
  "6611": {
   "name": "Dalaran"
  },
@@ -657,5 +708,8 @@
  },
  "6757": {
   "name": "Timeless Isle"
+ },
+ "14288": {
+  "name": "Battle for Wintergrasp"
  }
 }

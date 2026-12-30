@@ -17,8 +17,13 @@
 {"id":1735,"name":"Iron Deposit","type":-4,"skill":100,"zones":[45,357,405]}
 {"id":1761,"name":"Hillsbrad Proclamation","type":-9,"zones":[267]}
 {"id":1765,"name":"Worn Wooden Chest","type":3,"zones":[267]}
+{"id":2040,"name":"Mithril Deposit","type":-4,"skill":150,"zones":[3,51,400]}
 {"id":2041,"name":"Liferoot","type":-3,"skill":150,"zones":[15,33,139]}
+{"id":2042,"name":"Fadeleaf","type":-3,"skill":150,"zones":[45,357,5287]}
 {"id":2043,"name":"Khadgar's Whisker","type":-3,"skill":160,"zones":[28,139,357]}
+{"id":2044,"name":"Dragon's Teeth","type":-3,"skill":195,"zones":[3,6109]}
+{"id":2045,"name":"Stranglekelp","type":-3,"skill":85,"zones":[33,40,400]}
+{"id":2046,"name":"Goldthorn","type":-3,"skill":150,"zones":[33,45,357]}
 {"id":2047,"name":"Truesilver Deposit","type":-4,"skill":165,"zones":[3,46,618]}
 {"id":2054,"name":"Tin Vein","type":-4,"skill":50,"zones":[44]}
 {"id":2055,"name":"Copper Vein","type":-4,"skill":1,"zones":[44]}
@@ -140,6 +145,7 @@
 {"id":106319,"name":"Battered Chest","type":3,"zones":[17,38,40]}
 {"id":111095,"name":"Tattered Chest","type":3,"zones":[17,130,3433]}
 {"id":123309,"name":"Ooze Covered Truesilver Deposit","type":-4,"skill":165,"zones":[357,490,1377]}
+{"id":123310,"name":"Ooze Covered Mithril Deposit","type":-4,"skill":150,"zones":[357,400]}
 {"id":123329,"name":"Baelog's Chest","type":3,"zones":[1337]}
 {"id":123848,"name":"Ooze Covered Thorium Vein","type":-4,"skill":200,"zones":[357,490]}
 {"id":128308,"name":"Shallow Grave","type":3,"zones":[2597,3277,3358]}
@@ -163,6 +169,7 @@
 {"id":144072,"name":"Highvale Notes","type":-9,"zones":[47]}
 {"id":144073,"name":"Highvale Report","type":-9,"zones":[47]}
 {"id":148830,"name":"Atal'ai Statue","type":-9,"zones":[1477]}
+{"id":150079,"name":"Mithril Deposit","type":-4,"skill":150,"zones":[4]}
 {"id":150080,"name":"Gold Vein","type":-4,"skill":115,"zones":[4]}
 {"id":150081,"name":"Truesilver Deposit","type":-4,"skill":165,"zones":[4]}
 {"id":150082,"name":"Small Thorium Vein","type":-4,"skill":200,"zones":[4]}
@@ -195,8 +202,13 @@
 {"id":175245,"name":"Father Flame","type":3,"zones":[1583]}
 {"id":175404,"name":"Rich Thorium Vein","type":-4,"skill":215,"zones":[8,618,1377]}
 {"id":175566,"name":"Gloom Weed","type":-3,"skill":1,"zones":[85,6454]}
+{"id":175970,"name":"Unforged Runic Breastplate","type":3,"zones":[1583,2597,3277]}
+{"id":176089,"name":"Unfired Plate Gauntlets","type":3,"zones":[1583]}
 {"id":176213,"name":"Blood of Heroes","type":3,"zones":[28,85,139]}
 {"id":176224,"name":"Supply Crate","type":3,"zones":[2017]}
+{"id":176306,"name":"Cage","type":-9,"zones":[3537,5145]}
+{"id":176325,"name":"Blacksmithing Plans","type":3,"zones":[2017]}
+{"id":176327,"name":"Blacksmithing Plans","type":3,"zones":[2017]}
 {"id":176582,"name":"Shellfish Trap","type":3,"zones":[405]}
 {"id":176583,"name":"Golden Sansam","type":-3,"skill":260,"zones":[8,361,1377]}
 {"id":176584,"name":"Dreamfoil","type":-3,"skill":270,"zones":[4,46,1377]}
@@ -212,6 +224,7 @@
 {"id":176641,"name":"Plaguebloom","type":-3,"skill":285,"zones":[361]}
 {"id":176642,"name":"Arthas' Tears","type":-3,"skill":220}
 {"id":176643,"name":"Small Thorium Vein","type":-4,"skill":200,"zones":[361]}
+{"id":176645,"name":"Mithril Deposit","type":-4,"skill":150,"zones":[361]}
 {"id":176753,"name":"Doom Weed","type":-3,"skill":1,"zones":[85]}
 {"id":176785,"name":"Ammo Crate","type":3,"zones":[1]}
 {"id":176793,"name":"Bundle of Wood","type":3,"zones":[12]}
@@ -251,6 +264,8 @@
 {"id":180372,"name":"Harvest Boar","type":3,"zones":[1,14]}
 {"id":180373,"name":"Harvest Nectar","type":3,"zones":[1]}
 {"id":180374,"name":"Harvest Nectar","type":3,"zones":[14]}
+{"id":180392,"name":"Full Jug","type":3,"zones":[1977]}
+{"id":180523,"name":"Apple Bob","type":-9,"zones":[495,3522,4395]}
 {"id":180654,"name":"Hardpacked Snowdrift","type":3,"zones":[2597]}
 {"id":180690,"name":"Large Scarab Coffer","type":3,"zones":[3428]}
 {"id":180691,"name":"Scarab Coffer","type":3,"zones":[3429]}
@@ -303,6 +318,7 @@
 {"id":184740,"name":"Wicker Chest","type":-5,"skill":300,"zones":[3521]}
 {"id":184741,"name":"Dented Footlocker","type":-5,"skill":325,"zones":[3518]}
 {"id":184793,"name":"Primitive Chest","type":-5,"skill":20,"zones":[3433]}
+{"id":184849,"name":"Cache of the Legion","type":3,"zones":[3849]}
 {"id":184867,"name":"Nether Drake Egg","type":-9,"zones":[3522]}
 {"id":184906,"name":"Power Converter","type":-9,"zones":[3522]}
 {"id":184930,"name":"Solid Fel Iron Chest","type":3,"zones":[3562,3713,3792]}
@@ -319,29 +335,164 @@
 {"id":184941,"name":"Solid Adamantite Chest","type":3,"zones":[3562,3789,3790]}
 {"id":184950,"name":"The First Prophecy","type":-9,"zones":[3522]}
 {"id":184967,"name":"The Second Prophecy","type":-9,"zones":[3522]}
+{"id":184968,"name":"The Third Prophecy","type":-9,"zones":[3522]}
+{"id":185119,"name":"Dust Covered Chest","type":3,"zones":[3457]}
 {"id":185168,"name":"Reinforced Fel Iron Chest","type":3,"zones":[3562]}
+{"id":185169,"name":"Reinforced Fel Iron Chest","type":3,"zones":[3562]}
 {"id":185210,"name":"Cursed Egg","type":-9,"zones":[3519]}
 {"id":185216,"name":"Sapphire Signal Fire","type":-9,"zones":[3519]}
 {"id":185217,"name":"Emerald Signal Fire","type":-9,"zones":[3519]}
 {"id":185218,"name":"Violet Signal Fire","type":-9,"zones":[3519]}
 {"id":185219,"name":"Bloodstone Signal Fire","type":-9,"zones":[3519]}
 {"id":185557,"name":"Ancient Gem Vein","type":-4,"skill":375,"zones":[3606]}
+{"id":185584,"name":"Naj'entus Spine","type":-9,"zones":[3959]}
 {"id":185877,"name":"Nethercite Deposit","type":-4,"skill":275,"zones":[3520]}
 {"id":185881,"name":"Netherdust Bush","type":-3,"skill":350,"zones":[3520]}
+{"id":185900,"name":"Picnic Grill","type":3,"zones":[3487,6214,6622]}
+{"id":185911,"name":"Apexis Shard Formation","type":3,"zones":[3522]}
+{"id":185915,"name":"Netherwing Egg","type":3,"zones":[3520]}
+{"id":186302,"name":"Case of Orcish Grog","type":3,"zones":[3433]}
+{"id":186565,"name":"Ceremonial Dragonflayer Harpoon","type":-9,"zones":[495]}
 {"id":186633,"name":"Gold Coins","type":3,"zones":[3805,6052]}
+{"id":186648,"name":"Hazlek's Trunk","type":-5,"skill":5000,"zones":[3805]}
+{"id":186659,"name":"Water Plant","type":-9,"zones":[495]}
+{"id":186667,"name":"Norkani's Package","type":3,"zones":[3805]}
+{"id":186672,"name":"Kasha's Bag","type":3,"zones":[3805]}
+{"id":186734,"name":"Amani Charm Box","type":3,"zones":[3805]}
+{"id":186739,"name":"Amani Charm Box","type":3,"zones":[3805]}
+{"id":186740,"name":"Amani Charm Box","type":3,"zones":[3805]}
+{"id":186741,"name":"Amani Charm Box","type":3,"zones":[3805]}
 {"id":186744,"name":"Amani Treasure Box","type":3,"zones":[3805]}
+{"id":187021,"name":"Bakkalzu's Satchel","type":3,"zones":[3805]}
+{"id":187072,"name":"Razorthorn Root","type":3,"zones":[3519]}
+{"id":187561,"name":"Arcane Prison","type":-9,"zones":[3537]}
+{"id":187655,"name":"Nerub'ar Egg Sac","type":-9,"zones":[3537]}
+{"id":187662,"name":"\"Elder Kesuk\"","type":-9,"zones":[3537]}
+{"id":187674,"name":"Ith'rix's Hardened Carapace","type":3,"zones":[3537]}
+{"id":187875,"name":"Salrand's Lockbox","type":3,"zones":[3537]}
+{"id":187892,"name":"Ice Chest","type":3,"zones":[3717]}
+{"id":187987,"name":"South Point Station Valve","type":-9,"zones":[3537]}
+{"id":188124,"name":"Ice Chest","type":3,"zones":[3717]}
+{"id":188191,"name":"Ice Chest","type":3,"zones":[3717]}
+{"id":188192,"name":"Ice Chest","type":3,"zones":[3717]}
+{"id":189313,"name":"Wolfsbane Root","type":-9,"zones":[394]}
+{"id":189973,"name":"Goldclover","type":-3,"skill":350,"zones":[394,495,3537]}
+{"id":189976,"name":"Element 115","type":3,"zones":[394]}
+{"id":189978,"name":"Cobalt Deposit","type":-4,"skill":350,"zones":[66,495,3537]}
+{"id":189979,"name":"Rich Cobalt Deposit","type":-4,"skill":375,"zones":[66,495,3537]}
+{"id":189980,"name":"Saronite Deposit","type":-4,"skill":400,"zones":[67,210,3711]}
+{"id":189981,"name":"Rich Saronite Deposit","type":-4,"skill":425,"zones":[67,210,3711]}
+{"id":190169,"name":"Tiger Lily","type":-3,"skill":375,"zones":[394,495,3711]}
+{"id":190170,"name":"Talandra's Rose","type":-3,"skill":385,"zones":[66,4196,4494]}
+{"id":190171,"name":"Lichbloom","type":-3,"skill":425,"zones":[67,210,4197]}
+{"id":190172,"name":"Icethorn","type":-3,"skill":435,"zones":[67,210,4197]}
+{"id":190173,"name":"Frozen Herb","type":-3,"skill":400,"zones":[65]}
+{"id":190174,"name":"Frozen Herb","type":-3,"skill":300,"zones":[4265]}
+{"id":190175,"name":"Frozen Herb","type":-3,"skill":415,"zones":[66,4197]}
+{"id":190176,"name":"Frost Lotus","type":-3,"skill":450,"zones":[4197,4273]}
+{"id":190552,"name":"Ancient Drakkari Chest","type":3,"zones":[66]}
+{"id":190586,"name":"Tribunal Chest","type":3,"zones":[4264]}
+{"id":190618,"name":"Blue Cauldron","type":-9,"zones":[66]}
+{"id":190619,"name":"Purple Cauldron","type":-9,"zones":[66]}
+{"id":190620,"name":"Red Cauldron","type":-9,"zones":[66]}
+{"id":190630,"name":"Green Cauldron","type":-9,"zones":[66]}
+{"id":190663,"name":"Dark Runed Chest","type":3,"zones":[4100]}
+{"id":190695,"name":"Heb'Jin's Drum","type":-9,"zones":[66]}
+{"id":190696,"name":"Mosswalker Possesions","type":3,"zones":[3711]}
+{"id":190700,"name":"Dreadsaber Track","type":-9,"zones":[3711]}
 {"id":190937,"name":"Empty Cauldron","type":3,"zones":[4298]}
 {"id":190947,"name":"New Avalon Registry","type":3,"zones":[4298]}
+{"id":191019,"name":"Adder's Tongue","type":-3,"skill":400,"zones":[3711,4196,4416]}
 {"id":191084,"name":"New Avalon Patrol Schedule","type":3,"zones":[4298]}
+{"id":191133,"name":"Titanium Vein","type":-4,"skill":450,"zones":[67,210,3711]}
+{"id":191303,"name":"Firethorn","type":-3,"skill":360,"zones":[3537]}
+{"id":191349,"name":"Cache of Eregos","type":3,"zones":[4228]}
+{"id":191544,"name":"Rusty Cage","type":-9,"zones":[67]}
+{"id":191820,"name":"Vrykul Banner","type":-9,"zones":[210]}
+{"id":192120,"name":"Loken's Fury","type":-9,"zones":[67]}
+{"id":192121,"name":"Loken's Power","type":-9,"zones":[67]}
+{"id":192122,"name":"Loken's Favor","type":-9,"zones":[67]}
+{"id":192818,"name":"Infused Mushroom","type":-3,"skill":1,"zones":[4395]}
+{"id":192823,"name":"Full Jug of Wine","type":3,"zones":[4395]}
+{"id":192824,"name":"Half Full Glass of Wine","type":3,"zones":[4395]}
+{"id":192825,"name":"Aged Dalaran Limburger","type":3,"zones":[4395]}
+{"id":192827,"name":"Wild Mustard","type":-3,"skill":1,"zones":[4395]}
+{"id":192828,"name":"Crystalsong Carrot","type":-3,"skill":1,"zones":[2817]}
+{"id":192932,"name":"Embalming Fluid","type":-9,"zones":[210]}
+{"id":192933,"name":"Blood Orb","type":-9,"zones":[210]}
+{"id":193025,"name":"Metal Stake","type":-9,"zones":[210]}
+{"id":193060,"name":"Grasping Arm","type":-9,"zones":[210]}
 {"id":193402,"name":"Rusted Prisoner's Footlocker","type":3,"zones":[4395]}
+{"id":193426,"name":"Four Horsemen Chest","type":3,"zones":[3456]}
+{"id":193597,"name":"Dark Runed Chest","type":3,"zones":[4100]}
+{"id":193603,"name":"Cache of Eregos","type":3,"zones":[4228]}
+{"id":193905,"name":"Alexstrasza's Gift","type":3,"zones":[4500]}
+{"id":193967,"name":"Alexstrasza's Gift","type":3,"zones":[4500]}
+{"id":193996,"name":"Tribunal Chest","type":3,"zones":[4264]}
+{"id":193997,"name":"Everfrost Chip","type":3,"zones":[67]}
+{"id":194200,"name":"Rare Cache of Winter","type":3,"zones":[4273]}
+{"id":194201,"name":"Rare Cache of Winter","type":3,"zones":[4273]}
+{"id":194307,"name":"Cache of Winter","type":3,"zones":[4273]}
+{"id":194308,"name":"Cache of Winter","type":3,"zones":[4273]}
 {"id":194309,"name":"Blue Moonstone","type":-9,"zones":[331]}
 {"id":194310,"name":"Green Moonstone","type":-9,"zones":[331]}
 {"id":194311,"name":"Red Moonstone","type":-9,"zones":[331]}
+{"id":194312,"name":"Cache of Storms","type":3,"zones":[4273]}
+{"id":194313,"name":"Cache of Storms","type":3,"zones":[4273]}
+{"id":194314,"name":"Cache of Storms","type":3,"zones":[4273]}
+{"id":194315,"name":"Cache of Storms","type":3,"zones":[4273]}
+{"id":194324,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194325,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194326,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194327,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194328,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194329,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194330,"name":"Freya's Gift","type":3,"zones":[4273]}
+{"id":194331,"name":"Freya's Gift","type":3,"zones":[4273]}
 {"id":194464,"name":"Ritual Gem","type":-9,"zones":[331]}
+{"id":194628,"name":"Celestial Planetarium Access","type":-9,"zones":[4273]}
+{"id":194822,"name":"Gift of the Observer","type":3,"zones":[4273]}
+{"id":194956,"name":"Cache of Innovation","type":3,"zones":[4273]}
+{"id":194957,"name":"Cache of Innovation","type":3,"zones":[4273]}
+{"id":194958,"name":"Cache of Innovation","type":3,"zones":[4273]}
+{"id":195036,"name":"Pure Saronite Deposit","type":-4,"skill":450,"zones":[4273]}
+{"id":195046,"name":"Cache of Living Stone","type":3,"zones":[4273]}
+{"id":195047,"name":"Cache of Living Stone","type":3,"zones":[4273]}
+{"id":195323,"name":"Confessor's Cache","type":3,"zones":[4723]}
+{"id":195374,"name":"Eadric's Cache","type":3,"zones":[4723]}
+{"id":195631,"name":"Champions' Cache","type":3,"zones":[4722]}
+{"id":195665,"name":"Argent Crusade Tribute Chest","type":3,"zones":[4722]}
+{"id":195709,"name":"Champion's Cache","type":3,"zones":[4723]}
+{"id":196834,"name":"Briaroot Brew","type":3,"zones":[16]}
+{"id":201572,"name":"SFG","type":3,"zones":[16]}
+{"id":201615,"name":"Ooze Release Valve","type":-9,"zones":[4812]}
 {"id":201724,"name":"Bristleback Cage","type":-9,"zones":[4709]}
+{"id":201741,"name":"Empowering Blood Orb","type":-9,"zones":[4812]}
 {"id":201775,"name":"Ball and Chain","type":-9,"zones":[1581,4714]}
 {"id":201792,"name":"Northwatch Siege Engine","type":-9,"zones":[4709]}
+{"id":201798,"name":"Kaja'Cola","type":3,"zones":[4737]}
+{"id":201873,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":201874,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":201875,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":201937,"name":"Light's Vengeance","type":3,"zones":[65]}
+{"id":201969,"name":"Ball and chain","type":-9,"zones":[4813]}
+{"id":202080,"name":"Dart's Nest","type":3,"zones":[15]}
+{"id":202081,"name":"Takk's Nest","type":3,"zones":[17]}
+{"id":202082,"name":"Ravasaur Matriarch's Nest","type":3,"zones":[490]}
+{"id":202083,"name":"Razormaw Matriarch's Nest","type":3,"zones":[11]}
 {"id":202133,"name":"Naga Banner","type":-9,"zones":[4720]}
+{"id":202177,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":202178,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":202179,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":202180,"name":"Gunship Armory","type":3,"zones":[4812]}
+{"id":202239,"name":"Deathbringer's Cache","type":3,"zones":[4812]}
+{"id":202240,"name":"Deathbringer's Cache","type":3,"zones":[4812]}
+{"id":202241,"name":"Deathbringer's Cache","type":3,"zones":[4812]}
+{"id":202336,"name":"The Captain's Chest","type":3,"zones":[4820]}
+{"id":202337,"name":"The Captain's Chest","type":3,"zones":[4820]}
+{"id":202338,"name":"Cache of the Dreamwalker","type":3,"zones":[4812]}
+{"id":202339,"name":"Cache of the Dreamwalker","type":3,"zones":[4812]}
+{"id":202340,"name":"Cache of the Dreamwalker","type":3,"zones":[4812]}
 {"id":203248,"name":"Horn Mouthpiece","type":-9,"zones":[400]}
 {"id":203300,"name":"Naga Tridents","type":-9,"zones":[4815]}
 {"id":205267,"name":"Darkmist Egg","type":-9,"zones":[15]}
@@ -370,14 +521,17 @@
 {"id":207500,"name":"Dark Iron Treasure Chest","type":3,"zones":[51]}
 {"id":207512,"name":"Silken Treasure Chest","type":3,"zones":[400,440]}
 {"id":207513,"name":"Silken Treasure Chest","type":3,"zones":[4,46,490]}
+{"id":207517,"name":"Silken Treasure Chest","type":3,"zones":[66]}
 {"id":207520,"name":"Maplewood Treasure Chest","type":3,"zones":[14]}
 {"id":207521,"name":"Maplewood Treasure Chest","type":3,"zones":[16,148]}
 {"id":207522,"name":"Maplewood Treasure Chest","type":3,"zones":[406]}
 {"id":207523,"name":"Maplewood Treasure Chest","type":3,"zones":[405]}
 {"id":207524,"name":"Maplewood Treasure Chest","type":3,"zones":[400]}
 {"id":207528,"name":"Maplewood Treasure Chest","type":3,"zones":[65,394,495]}
+{"id":207529,"name":"Maplewood Treasure Chest","type":3,"zones":[67,210,4742]}
 {"id":207533,"name":"Runestone Treasure Chest","type":3,"zones":[148]}
 {"id":207534,"name":"Runestone Treasure Chest","type":3,"zones":[331]}
 {"id":207535,"name":"Runestone Treasure Chest","type":3,"zones":[357]}
+{"id":207540,"name":"Runestone Treasure Chest","type":3,"zones":[394]}
 {"id":210894,"name":"Gold Coins","type":3,"zones":[6052,6611]}
 {"id":214107,"name":"The Dark Grimoire","type":-9,"zones":[6066]}

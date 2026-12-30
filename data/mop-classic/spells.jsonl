@@ -17,6 +17,9 @@
 {"id":3175,"name":"Limited Invulnerability Potion","skill":[171],"learnedAt":250,"reagents":[[8839,2],[8845,1],[3371,1]],"creates":[3387,1,1]}
 {"id":3308,"name":"Smelt Gold","skill":[186],"learnedAt":115,"reagents":[[2776,1]],"creates":[3577,1,1]}
 {"id":3447,"name":"Healing Potion","skill":[171],"learnedAt":110,"reagents":[[2453,1],[2450,1],[3371,1]],"creates":[929,1,1]}
+{"id":3452,"name":"Mana Potion","skill":[171],"learnedAt":160,"reagents":[[3820,1],[3356,1],[3371,1]],"creates":[3827,1,1]}
+{"id":3454,"name":"Frost Oil","skill":[171],"learnedAt":200,"reagents":[[3358,4],[3819,2],[3371,1]],"creates":[3829,1,1]}
+{"id":3505,"name":"Golden Scale Shoulders","skill":[164],"learnedAt":175,"reagents":[[3859,6],[3577,2],[3486,1]],"creates":[3841,1,1]}
 {"id":3780,"name":"Heavy Armor Kit","skill":[165],"learnedAt":150,"reagents":[[4234,5],[2321,1]],"creates":[4265,1,1]}
 {"id":3839,"name":"Bolt of Silk Cloth","skill":[197],"learnedAt":125,"reagents":[[4306,4]],"creates":[4305,1,1]}
 {"id":3865,"name":"Bolt of Mageweave","skill":[197],"learnedAt":175,"reagents":[[4338,4]],"creates":[4339,1,1]}
@@ -50,6 +53,7 @@
 {"id":7828,"name":"Rockscale Cod","skill":[185],"learnedAt":175,"reagents":[[6362,1]],"creates":[4594,1,1]}
 {"id":7841,"name":"Swim Speed Potion","skill":[171],"learnedAt":100,"reagents":[[2452,1],[6370,1],[3371,1]],"creates":[6372,1,1]}
 {"id":8238,"name":"Savory Deviate Delight","skill":[185],"learnedAt":85,"reagents":[[6522,1]],"creates":[6657,1,1]}
+{"id":8334,"name":"Clockwork Box","skill":[202],"learnedAt":100,"reagents":[[2841,3]],"creates":[6712,1,1]}
 {"id":9949,"name":"Thieves' Tool Rack Conjure","creates":[5060,1,1]}
 {"id":10098,"name":"Smelt Truesilver","skill":[186],"learnedAt":165,"reagents":[[7911,1]],"creates":[6037,1,1]}
 {"id":10487,"name":"Thick Armor Kit","skill":[165],"learnedAt":200,"reagents":[[4304,5],[4291,1]],"creates":[8173,1,1]}
@@ -99,7 +103,9 @@
 {"id":17561,"name":"Transmute: Earth to Water","skill":[171],"learnedAt":275,"reagents":[[7076,1]],"creates":[7080,1,1]}
 {"id":17562,"name":"Transmute: Water to Air","skill":[171],"learnedAt":275,"reagents":[[7080,1]],"creates":[7082,1,1]}
 {"id":17563,"name":"Transmute: Undeath to Water","skill":[171],"learnedAt":275,"reagents":[[12808,1]],"creates":[7080,1,1]}
+{"id":17564,"name":"Transmute: Water to Undeath","skill":[171],"learnedAt":275,"reagents":[[7080,1]],"creates":[12808,1,1]}
 {"id":17565,"name":"Transmute: Life to Earth","skill":[171],"learnedAt":275,"reagents":[[12803,1]],"creates":[7076,1,1]}
+{"id":17566,"name":"Transmute: Earth to Life","skill":[171],"learnedAt":275,"reagents":[[7076,1]],"creates":[12803,1,1]}
 {"id":17571,"name":"Elixir of the Mongoose","skill":[171],"learnedAt":280,"reagents":[[13465,2],[13466,2],[3371,1]],"creates":[13452,1,1]}
 {"id":17572,"name":"Purification Potion","skill":[171],"learnedAt":285,"reagents":[[13467,2],[13466,2],[3371,1]],"creates":[13462,1,1]}
 {"id":17573,"name":"Greater Arcane Elixir","skill":[171],"learnedAt":285,"reagents":[[13463,3],[13465,1],[3371,1]],"creates":[13454,1,1]}
@@ -111,6 +117,7 @@
 {"id":17579,"name":"Greater Holy Protection Potion","skill":[171],"reagents":[[7069,1],[13463,1],[3371,1]],"creates":[13460,1,1]}
 {"id":17580,"name":"Major Mana Potion","skill":[171],"learnedAt":295,"reagents":[[13463,3],[13467,2],[3371,1]],"creates":[13444,1,1]}
 {"id":17637,"name":"Flask of Supreme Power","skill":[171],"learnedAt":300,"reagents":[[13463,7],[13465,3],[13468,1],[3371,1]],"creates":[13512,2,2]}
+{"id":18238,"name":"Spotted Yellowtail","skill":[185],"learnedAt":225,"reagents":[[4603,1]],"creates":[6887,1,1]}
 {"id":18401,"name":"Bolt of Runecloth","skill":[197],"learnedAt":250,"reagents":[[14047,4]],"creates":[14048,1,1]}
 {"id":19058,"name":"Rugged Armor Kit","skill":[165],"learnedAt":250,"reagents":[[8170,5]],"creates":[15564,1,1]}
 {"id":20039,"name":"Greater Eternal Essence","reagents":[[16202,2]],"creates":[16203,1,1]}
@@ -172,28 +179,126 @@
 {"id":32455,"name":"Heavy Knothide Leather","skill":[165],"learnedAt":325,"reagents":[[21887,5]],"creates":[23793,1,1]}
 {"id":32977,"name":"Greater Planar Essence","reagents":[[22447,2]],"creates":[22446,1,1]}
 {"id":32978,"name":"Lesser Planar Essence","creates":[22447,3,3]}
+{"id":33004,"name":"Nagrand Tower Token, Horde (1)","creates":[26045,1,1]}
+{"id":33005,"name":"Nagrand Tower Token, Alliance (1)","creates":[26045,1,1]}
+{"id":33733,"name":"Unstable Mana Potion","skill":[171],"learnedAt":310,"reagents":[[22787,2],[22785,1],[3371,1]],"creates":[28101,1,1]}
+{"id":33741,"name":"Elixir of Mastery","skill":[171],"learnedAt":315,"reagents":[[22789,1],[22785,1],[3371,1]],"creates":[28104,1,1]}
 {"id":35750,"name":"Earth Shatter","skill":[186],"learnedAt":300,"reagents":[[22452,1]],"creates":[22573,10,10]}
 {"id":35751,"name":"Fire Sunder","skill":[186],"learnedAt":300,"reagents":[[21884,1]],"creates":[22574,10,10]}
+{"id":38960,"name":"Fel Strength Elixir","skill":[171],"learnedAt":335,"reagents":[[22789,1],[22792,2],[3371,1]],"creates":[31679,1,1]}
+{"id":38961,"name":"Fel Mana Potion","skill":[171],"learnedAt":360,"reagents":[[22793,1],[22792,2],[3371,1]],"creates":[31677,1,1]}
+{"id":39636,"name":"Elixir of Major Fortitude","skill":[171],"learnedAt":310,"reagents":[[22787,2],[22785,1],[3371,1]],"creates":[32062,1,1]}
+{"id":39638,"name":"Elixir of Draenic Wisdom","skill":[171],"learnedAt":320,"reagents":[[22785,1],[22789,1],[3371,1]],"creates":[32067,1,1]}
+{"id":39639,"name":"Elixir of Ironskin","skill":[171],"learnedAt":330,"reagents":[[22790,1],[22787,1],[3371,1]],"creates":[32068,1,1]}
 {"id":39895,"name":"Fused Wiring","skill":[202],"learnedAt":275,"reagents":[[2840,6],[7078,2]],"creates":[7191,5,5]}
+{"id":41413,"name":"Cloak Exchange: Create 1 Apexis Crystal","creates":[32572,0,0]}
 {"id":42613,"name":"Nexus Transformation","skill":[333],"learnedAt":300,"reagents":[[20725,1]],"creates":[22448,1,1]}
 {"id":42615,"name":"Small Prismatic Shard","skill":[333],"learnedAt":335,"reagents":[[22449,1]],"creates":[22448,3,3]}
+{"id":42670,"name":"Replace Repaired Diving Gear","creates":[33040,0,0]}
+{"id":42801,"name":"The Mark of Illidari","creates":[32897,5,5]}
+{"id":43521,"name":"Create Darkrune","reagents":[[33784,4]],"creates":[32643,1,1]}
+{"id":44501,"name":"Holiday - Brewfest - Daily - Relay Race - Create Tickets - DND","creates":[37829,2,2]}
 {"id":45382,"name":"Scroll of Stamina","skill":[773],"learnedAt":35,"reagents":[[39354,1],[37101,1]],"creates":[1180,1,1]}
 {"id":45765,"name":"Void Shatter","skill":[333],"learnedAt":375,"reagents":[[22450,1]],"creates":[22449,2,2]}
 {"id":48114,"name":"Scroll of Intellect","skill":[773],"learnedAt":35,"reagents":[[39354,1],[37101,1]],"creates":[955,1,1]}
+{"id":48956,"name":"Create Direbrew's Shanker","creates":[37597,0,0]}
+{"id":49234,"name":"Create Eternal Air","reagents":[[37700,9]],"creates":[35623,1,1]}
+{"id":49244,"name":"Create Eternal Fire","reagents":[[37702,9]],"creates":[36860,1,1]}
+{"id":49246,"name":"Create Eternal Shadow","reagents":[[37703,9]],"creates":[35627,1,1]}
+{"id":49247,"name":"Create Eternal Life","reagents":[[37704,9]],"creates":[35625,1,1]}
+{"id":49248,"name":"Create Eternal Earth","reagents":[[37701,9]],"creates":[35624,1,1]}
+{"id":49252,"name":"Smelt Cobalt","skill":[186],"learnedAt":350,"reagents":[[36909,1]],"creates":[36916,1,1]}
+{"id":49258,"name":"Smelt Saronite","skill":[186],"learnedAt":400,"reagents":[[36912,2]],"creates":[36913,1,1]}
 {"id":50598,"name":"Scroll of Intellect II","skill":[773],"learnedAt":75,"reagents":[[39354,1],[39774,1]],"creates":[2290,1,1]}
 {"id":50599,"name":"Scroll of Intellect III","skill":[773],"learnedAt":165,"reagents":[[39354,2],[43118,1]],"creates":[4419,5,5]}
 {"id":50600,"name":"Scroll of Intellect IV","skill":[773],"learnedAt":215,"reagents":[[39354,2],[43120,1]],"creates":[10308,2,2]}
+{"id":50602,"name":"Scroll of Intellect VI","skill":[773],"learnedAt":300,"reagents":[[39354,2],[43124,1]],"creates":[33458,2,2]}
+{"id":50603,"name":"Scroll of Intellect VII","skill":[773],"learnedAt":360,"reagents":[[39354,2],[43126,1]],"creates":[37091,2,2]}
 {"id":50605,"name":"Scroll of Spirit II","skill":[773],"learnedAt":75,"reagents":[[39354,1],[39774,1]],"creates":[1712,1,1]}
 {"id":50606,"name":"Scroll of Spirit III","skill":[773],"learnedAt":160,"reagents":[[39354,2],[43118,1]],"creates":[4424,2,2]}
 {"id":50607,"name":"Scroll of Spirit IV","skill":[773],"learnedAt":210,"reagents":[[39354,2],[43120,1]],"creates":[10306,2,2]}
+{"id":50608,"name":"Scroll of Spirit V","skill":[773],"learnedAt":255,"reagents":[[39354,2],[43122,1]],"creates":[27501,2,2]}
+{"id":50609,"name":"Scroll of Spirit VI","skill":[773],"learnedAt":295,"reagents":[[39354,2],[43122,1]],"creates":[33460,2,2]}
+{"id":50610,"name":"Scroll of Spirit VII","skill":[773],"learnedAt":355,"reagents":[[39354,2],[43126,1]],"creates":[37097,2,2]}
 {"id":50612,"name":"Scroll of Stamina II","skill":[773],"learnedAt":75,"reagents":[[39354,1],[39774,1]],"creates":[1711,1,1]}
 {"id":50614,"name":"Scroll of Stamina III","skill":[773],"learnedAt":155,"reagents":[[39354,2],[43118,1]],"creates":[4422,2,2]}
 {"id":50616,"name":"Scroll of Stamina IV","skill":[773],"learnedAt":205,"reagents":[[39354,2],[43120,1]],"creates":[10307,2,2]}
+{"id":50617,"name":"Scroll of Stamina V","skill":[773],"learnedAt":250,"reagents":[[39354,2],[43122,1]],"creates":[27502,2,2]}
+{"id":50618,"name":"Scroll of Stamina VI","skill":[773],"learnedAt":290,"reagents":[[39354,2],[43122,1]],"creates":[33461,2,2]}
+{"id":50619,"name":"Scroll of Stamina VII","skill":[773],"learnedAt":350,"reagents":[[39354,2],[43126,1]],"creates":[37093,2,2]}
 {"id":51364,"name":"Copy of Discombobulator Ray","reagents":[[4375,3],[4306,2],[1529,1],[4371,1]],"creates":[4388,1,1]}
+{"id":53281,"name":"Volatile Blasting Trigger","skill":[202],"learnedAt":350,"reagents":[[36916,3],[37705,1]],"creates":[39690,2,2]}
+{"id":53771,"name":"Transmute: Eternal Life to Shadow","skill":[171],"learnedAt":405,"reagents":[[35625,1]],"creates":[35627,1,1]}
+{"id":53773,"name":"Transmute: Eternal Life to Fire","skill":[171],"learnedAt":405,"reagents":[[35625,1]],"creates":[36860,1,1]}
+{"id":53775,"name":"Transmute: Eternal Fire to Life","skill":[171],"learnedAt":405,"reagents":[[36860,1]],"creates":[35625,1,1]}
+{"id":53777,"name":"Transmute: Eternal Air to Earth","skill":[171],"learnedAt":405,"reagents":[[35623,1]],"creates":[35624,1,1]}
+{"id":53779,"name":"Transmute: Eternal Shadow to Earth","skill":[171],"learnedAt":405,"reagents":[[35627,1]],"creates":[35624,1,1]}
+{"id":53780,"name":"Transmute: Eternal Shadow to Life","skill":[171],"learnedAt":405,"reagents":[[35627,1]],"creates":[35625,1,1]}
+{"id":53781,"name":"Transmute: Eternal Earth to Air","skill":[171],"learnedAt":405,"reagents":[[35624,1]],"creates":[35623,1,1]}
+{"id":53782,"name":"Transmute: Eternal Earth to Shadow","skill":[171],"learnedAt":405,"reagents":[[35624,1]],"creates":[35627,1,1]}
+{"id":53783,"name":"Transmute: Eternal Water to Air","skill":[171],"learnedAt":405,"reagents":[[35622,1]],"creates":[35623,1,1]}
+{"id":53784,"name":"Transmute: Eternal Water to Fire","skill":[171],"learnedAt":405,"reagents":[[35622,1]],"creates":[36860,1,1]}
+{"id":53812,"name":"Pygmy Oil","skill":[171],"learnedAt":375,"reagents":[[40199,1]],"creates":[40195,1,2]}
+{"id":53836,"name":"Runic Healing Potion","skill":[171],"learnedAt":405,"reagents":[[36901,1],[36906,2],[3371,1]],"creates":[33447,1,1]}
+{"id":53837,"name":"Runic Mana Potion","skill":[171],"learnedAt":410,"reagents":[[36905,2],[36901,1],[3371,1]],"creates":[33448,1,1]}
+{"id":53838,"name":"Resurgent Healing Potion","skill":[171],"learnedAt":350,"reagents":[[36901,2],[3371,1]],"creates":[39671,1,1]}
+{"id":53839,"name":"Icy Mana Potion","skill":[171],"learnedAt":360,"reagents":[[36907,2],[3371,1]],"creates":[40067,1,1]}
+{"id":53840,"name":"Elixir of Mighty Agility","skill":[171],"learnedAt":395,"reagents":[[36901,2],[36903,2],[3371,1]],"creates":[39666,1,1]}
+{"id":53841,"name":"Wrath Elixir","skill":[171],"learnedAt":355,"reagents":[[36901,1],[37921,2],[3371,1]],"creates":[40068,1,1]}
+{"id":53842,"name":"Spellpower Elixir","skill":[171],"learnedAt":365,"reagents":[[36901,1],[36904,1],[3371,1]],"creates":[40070,1,1]}
+{"id":53847,"name":"Elixir of Spirit","skill":[171],"learnedAt":385,"reagents":[[36907,3],[3371,1]],"creates":[40072,1,1]}
+{"id":53848,"name":"Guru's Elixir","skill":[171],"learnedAt":375,"reagents":[[40195,3],[3371,1]],"creates":[40076,1,1]}
+{"id":53860,"name":"Shifting Shadow Crystal","skill":[755],"learnedAt":350,"reagents":[[36926,1]],"creates":[39935,0,0]}
+{"id":53870,"name":"Jagged Dark Jade","skill":[755],"learnedAt":350,"reagents":[[36932,1]],"creates":[39933,0,0]}
+{"id":53898,"name":"Elixir of Mighty Fortitude","skill":[171],"learnedAt":390,"reagents":[[36901,4],[3371,1]],"creates":[40078,1,1]}
+{"id":53900,"name":"Potion of Nightmares","skill":[171],"learnedAt":380,"reagents":[[36901,1],[36907,2],[3371,1]],"creates":[40081,1,1]}
+{"id":53901,"name":"Flask of the Frost Wyrm","skill":[171],"learnedAt":435,"reagents":[[36906,5],[36905,5],[36908,1],[3371,1]],"creates":[46376,2,2]}
+{"id":53902,"name":"Flask of Stoneblood","skill":[171],"learnedAt":435,"reagents":[[36905,7],[37704,3],[36908,1],[3371,1]],"creates":[46379,2,2]}
+{"id":53903,"name":"Flask of Endless Rage","skill":[171],"learnedAt":435,"reagents":[[36905,7],[36901,3],[36908,1],[3371,1]],"creates":[46377,2,2]}
+{"id":53904,"name":"Powerful Rejuvenation Potion","skill":[171],"learnedAt":400,"reagents":[[36907,2],[36905,2],[3371,1]],"creates":[40087,1,1]}
+{"id":53920,"name":"Forceful Dark Jade","skill":[755],"learnedAt":350,"reagents":[[36932,1]],"creates":[39978,0,0]}
+{"id":53936,"name":"Mighty Arcane Protection Potion","skill":[171],"learnedAt":400,"reagents":[[37701,2],[3371,1]],"creates":[40213,1,1]}
+{"id":53937,"name":"Mighty Frost Protection Potion","skill":[171],"learnedAt":400,"reagents":[[37702,2],[3371,1]],"creates":[40215,1,1]}
+{"id":53938,"name":"Mighty Shadow Protection Potion","skill":[171],"learnedAt":400,"reagents":[[37704,2],[3371,1]],"creates":[40217,1,1]}
+{"id":53939,"name":"Mighty Fire Protection Potion","skill":[171],"learnedAt":400,"reagents":[[37705,2],[3371,1]],"creates":[40214,1,1]}
+{"id":53942,"name":"Mighty Nature Protection Potion","skill":[171],"learnedAt":400,"reagents":[[37703,2],[3371,1]],"creates":[40216,1,1]}
+{"id":54213,"name":"Flask of Pure Mojo","skill":[171],"learnedAt":435,"reagents":[[36906,7],[40195,3],[36908,1],[3371,1]],"creates":[46378,2,2]}
+{"id":54218,"name":"Elixir of Mighty Strength","skill":[171],"learnedAt":385,"reagents":[[36904,2],[3371,1]],"creates":[40073,1,1]}
+{"id":54220,"name":"Elixir of Protection","skill":[171],"learnedAt":400,"reagents":[[36906,2],[37701,1],[3371,1]],"creates":[40097,1,1]}
+{"id":54221,"name":"Potion of Speed","skill":[171],"learnedAt":400,"reagents":[[36903,2],[40195,1],[3371,1]],"creates":[40211,1,1]}
+{"id":54222,"name":"Potion of Wild Magic","skill":[171],"learnedAt":400,"reagents":[[36905,2],[40195,1],[3371,1]],"creates":[40212,1,1]}
+{"id":54977,"name":"Create Green Trophy Tabard of the Illidari","creates":[31404,0,0]}
+{"id":54982,"name":"Create Purple Trophy Tabard of the Illidari","creates":[31405,0,0]}
+{"id":55208,"name":"Smelt Titansteel","skill":[186],"learnedAt":450,"reagents":[[41163,3],[36860,1],[35624,1],[35627,1]],"creates":[37663,1,1]}
+{"id":56349,"name":"Handful of Cobalt Bolts","skill":[202],"learnedAt":350,"reagents":[[36916,2]],"creates":[39681,1,3]}
+{"id":56464,"name":"Overcharged Capacitor","skill":[202],"learnedAt":375,"reagents":[[36916,4],[37701,1]],"creates":[39682,1,1]}
+{"id":56471,"name":"Froststeel Tube","skill":[202],"learnedAt":390,"reagents":[[36916,8],[37705,1]],"creates":[39683,1,1]}
+{"id":56519,"name":"Elixir of Mighty Mageblood","skill":[171],"learnedAt":400,"reagents":[[36901,1],[36905,2],[3371,1]],"creates":[40109,1,1]}
 {"id":58473,"name":"Scroll of Agility II","skill":[773],"learnedAt":85,"reagents":[[39354,1],[39774,1]],"creates":[1477,1,1]}
 {"id":58476,"name":"Scroll of Agility III","skill":[773],"learnedAt":175,"reagents":[[39354,2],[43118,1]],"creates":[4425,5,5]}
 {"id":58478,"name":"Scroll of Agility IV","skill":[773],"learnedAt":225,"reagents":[[39354,2],[43120,1]],"creates":[10309,2,2]}
+{"id":58481,"name":"Scroll of Agility VI","skill":[773],"learnedAt":310,"reagents":[[39354,2],[43124,1]],"creates":[33457,2,2]}
+{"id":58482,"name":"Scroll of Agility VII","skill":[773],"learnedAt":370,"reagents":[[39354,2],[43126,1]],"creates":[43463,2,2]}
 {"id":58485,"name":"Scroll of Strength II","skill":[773],"learnedAt":80,"reagents":[[39354,1],[39774,1]],"creates":[2289,1,1]}
 {"id":58486,"name":"Scroll of Strength III","skill":[773],"learnedAt":170,"reagents":[[39354,2],[43118,1]],"creates":[4426,5,5]}
 {"id":58487,"name":"Scroll of Strength IV","skill":[773],"learnedAt":220,"reagents":[[39354,2],[43120,1]],"creates":[10310,2,2]}
+{"id":58488,"name":"Scroll of Strength V","skill":[773],"learnedAt":265,"reagents":[[39354,2],[43122,1]],"creates":[27503,2,2]}
+{"id":58489,"name":"Scroll of Strength VI","skill":[773],"learnedAt":305,"reagents":[[39354,2],[43124,1]],"creates":[33462,2,2]}
+{"id":58490,"name":"Scroll of Strength VII","skill":[773],"learnedAt":365,"reagents":[[39354,2],[43126,1]],"creates":[43465,2,2]}
+{"id":59042,"name":"Broken Wrath Elixir","reagents":[[43614,4]],"creates":[40068,1,1]}
+{"id":59066,"name":"Broken Spellpower Elixir","reagents":[[43620,4]],"creates":[40070,1,1]}
+{"id":59926,"name":"Borean Leather","reagents":[[33567,4]],"creates":[33568,1,1]}
+{"id":60357,"name":"Elixir of Expertise","skill":[171],"learnedAt":400,"reagents":[[36901,1],[36903,2],[3371,1]],"creates":[44329,1,1]}
+{"id":60365,"name":"Elixir of Armor Piercing","skill":[171],"learnedAt":400,"reagents":[[36904,2],[3371,1]],"creates":[44330,1,1]}
+{"id":60366,"name":"Elixir of Lightning Speed","skill":[171],"learnedAt":400,"reagents":[[37921,1],[37704,1],[3371,1]],"creates":[44331,1,1]}
+{"id":60367,"name":"Elixir of Mighty Thoughts","skill":[171],"learnedAt":395,"reagents":[[37921,2],[36907,1],[3371,1]],"creates":[44332,1,1]}
+{"id":61755,"name":"Create Dream Shard","reagents":[[34053,2]],"creates":[34052,1,1]}
 {"id":62410,"name":"Elixir of Water Walking","skill":[171],"learnedAt":400,"reagents":[[44958,3],[3371,1]],"creates":[8827,1,1]}
+{"id":64661,"name":"Borean Leather","skill":[165],"learnedAt":350,"reagents":[[33567,5]],"creates":[33568,1,1]}
+{"id":65252,"name":"Mixture of Endless Rage","creates":[46377,2,2]}
+{"id":65253,"name":"Mixture of the Frost Wyrm","creates":[46376,2,2]}
+{"id":65254,"name":"Mixture of Pure Mojo","creates":[46378,2,2]}
+{"id":65255,"name":"Mixture of Stoneblood","creates":[46379,2,2]}
+{"id":66534,"name":"Create Magic Potion","reagents":[[3371,1]],"creates":[33447,1,1]}
+{"id":66659,"name":"Transmute: Cardinal Ruby","skill":[171],"learnedAt":440,"reagents":[[36860,1],[36918,1]],"creates":[36919,1,1]}
+{"id":101507,"name":"[DND] Apple Bob - Create Apples","creates":[20516,5,5]}
