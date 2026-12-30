@@ -186,5 +186,11 @@ jobs:
           path: |
             work/${{ inputs.section }}/pages/run.json
             data/${{ inputs.section }}/manifest.json
+            data/${{ inputs.section }}/*.jsonl
+            data/${{ inputs.section }}/items.json
+            data/${{ inputs.section }}/zones.json
           if-no-files-found: ignore
+          # The data used to live only in the commit, and a failed commit took
+          # it down with the runner. Keeping the files here means a run that
+          # collected data still leaves that data behind for 30 days.
           retention-days: 30
