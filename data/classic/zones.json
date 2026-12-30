@@ -1,111 +1,143 @@
 {
  "1": {
-  "name": "Dun Morogh"
+  "name": "Dun Morogh",
+  "uiMapId": 1426
  },
  "3": {
-  "name": "Badlands"
+  "name": "Badlands",
+  "uiMapId": 1418
  },
  "4": {
-  "name": "Blasted Lands"
+  "name": "Blasted Lands",
+  "uiMapId": 1419
  },
  "8": {
-  "name": "Swamp of Sorrows"
+  "name": "Swamp of Sorrows",
+  "uiMapId": 1435
  },
  "10": {
-  "name": "Duskwood"
+  "name": "Duskwood",
+  "uiMapId": 1431
  },
  "11": {
-  "name": "Wetlands"
+  "name": "Wetlands",
+  "uiMapId": 1437
  },
  "12": {
-  "name": "Elwynn Forest"
+  "name": "Elwynn Forest",
+  "uiMapId": 1429
  },
  "14": {
-  "name": "Durotar"
+  "name": "Durotar",
+  "uiMapId": 1411
  },
  "15": {
-  "name": "Dustwallow Marsh"
+  "name": "Dustwallow Marsh",
+  "uiMapId": 1445
  },
  "16": {
-  "name": "Azshara"
+  "name": "Azshara",
+  "uiMapId": 1447
  },
  "17": {
-  "name": "The Barrens"
+  "name": "The Barrens",
+  "uiMapId": 1413
  },
  "28": {
-  "name": "Western Plaguelands"
+  "name": "Western Plaguelands",
+  "uiMapId": 1422
  },
  "33": {
-  "name": "Stranglethorn Vale"
+  "name": "Stranglethorn Vale",
+  "uiMapId": 1434
  },
  "36": {
-  "name": "Alterac Mountains"
+  "name": "Alterac Mountains",
+  "uiMapId": 1416
  },
  "38": {
-  "name": "Loch Modan"
+  "name": "Loch Modan",
+  "uiMapId": 1432
  },
  "40": {
-  "name": "Westfall"
+  "name": "Westfall",
+  "uiMapId": 1436
  },
  "41": {
   "name": "Deadwind Pass"
  },
  "44": {
-  "name": "Redridge Mountains"
+  "name": "Redridge Mountains",
+  "uiMapId": 1433
  },
  "45": {
-  "name": "Arathi Highlands"
+  "name": "Arathi Highlands",
+  "uiMapId": 1417
  },
  "46": {
-  "name": "Burning Steppes"
+  "name": "Burning Steppes",
+  "uiMapId": 1428
  },
  "47": {
-  "name": "The Hinterlands"
+  "name": "The Hinterlands",
+  "uiMapId": 1425
  },
  "51": {
   "name": "Searing Gorge"
  },
  "85": {
-  "name": "Tirisfal Glades"
+  "name": "Tirisfal Glades",
+  "uiMapId": 1420
  },
  "130": {
-  "name": "Silverpine Forest"
+  "name": "Silverpine Forest",
+  "uiMapId": 1421
  },
  "139": {
   "name": "Eastern Plaguelands"
  },
  "141": {
-  "name": "Teldrassil"
+  "name": "Teldrassil",
+  "uiMapId": 1438
  },
  "148": {
-  "name": "Darkshore"
+  "name": "Darkshore",
+  "uiMapId": 1439
  },
  "209": {
   "name": "Shadowfang Keep"
  },
  "215": {
-  "name": "Mulgore"
+  "name": "Mulgore",
+  "uiMapId": 1412
  },
  "267": {
-  "name": "Hillsbrad Foothills"
+  "name": "Hillsbrad Foothills",
+  "uiMapId": 1424
  },
  "331": {
-  "name": "Ashenvale"
+  "name": "Ashenvale",
+  "uiMapId": 1440
  },
  "357": {
-  "name": "Feralas"
+  "name": "Feralas",
+  "uiMapId": 1444
  },
  "361": {
-  "name": "Felwood"
+  "name": "Felwood",
+  "uiMapId": 1448
  },
  "400": {
-  "name": "Thousand Needles"
+  "name": "Thousand Needles",
+  "uiMapId": 1441
  },
  "405": {
-  "name": "Desolace"
+  "name": "Desolace",
+  "uiMapId": 1443
  },
  "406": {
-  "name": "Stonetalon Mountains"
+  "name": "Stonetalon Mountains",
+  "uiMapId": 1442
  },
  "440": {
   "name": "Tanaris"
@@ -117,10 +149,12 @@
   "name": "Razorfen Kraul"
  },
  "493": {
-  "name": "Moonglade"
+  "name": "Moonglade",
+  "uiMapId": 1450
  },
  "618": {
-  "name": "Winterspring"
+  "name": "Winterspring",
+  "uiMapId": 1452
  },
  "717": {
   "name": "The Stockade"
@@ -153,13 +187,16 @@
   "name": "The Temple of Atal'Hakkar"
  },
  "1497": {
-  "name": "Undercity"
+  "name": "Undercity",
+  "uiMapId": 1458
  },
  "1519": {
-  "name": "Stormwind City"
+  "name": "Stormwind City",
+  "uiMapId": 1453
  },
  "1537": {
-  "name": "Ironforge"
+  "name": "Ironforge",
+  "uiMapId": 1455
  },
  "1581": {
   "name": "The Deadmines"
@@ -171,13 +208,16 @@
   "name": "Blackrock Depths"
  },
  "1637": {
-  "name": "Orgrimmar"
+  "name": "Orgrimmar",
+  "uiMapId": 1454
  },
  "1638": {
-  "name": "Thunder Bluff"
+  "name": "Thunder Bluff",
+  "uiMapId": 1456
  },
  "1657": {
-  "name": "Darnassus"
+  "name": "Darnassus",
+  "uiMapId": 1457
  },
  "1977": {
   "name": "Zul'Gurub"
