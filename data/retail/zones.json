@@ -90,13 +90,16 @@
   "uiMapId": 32
  },
  "65": {
-  "name": "Dragonblight"
+  "name": "Dragonblight",
+  "uiMapId": 115
  },
  "66": {
-  "name": "Zul'Drak"
+  "name": "Zul'Drak",
+  "uiMapId": 121
  },
  "67": {
-  "name": "The Storm Peaks"
+  "name": "The Storm Peaks",
+  "uiMapId": 120
  },
  "85": {
   "name": "Tirisfal Glades",
@@ -125,7 +128,8 @@
   "name": "Shadowfang Keep"
  },
  "210": {
-  "name": "Icecrown"
+  "name": "Icecrown",
+  "uiMapId": 118
  },
  "215": {
   "name": "Mulgore",
@@ -148,7 +152,8 @@
   "uiMapId": 77
  },
  "394": {
-  "name": "Grizzly Hills"
+  "name": "Grizzly Hills",
+  "uiMapId": 116
  },
  "400": {
   "name": "Thousand Needles",
@@ -181,7 +186,8 @@
   "uiMapId": 80
  },
  "495": {
-  "name": "Howling Fjord"
+  "name": "Howling Fjord",
+  "uiMapId": 117
  },
  "616": {
   "name": "Mount Hyjal",
@@ -298,7 +304,8 @@
   "name": "Molten Core"
  },
  "2817": {
-  "name": "Crystalsong Forest"
+  "name": "Crystalsong Forest",
+  "uiMapId": 127
  },
  "3428": {
   "name": "Temple of Ahn'Qiraj"
@@ -348,7 +355,8 @@
   "uiMapId": 102
  },
  "3522": {
-  "name": "Blade's Edge Mountains"
+  "name": "Blade's Edge Mountains",
+  "uiMapId": 105
  },
  "3523": {
   "name": "Netherstorm",
@@ -363,7 +371,8 @@
   "uiMapId": 106
  },
  "3537": {
-  "name": "Borean Tundra"
+  "name": "Borean Tundra",
+  "uiMapId": 114
  },
  "3557": {
   "name": "The Exodar",
@@ -383,7 +392,8 @@
   "uiMapId": 111
  },
  "3711": {
-  "name": "Sholazar Basin"
+  "name": "Sholazar Basin",
+  "uiMapId": 119
  },
  "3713": {
   "name": "The Blood Furnace"
@@ -415,6 +425,9 @@
  "3805": {
   "name": "Zul'Aman"
  },
+ "3836": {
+  "name": "Magtheridon's Lair"
+ },
  "3845": {
   "name": "The Eye"
  },
@@ -437,7 +450,8 @@
   "name": "Sunwell Plateau"
  },
  "4080": {
-  "name": "Isle of Quel'Danas"
+  "name": "Isle of Quel'Danas",
+  "uiMapId": 122
  },
  "4100": {
   "name": "The Culling of Stratholme"
@@ -614,11 +628,18 @@
  "5785": {
   "name": "The Jade Forest"
  },
+ "5788": {
+  "name": "Well of Eternity"
+ },
+ "5789": {
+  "name": "End Time"
+ },
  "5805": {
   "name": "Valley of the Four Winds"
  },
  "5840": {
-  "name": "Vale of Eternal Blossoms"
+  "name": "Vale of Eternal Blossoms",
+  "uiMapId": 390
  },
  "5841": {
   "name": "Kun-Lai Summit"
@@ -634,6 +655,9 @@
  },
  "5892": {
   "name": "Dragon Soul"
+ },
+ "5963": {
+  "name": "Stormstout Brewery"
  },
  "6040": {
   "name": "Theramore's Fall (H)"
@@ -668,6 +692,9 @@
  },
  "6298": {
   "name": "Brawl'gar Arena"
+ },
+ "6328": {
+  "name": "Assault on Zan'vess"
  },
  "6450": {
   "uiMapId": 460,
@@ -729,7 +756,8 @@
   "name": "Frostfire Ridge"
  },
  "6721": {
-  "name": "Gorgrond"
+  "name": "Gorgrond",
+  "uiMapId": 543
  },
  "6722": {
   "name": "Spires of Arak"
@@ -749,8 +777,17 @@
  "6771": {
   "name": "Celestial Tournament"
  },
+ "6874": {
+  "name": "Bloodmaul Slag Mines"
+ },
+ "6912": {
+  "name": "Auchindoun"
+ },
  "6941": {
   "name": "Ashran"
+ },
+ "6951": {
+  "name": "Iron Docks"
  },
  "7004": {
   "name": "Frostwall"
@@ -763,6 +800,9 @@
  },
  "7107": {
   "name": "Tarren Mill vs Southshore"
+ },
+ "7307": {
+  "name": "Upper Blackrock Spire"
  },
  "7332": {
   "name": "Stormshield"
@@ -794,6 +834,9 @@
  "7637": {
   "name": "Suramar"
  },
+ "7658": {
+  "name": "The Cove of Nashal"
+ },
  "7731": {
   "name": "Thunder Totem"
  },
@@ -802,6 +845,15 @@
  },
  "7902": {
   "name": "The Wandering Isle"
+ },
+ "7979": {
+  "name": "Emerald Dreamway"
+ },
+ "8025": {
+  "name": "The Nighthold"
+ },
+ "8094": {
+  "name": "The Beyond"
  },
  "8277": {
   "name": "The Exodar"
@@ -827,14 +879,23 @@
  "8568": {
   "name": "Boralus"
  },
+ "8574": {
+  "name": "Krokuun"
+ },
  "8638": {
   "name": "Antorus, the Burning Throne"
  },
  "8670": {
   "name": "Dazar'alor"
  },
+ "8701": {
+  "name": "Eredath"
+ },
  "8721": {
   "name": "Drustvar"
+ },
+ "8899": {
+  "name": "Antoran Wastes"
  },
  "8978": {
   "name": "Tol Dagor"
@@ -932,14 +993,35 @@
  "11012": {
   "name": "Elysian Hold"
  },
+ "11462": {
+  "name": "Maldraxxus"
+ },
+ "12623": {
+  "name": "Vale of Eternal Twilight"
+ },
+ "12837": {
+  "name": "Spires of Ascension"
+ },
+ "12916": {
+  "name": "The Necrotic Wake"
+ },
  "13224": {
   "name": "Castle Nathria"
+ },
+ "13228": {
+  "name": "Plaguefall"
  },
  "13309": {
   "name": "De Other Side"
  },
  "13329": {
   "name": "The Ember Court"
+ },
+ "13334": {
+  "name": "Mists of Tirna Scithe"
+ },
+ "13536": {
+  "name": "Zereth Mortis"
  },
  "13561": {
   "name": "Sanctum of Domination"
