@@ -64,7 +64,8 @@
   "uiMapId": 1436
  },
  "41": {
-  "name": "Deadwind Pass"
+  "name": "Deadwind Pass",
+  "uiMapId": 1430
  },
  "44": {
   "name": "Redridge Mountains",
@@ -157,7 +158,8 @@
   "uiMapId": 1450
  },
  "616": {
-  "name": "Mount Hyjal"
+  "name": "Mount Hyjal",
+  "uiMapId": 2482
  },
  "618": {
   "name": "Winterspring",
@@ -188,7 +190,8 @@
   "name": "Uldaman"
  },
  "1377": {
-  "name": "Silithus"
+  "name": "Silithus",
+  "uiMapId": 1451
  },
  "1477": {
   "name": "The Temple of Atal'Hakkar"

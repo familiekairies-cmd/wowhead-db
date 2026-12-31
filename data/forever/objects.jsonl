@@ -16,6 +16,7 @@
 {"id":333,"name":"Ancient Relic","type":3,"zones":[11]}
 {"id":334,"name":"Ancient Relic","type":3,"zones":[11]}
 {"id":375,"name":"Tirisfal Pumpkin","type":3,"zones":[85]}
+{"id":759,"name":"The Holy Spring","type":3,"zones":[33]}
 {"id":1165,"name":"Gunther's Books","type":3,"zones":[85]}
 {"id":1166,"name":"Alexston's Chest","type":3,"zones":[40]}
 {"id":1560,"name":"Storage Chest","type":3,"zones":[12]}
@@ -191,6 +192,12 @@
 {"id":19602,"name":"Venture Co. Engineering Plans","type":3,"zones":[406]}
 {"id":19603,"name":"Venture Co. Documents","type":3,"zones":[406]}
 {"id":19861,"name":"Henrig Lonebrow's Journal","type":3,"zones":[400]}
+{"id":19868,"name":"Rocket Car Rubble","type":3,"zones":[400]}
+{"id":19869,"name":"Rocket Car Rubble","type":3,"zones":[400]}
+{"id":19870,"name":"Rocket Car Rubble","type":3,"zones":[400]}
+{"id":19871,"name":"Rocket Car Rubble","type":3,"zones":[400]}
+{"id":19872,"name":"Rocket Car Rubble","type":3,"zones":[400]}
+{"id":19873,"name":"Rocket Car Rubble","type":3,"zones":[400]}
 {"id":19877,"name":"Velinde's Locker","type":3,"zones":[1657]}
 {"id":19901,"name":"Circle of Imprisonment","type":-9,"zones":[331]}
 {"id":19903,"name":"Indurium Mineral Vein","type":-4,"skill":150,"zones":[1337]}
@@ -225,12 +232,14 @@
 {"id":37098,"name":"Perrine's Chest","type":3,"zones":[85]}
 {"id":37099,"name":"Atal'ai Tablet","type":3,"zones":[8]}
 {"id":50935,"name":"Sack of Corn","type":3,"zones":[440]}
+{"id":50936,"name":"Sack of Barley","type":3,"zones":[8]}
 {"id":50937,"name":"Sack of Rye","type":3,"zones":[47]}
 {"id":50982,"name":"The Charred Oak","type":3,"zones":[51]}
 {"id":58369,"name":"Stolen Iron Chest","type":3,"zones":[17]}
 {"id":58595,"name":"Burning Blade Stash","type":3,"zones":[14]}
 {"id":61935,"name":"Regulator Valve","type":-9,"zones":[17]}
 {"id":61936,"name":"Fuel Control Valve","type":-9,"zones":[17]}
+{"id":68865,"name":"Snufflenose Command Sticks","type":3,"zones":[17]}
 {"id":73940,"name":"Ooze Covered Silver Vein","type":-4,"skill":75,"zones":[400]}
 {"id":73941,"name":"Ooze Covered Gold Vein","type":-4,"skill":155,"zones":[357,400]}
 {"id":74447,"name":"Large Iron Bound Chest","type":-5,"skill":25}
@@ -360,6 +369,7 @@
 {"id":152622,"name":"Azsharite Formation","type":3,"zones":[16]}
 {"id":152631,"name":"Azsharite Formation","type":3,"zones":[16]}
 {"id":153123,"name":"Kim'jael's Equipment","type":3,"zones":[16]}
+{"id":153239,"name":"Wildkin Feather","type":3,"zones":[47]}
 {"id":153451,"name":"Solid Chest","type":3,"zones":[4,16,47]}
 {"id":153453,"name":"Solid Chest","type":3,"zones":[16,28,46]}
 {"id":153454,"name":"Solid Chest","type":3,"zones":[139,616,618]}
@@ -412,6 +422,7 @@
 {"id":175165,"name":"Silver Dawning's Lockbox","type":3,"zones":[148]}
 {"id":175166,"name":"Mist Veil's Lockbox","type":3,"zones":[148]}
 {"id":175245,"name":"Father Flame","type":3,"zones":[1583]}
+{"id":175264,"name":"Broodling Essence","type":3,"zones":[46]}
 {"id":175322,"name":"Forged Seal of Ascension","type":3,"zones":[15]}
 {"id":175324,"name":"Frostmaul Shards","type":3,"zones":[618]}
 {"id":175329,"name":"Blackwood Nut Stores","type":3,"zones":[148]}
@@ -467,6 +478,7 @@
 {"id":176325,"name":"Blacksmithing Plans","type":3,"zones":[2017]}
 {"id":176327,"name":"Blacksmithing Plans","type":3,"zones":[2017]}
 {"id":176344,"name":"Document Chest","type":3,"zones":[400]}
+{"id":176356,"name":"Sacred Highborne Writings","type":3,"zones":[16]}
 {"id":176360,"name":"Postbox Parcel","type":3,"zones":[2017]}
 {"id":176484,"name":"The Deed to Brill","type":3,"zones":[2057]}
 {"id":176485,"name":"The Deed to Caer Darrow","type":3,"zones":[2057]}
@@ -555,6 +567,7 @@
 {"id":179545,"name":"The Prince's Chest","type":3,"zones":[2557]}
 {"id":179547,"name":"A Dusty Tome","type":3,"zones":[2557]}
 {"id":179548,"name":"A Dusty Tome","type":3,"zones":[2597]}
+{"id":179553,"name":"Core Fragment","type":3,"zones":[1584]}
 {"id":179559,"name":"Felvine Shard","type":3,"zones":[2557]}
 {"id":179562,"name":"Ancient Heated Blade","type":3,"zones":[3358]}
 {"id":179564,"name":"Gordok Tribute","type":3,"zones":[2557]}
@@ -588,6 +601,7 @@
 {"id":180671,"name":"Xandivious' Demon Bag","type":3,"zones":[618]}
 {"id":180690,"name":"Large Scarab Coffer","type":3,"zones":[3428]}
 {"id":180691,"name":"Scarab Coffer","type":3,"zones":[3429]}
+{"id":180754,"name":"Toasting Goblet","type":3,"zones":[1497,1519,1637]}
 {"id":180905,"name":"Festive Mug","type":3,"zones":[33,1519,1637]}
 {"id":181053,"name":"Basket of Bloodkelp","type":3,"zones":[15]}
 {"id":181068,"name":"Small Obsidian Chunk","type":-4,"skill":305,"zones":[1377,3428,3429]}
@@ -656,6 +670,7 @@
 {"id":442688,"name":"Old Crate","type":3,"zones":[357]}
 {"id":456814,"name":"Vertically Composited Patch Hampler","type":3,"zones":[46]}
 {"id":456815,"name":"Brass-fitted Flam-Tamp Flange","type":3,"zones":[46]}
+{"id":457387,"name":"Dwarven Heirloom","type":3}
 {"id":461639,"name":"Orthas's Hammer","type":3,"zones":[139]}
 {"id":463206,"name":"Book","type":3,"zones":[46]}
 {"id":463207,"name":"Book","type":3,"zones":[139]}
@@ -665,18 +680,47 @@
 {"id":463212,"name":"Book","type":3,"zones":[139]}
 {"id":463213,"name":"Book","type":3,"zones":[28]}
 {"id":463214,"name":"Book","type":3,"zones":[618]}
+{"id":507731,"name":"Fel Mote","type":3,"zones":[16]}
+{"id":507746,"name":"Satyrweed Bramble","type":3,"zones":[16]}
+{"id":524260,"name":"Highborne Tablet","type":3,"zones":[16]}
+{"id":524284,"name":"Highborne Tablet","type":3,"zones":[16]}
+{"id":524298,"name":"Highborne Tablet","type":3,"zones":[16]}
+{"id":524759,"name":"Sesspira's Hoard","type":3,"zones":[16]}
+{"id":525677,"name":"Mark of the Queen","type":3,"zones":[16]}
+{"id":553757,"name":"Fel Plant","type":3,"zones":[16544]}
+{"id":554626,"name":"Lumber Pile","type":3,"zones":[85]}
+{"id":556367,"name":"Loose Sand","type":3,"zones":[16]}
 {"id":556653,"name":"Weathered Bookcase","type":3,"zones":[36]}
+{"id":561159,"name":"Stolen Enchanting Supplies","type":3,"zones":[12]}
+{"id":562103,"name":"Waterlogged Saw","type":3,"zones":[12]}
+{"id":562105,"name":"Waterlogged Axe","type":3,"zones":[12]}
+{"id":562106,"name":"Waterlogged Toolbox","type":3,"zones":[12]}
 {"id":562111,"name":"Poor Copper Vein","type":-4,"skill":1,"zones":[1,14,215]}
+{"id":562114,"name":"Mining Tools","type":3,"zones":[12]}
 {"id":562377,"name":"Untainted Soil","type":3,"zones":[616]}
 {"id":566779,"name":"Heavy Thorium Vein","type":-4,"skill":300,"zones":[616]}
 {"id":566786,"name":"Demonsage","type":-3,"skill":300,"zones":[616]}
 {"id":566788,"name":"Marefoil","type":-3,"skill":300,"zones":[616]}
+{"id":571511,"name":"Nordrassil Root Cap","type":3}
 {"id":571603,"name":"Tangle of Wire","type":3,"zones":[616]}
 {"id":572022,"name":"Tarnished Shield Dome","type":3,"zones":[616]}
 {"id":572028,"name":"Calcified Excrement","type":3,"zones":[616]}
 {"id":577731,"name":"Horde Flag","type":3,"zones":[616]}
 {"id":577746,"name":"Hyjal Owl Nest","type":3,"zones":[616]}
+{"id":578937,"name":"Ripe Stormapple","type":3,"zones":[16593]}
+{"id":578959,"name":"Flutterfly Dust","type":3,"zones":[16593]}
+{"id":580100,"name":"Conqueror's Helm","type":3,"zones":[3]}
+{"id":581734,"name":"Valley Bone","type":3,"zones":[16651]}
+{"id":581737,"name":"Valley Bone","type":3,"zones":[16651]}
+{"id":581738,"name":"Valley Bones","type":3,"zones":[16651]}
+{"id":581739,"name":"Valley Bones","type":3,"zones":[16651]}
+{"id":581777,"name":"Suspicious Crate","type":3,"zones":[40]}
+{"id":582187,"name":"Petrified Tree","type":3,"zones":[16651]}
 {"id":584729,"name":"Mana Sieve","type":3,"zones":[16651]}
+{"id":587276,"name":"Accursed Skull","type":3,"zones":[16651]}
+{"id":587299,"name":"Tear of Theradras","type":3,"zones":[405]}
+{"id":587338,"name":"Uthek's Staff","type":3,"zones":[405]}
+{"id":602101,"name":"Centaur Supplies","type":3,"zones":[16651]}
 {"id":607122,"name":"Pylon Shard","type":3,"zones":[405]}
 {"id":607123,"name":"Pylon Shard","type":3,"zones":[405]}
 {"id":612073,"name":"Cookie's Feast","type":3,"zones":[11,12,16591]}
@@ -687,34 +731,102 @@
 {"id":612110,"name":"Plague Doctor's Laboratory","type":3,"zones":[12,14,616]}
 {"id":612179,"name":"Earth Song Splash","type":3}
 {"id":613238,"name":"Zephyrseed Cone","type":3,"zones":[16593]}
+{"id":614679,"name":"Crest of Lordaeron","type":3}
+{"id":616031,"name":"Journal Page","type":3,"zones":[16651]}
 {"id":616466,"name":"Construct Parts","type":3,"zones":[16593]}
 {"id":616467,"name":"Construct Parts","type":3,"zones":[16593]}
 {"id":616468,"name":"Construct Parts","type":3,"zones":[16593]}
+{"id":616740,"name":"Feed Satchel","type":3,"zones":[16591]}
+{"id":616860,"name":"Wind-Infused Bough","type":3,"zones":[16593]}
 {"id":616907,"name":"Windstone","type":3,"zones":[16593]}
+{"id":617262,"name":"Moonveil Moss","type":3,"zones":[616]}
+{"id":617265,"name":"Bear Berries","type":3,"zones":[616]}
 {"id":617435,"name":"Thorn Bush","type":3,"zones":[616]}
+{"id":617674,"name":"Arvensus Shadowsong","type":3,"zones":[16593]}
+{"id":617675,"name":"Raani Windgazer","type":3,"zones":[16593]}
+{"id":617839,"name":"Hippogryph Down","type":3,"zones":[16593]}
 {"id":618329,"name":"Construct Parts","type":3,"zones":[16593]}
 {"id":618822,"name":"Ancient Sword","type":3,"zones":[16593]}
+{"id":619450,"name":"Lady's Tear Moss","type":3,"zones":[16593]}
+{"id":620422,"name":"Riverweed","type":3,"zones":[16591]}
+{"id":620424,"name":"Freshly Picked Berries","type":3,"zones":[16591]}
+{"id":622001,"name":"Discarded Doll","type":3,"zones":[16591]}
+{"id":623246,"name":"Twilight Page","type":3,"zones":[16591]}
+{"id":623295,"name":"Abandoned Belongings","type":3,"zones":[16593]}
+{"id":624202,"name":"Hollow Clam Shell","type":3,"zones":[16591]}
+{"id":624265,"name":"Stolen Tools","type":3,"zones":[16591]}
+{"id":625779,"name":"Track","type":3,"zones":[16591]}
+{"id":626594,"name":"Fresh Manure","type":3,"zones":[16591]}
+{"id":626685,"name":"Scarlet Dart Tuber","type":3,"zones":[616]}
 {"id":626718,"name":"Dented Chest","type":3,"zones":[16593]}
 {"id":626752,"name":"Dented Chest","type":3,"zones":[16593]}
+{"id":629065,"name":"Enchanted Silver Ingot","type":3}
+{"id":629451,"name":"Powder Keg","type":3,"zones":[16591]}
+{"id":629472,"name":"Admiral's Treasure Chest","type":3,"zones":[16591]}
+{"id":629484,"name":"Hay Bale","type":3,"zones":[16591]}
+{"id":629596,"name":"Snowdrift","type":3,"zones":[1]}
+{"id":630588,"name":"Rotflesh Mushroom","type":3,"zones":[16591]}
+{"id":630871,"name":"Bottle","type":3,"zones":[85]}
+{"id":630885,"name":"Bottle","type":3,"zones":[85]}
+{"id":637622,"name":"Crystallized Fel-Slime","type":3,"zones":[616]}
 {"id":638767,"name":"Rusting Metal Chunk","type":3,"zones":[616]}
 {"id":640104,"name":"Sprung Trap","type":3,"zones":[17]}
 {"id":642051,"name":"Yellow Power Crystal","type":3,"zones":[16667]}
 {"id":642052,"name":"Red Power Crystal","type":3,"zones":[16667]}
 {"id":642053,"name":"Green Power Crystal","type":3,"zones":[16667]}
 {"id":642054,"name":"Blue Power Crystal","type":3,"zones":[16667]}
+{"id":642129,"name":"Untainted Flower","type":3,"zones":[616]}
+{"id":642130,"name":"Untainted Flower","type":3,"zones":[616]}
+{"id":642131,"name":"Untainted Flower","type":3,"zones":[616]}
+{"id":642943,"name":"The First Tablet of I'lalai","type":3}
+{"id":642944,"name":"The Second Tablet of I'lalai","type":3}
+{"id":642945,"name":"The Third Tablet of I'lalai","type":3}
+{"id":642946,"name":"The Fourth Tablet of I'lalai","type":3}
 {"id":644820,"name":"Hyjal Owl Egg","type":3,"zones":[616]}
+{"id":645233,"name":"Fresh Apple","type":3,"zones":[16591]}
+{"id":645449,"name":"Foreman's Crate","type":3,"zones":[16591]}
+{"id":645516,"name":"Bundle of Wood","type":3,"zones":[16591]}
+{"id":648579,"name":"Drained Crystal Fragment","type":3,"zones":[16667]}
+{"id":648590,"name":"Cubic Draconia","type":3,"zones":[16591]}
+{"id":648994,"name":"Wildflower","type":3,"zones":[16591]}
 {"id":649094,"name":"Rock Pile","type":3,"zones":[16591]}
+{"id":649097,"name":"Charged Crystal Fragment","type":3,"zones":[16667]}
+{"id":649099,"name":"Fiery Crystal Fragment","type":3,"zones":[16667]}
+{"id":649100,"name":"Noxious Crystal Fragment","type":3,"zones":[16667]}
+{"id":649103,"name":"Moist Crystal Fragment","type":3,"zones":[16667]}
+{"id":649232,"name":"Marsh Gas Vent","type":3,"zones":[16591]}
 {"id":649374,"name":"Vibrant Flower","type":3,"zones":[16651]}
 {"id":650219,"name":"The Jewel of the Horizon","type":3,"zones":[616]}
 {"id":650227,"name":"Azgalor's Remains","type":3,"zones":[616]}
+{"id":650902,"name":"Tarnished Highfeather Bangle","type":3,"zones":[616]}
+{"id":650929,"name":"The Lost Magic of the Runemasters","type":3}
 {"id":651023,"name":"Cache of the Warden","type":3}
+{"id":651048,"name":"Prickly Pinecone","type":3,"zones":[616]}
+{"id":652227,"name":"Dwarven Heirloom","type":3}
+{"id":652228,"name":"Dwarven Heirloom","type":3}
+{"id":652442,"name":"Pristine Crystallized Fel-Slime","type":3,"zones":[616]}
 {"id":653120,"name":"Sturdy Tree Branch","type":3,"zones":[616]}
+{"id":654504,"name":"Wild Chicken Egg","type":3,"zones":[616]}
 {"id":654507,"name":"Document Chest","type":3,"zones":[400]}
 {"id":654508,"name":"Document Chest","type":3,"zones":[400]}
+{"id":654509,"name":"Especially Delicious Berry Bush","type":3,"zones":[616]}
+{"id":654618,"name":"Rog'mar Supply Crate","type":3,"zones":[16591]}
+{"id":656100,"name":"Blade of House Perenolde","type":3,"zones":[36]}
+{"id":656101,"name":"Royal Aegis of Perenolde","type":3,"zones":[36]}
 {"id":656160,"name":"Wilted Peacebloom","type":-3,"skill":1,"zones":[12,141,215]}
 {"id":656161,"name":"Stunted Silverleaf","type":-3,"skill":1,"zones":[12,141,215]}
+{"id":656177,"name":"Prickly Pear Fruit","type":3,"zones":[14]}
+{"id":656180,"name":"Raider's Bow","type":3,"zones":[14]}
+{"id":656181,"name":"Raider's Battleaxe","type":3,"zones":[14]}
+{"id":656182,"name":"Raider's Shield","type":3,"zones":[14]}
 {"id":656332,"name":"Chunk of Amber","type":-4,"skill":1,"zones":[141]}
 {"id":656333,"name":"Large Chunk of Amber","type":-4,"skill":1,"zones":[141]}
+{"id":656366,"name":"Naxxramas Crystal Fragment","type":3,"zones":[85]}
+{"id":656398,"name":"Secret Shipment","type":3,"zones":[45]}
+{"id":656405,"name":"Anastasia's Stash","type":3,"zones":[45]}
+{"id":656518,"name":"Sun-Bleached Bonepile","type":3,"zones":[616]}
+{"id":656604,"name":"Abandoned Supplies","type":3,"zones":[616]}
+{"id":656681,"name":"Dalaran Tome","type":3,"zones":[16544]}
 {"id":656809,"name":"Pile of Nails","type":3,"zones":[616]}
 {"id":656812,"name":"Bracket","type":3,"zones":[616]}
 {"id":656911,"name":"Unforged Runic Breastplate","type":3}
@@ -763,27 +875,78 @@
 {"id":657466,"name":"Mountain Silversage","type":3,"zones":[361]}
 {"id":657467,"name":"Plaguebloom","type":3,"zones":[361]}
 {"id":657468,"name":"Arthas' Tears","type":3,"zones":[361]}
+{"id":659376,"name":"Black Tome","type":3}
 {"id":660432,"name":"Corrupted Cat Figurine","type":3,"zones":[616]}
 {"id":660647,"name":"Forgotten Loa Idol","type":3,"zones":[14]}
+{"id":660652,"name":"Shard of Pure Light","type":3}
 {"id":660729,"name":"The Forsaken Ally","type":3,"zones":[1519]}
 {"id":660730,"name":"Trollbane Conquests","type":3,"zones":[1519]}
 {"id":660731,"name":"Field Accounts of Horde Razings","type":3,"zones":[1519]}
 {"id":660732,"name":"Cycles of Morality","type":3,"zones":[1519]}
+{"id":660930,"name":"Pile of Complicated Parts","type":3,"zones":[17]}
+{"id":660984,"name":"Fel-Tainted Journal","type":3,"zones":[616]}
 {"id":661092,"name":"Speargrass","type":3,"zones":[1637]}
 {"id":661093,"name":"Cattail","type":3,"zones":[1637]}
 {"id":661446,"name":"Smooth Boulder","type":3,"zones":[1637]}
 {"id":661448,"name":"Smooth Boulder","type":3,"zones":[1637]}
 {"id":661449,"name":"Smooth Boulder","type":3,"zones":[1637]}
+{"id":661518,"name":"Stolen Shipment","type":3,"zones":[33]}
 {"id":664122,"name":"Gozwin's Mechanic's Log","type":3,"zones":[1]}
 {"id":665113,"name":"Del'lynar's Effects","type":3}
+{"id":665153,"name":"Drum of Crude Oil","type":3,"zones":[33]}
 {"id":665270,"name":"Purple Berry Bush","type":3,"zones":[406]}
+{"id":665282,"name":"Excavation Tools","type":3,"zones":[38]}
 {"id":666694,"name":"Gnomish Garbage","type":3,"zones":[440]}
 {"id":667362,"name":"Mirkweed","type":3,"zones":[406]}
 {"id":667364,"name":"Dried Mirkweed Pile","type":3,"zones":[406]}
+{"id":667674,"name":"Explorers' League Supplies","type":3,"zones":[3]}
+{"id":667676,"name":"Pristine Mattock","type":3,"zones":[3]}
 {"id":667686,"name":"Packaged Tonics","type":3,"zones":[45]}
 {"id":668295,"name":"Tremayne Family Blacksmithing Techniques","type":3,"zones":[16591]}
+{"id":668482,"name":"Gnarlpine Totem","type":3,"zones":[141]}
+{"id":668493,"name":"Gnarlpine Totem","type":3,"zones":[141]}
+{"id":668515,"name":"Diplomatic Satchel","type":3,"zones":[47]}
+{"id":669105,"name":"Vilebranch Totem","type":3,"zones":[47]}
+{"id":669115,"name":"Lost Gryphon Egg","type":3,"zones":[47]}
 {"id":670338,"name":"Stolen Freewind Supplies","type":3,"zones":[400]}
+{"id":670348,"name":"Homebrew Hops","type":3,"zones":[267]}
+{"id":670427,"name":"Warden's Footlocker","type":3,"zones":[36]}
+{"id":670771,"name":"Khaz Modan Timber","type":3,"zones":[11]}
+{"id":670773,"name":"Khaz Modan Timber","type":3,"zones":[11]}
+{"id":670774,"name":"Khaz Modan Iron","type":3,"zones":[11]}
+{"id":670962,"name":"Nord'el","type":3,"zones":[11]}
+{"id":671148,"name":"Shed Dark Dragonscale","type":3,"zones":[15]}
+{"id":671154,"name":"Dry Branch","type":3,"zones":[85]}
+{"id":671644,"name":"Wyrmtail","type":3,"zones":[15]}
+{"id":671892,"name":"Razormaw Eggs","type":3,"zones":[11]}
+{"id":671931,"name":"Razormaw Egg","type":3,"zones":[11]}
+{"id":672334,"name":"Dragonmaw Armaments","type":3,"zones":[11]}
+{"id":672336,"name":"Dragonmaw Armaments","type":3,"zones":[11]}
+{"id":672337,"name":"Dragonmaw Armaments","type":3,"zones":[11]}
+{"id":672508,"name":"Flintfire's Shipment","type":3,"zones":[1]}
+{"id":672518,"name":"Damaged Blue Crystal","type":3,"zones":[490]}
+{"id":672821,"name":"Relic of the Fang","type":3,"zones":[493]}
+{"id":673093,"name":"Relic of the Claw","type":3,"zones":[493]}
+{"id":673094,"name":"Relic of the Silent Shadow","type":3,"zones":[493]}
+{"id":673206,"name":"Stolen Explosives","type":3,"zones":[11]}
+{"id":673385,"name":"Blackrock Supplies","type":3,"zones":[44]}
+{"id":673390,"name":"Weapon Rack","type":3,"zones":[44]}
+{"id":673399,"name":"Stolen Weapon","type":3,"zones":[44]}
+{"id":673476,"name":"Abandoned Training Weapon","type":3,"zones":[14]}
+{"id":673515,"name":"Memory of Valor","type":3,"zones":[10]}
 {"id":673725,"name":"Dreambound Cache","type":3}
+{"id":673933,"name":"Blisterweed","type":3,"zones":[1497]}
 {"id":676051,"name":"Ancient Heirloom","type":3,"zones":[16593]}
+{"id":676349,"name":"Narassin's Strongbox","type":-5,"skill":70,"zones":[148]}
+{"id":676819,"name":"Abyssal Chest","type":3,"zones":[16]}
+{"id":676839,"name":"Star of Elune","type":3,"zones":[357]}
+{"id":693669,"name":"Weapon Piece","type":3,"zones":[14]}
+{"id":693670,"name":"Strange Debris","type":3,"zones":[14]}
+{"id":693674,"name":"Abandoned Dagger","type":3,"zones":[14]}
 {"id":694054,"name":"Recipe: Raw Plated Armorfish","type":3,"zones":[41]}
+{"id":694772,"name":"Fishing Trap","type":3,"zones":[12]}
+{"id":694785,"name":"Junk Pile","type":3,"zones":[12]}
+{"id":694855,"name":"Overgrown Duskweed","type":3,"zones":[12]}
+{"id":694895,"name":"Glowing Crystal Fragment","type":3,"zones":[85]}
 {"id":706187,"name":"Tear of Tilloa","type":3,"zones":[10]}
+{"id":708078,"name":"Fragmented Sentry","type":3,"zones":[16544]}
