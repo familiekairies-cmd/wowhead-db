@@ -87,7 +87,8 @@
   "name": "Dragonblight"
  },
  "66": {
-  "name": "Zul'Drak"
+  "name": "Zul'Drak",
+  "uiMapId": 121
  },
  "67": {
   "name": "The Storm Peaks"
@@ -309,7 +310,8 @@
   "uiMapId": 94
  },
  "3433": {
-  "name": "Ghostlands"
+  "name": "Ghostlands",
+  "uiMapId": 95
  },
  "3456": {
   "name": "Naxxramas"
@@ -321,10 +323,12 @@
   "name": "Azjol-Nerub"
  },
  "3483": {
-  "name": "Hellfire Peninsula"
+  "name": "Hellfire Peninsula",
+  "uiMapId": 100
  },
  "3487": {
-  "name": "Silvermoon City"
+  "name": "Silvermoon City",
+  "uiMapId": 110
  },
  "3518": {
   "name": "Nagrand",
@@ -339,14 +343,16 @@
   "uiMapId": 104
  },
  "3521": {
-  "name": "Zangarmarsh"
+  "name": "Zangarmarsh",
+  "uiMapId": 102
  },
  "3522": {
   "uiMapId": 105,
   "name": "Blade's Edge Mountains"
  },
  "3523": {
-  "name": "Netherstorm"
+  "name": "Netherstorm",
+  "uiMapId": 109
  },
  "3524": {
   "name": "Azuremyst Isle",
@@ -360,7 +366,8 @@
   "name": "Borean Tundra"
  },
  "3557": {
-  "name": "The Exodar"
+  "name": "The Exodar",
+  "uiMapId": 103
  },
  "3562": {
   "name": "Hellfire Ramparts"
@@ -372,7 +379,8 @@
   "name": "Serpentshrine Cavern"
  },
  "3703": {
-  "name": "Shattrath City"
+  "name": "Shattrath City",
+  "uiMapId": 111
  },
  "3711": {
   "name": "Sholazar Basin"
@@ -557,11 +565,20 @@
   "name": "Uldum",
   "uiMapId": 249
  },
+ "5035": {
+  "name": "The Vortex Pinnacle"
+ },
  "5042": {
   "name": "Deepholm"
  },
  "5088": {
   "name": "The Stonecore"
+ },
+ "5094": {
+  "name": "Blackwing Descent"
+ },
+ "5095": {
+  "name": "Tol Barad"
  },
  "5144": {
   "name": "Shimmering Expanse"
@@ -576,17 +593,32 @@
   "name": "The Cape of Stranglethorn",
   "uiMapId": 210
  },
+ "5334": {
+  "name": "The Bastion of Twilight"
+ },
  "5339": {
   "name": "Stranglethorn Vale"
  },
  "5389": {
   "name": "Tol Barad Peninsula"
  },
+ "5396": {
+  "name": "Lost City of the Tol'vir"
+ },
+ "5600": {
+  "name": "Baradin Hold"
+ },
+ "5638": {
+  "name": "Throne of the Four Winds"
+ },
  "5695": {
   "name": "Ahn'Qiraj: The Fallen Kingdom"
  },
  "5723": {
   "name": "Firelands"
+ },
+ "5733": {
+  "name": "Molten Front"
  },
  "5736": {
   "name": "The Wandering Isle"
@@ -596,6 +628,9 @@
  },
  "5788": {
   "name": "Well of Eternity"
+ },
+ "5789": {
+  "name": "End Time"
  },
  "5805": {
   "uiMapId": 376,
@@ -619,6 +654,18 @@
  "5892": {
   "name": "Dragon Soul"
  },
+ "5918": {
+  "name": "Shado-Pan Monastery"
+ },
+ "5956": {
+  "name": "Temple of the Jade Serpent"
+ },
+ "5963": {
+  "name": "Stormstout Brewery"
+ },
+ "5976": {
+  "name": "Gate of the Setting Sun"
+ },
  "6006": {
   "name": "The Veiled Stair"
  },
@@ -627,6 +674,9 @@
  },
  "6066": {
   "name": "Scholomance"
+ },
+ "6067": {
+  "name": "Terrace of Endless Spring"
  },
  "6109": {
   "name": "Scarlet Monastery"
@@ -653,11 +703,29 @@
  "6176": {
   "name": "Coldridge Valley"
  },
+ "6182": {
+  "name": "Mogu'shan Palace"
+ },
+ "6208": {
+  "name": "Crypt of Forgotten Kings"
+ },
  "6214": {
   "name": "Siege of Niuzao Temple"
  },
+ "6297": {
+  "name": "Heart of Fear"
+ },
  "6298": {
   "name": "Brawl'gar Arena"
+ },
+ "6309": {
+  "name": "Unga Ingoo"
+ },
+ "6328": {
+  "name": "Assault on Zan'vess"
+ },
+ "6426": {
+  "name": "Brewmoon Festival"
  },
  "6450": {
   "uiMapId": 460,
@@ -700,8 +768,23 @@
  "6611": {
   "name": "Dalaran"
  },
+ "6613": {
+  "name": "Black Temple"
+ },
+ "6616": {
+  "name": "A Little Patience"
+ },
  "6622": {
   "name": "Throne of Thunder"
+ },
+ "6661": {
+  "name": "Isle of Giants"
+ },
+ "6677": {
+  "name": "Isle of Thunder"
+ },
+ "6716": {
+  "name": "Thunder King's Citadel"
  },
  "6738": {
   "name": "Siege of Orgrimmar"
