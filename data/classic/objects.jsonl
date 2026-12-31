@@ -22,6 +22,7 @@
 {"id":1560,"name":"Storage Chest","type":3,"zones":[12]}
 {"id":1562,"name":"Marshal Haggard's Chest","type":3,"zones":[12]}
 {"id":1571,"name":"Dusty Spellbooks","type":3,"zones":[130]}
+{"id":1594,"name":"Berard's Bookshelf","type":3,"zones":[130]}
 {"id":1610,"name":"Incendicite Mineral Vein","type":-4,"skill":65,"zones":[11]}
 {"id":1617,"name":"Silverleaf","type":-3,"skill":1,"zones":[12,85,141]}
 {"id":1618,"name":"Peacebloom","type":-3,"skill":1,"zones":[14,85,141]}
@@ -43,6 +44,8 @@
 {"id":1734,"name":"Gold Vein","type":-4,"skill":155,"zones":[33,45,405]}
 {"id":1735,"name":"Iron Deposit","type":-4,"skill":125,"zones":[33,45,405]}
 {"id":1736,"name":"Shipment of Iron","type":3,"zones":[267]}
+{"id":1759,"name":"Hillsbrad Town Registry","type":3,"zones":[267]}
+{"id":1760,"name":"Weathered Bookcase","type":3,"zones":[36]}
 {"id":1761,"name":"Hillsbrad Proclamation","type":-9,"zones":[267]}
 {"id":1765,"name":"Worn Wooden Chest","type":3,"zones":[36]}
 {"id":2040,"name":"Mithril Deposit","type":-4,"skill":175,"zones":[16,47,440]}
@@ -245,6 +248,9 @@
 {"id":85562,"name":"Ironband's Strongbox","type":3,"zones":[1]}
 {"id":85563,"name":"Dead-tooth's Strongbox","type":3,"zones":[12]}
 {"id":86492,"name":"Crate of Elunite","type":3,"zones":[148]}
+{"id":89634,"name":"Iron Coral","type":3,"zones":[11]}
+{"id":89635,"name":"Sunscorched Shell","type":3,"zones":[400]}
+{"id":91138,"name":"Jordan's Hammer","type":3,"zones":[209]}
 {"id":92013,"name":"Tome of the Cabal","type":3,"zones":[267]}
 {"id":92420,"name":"Bailor's Ore","type":3,"zones":[38]}
 {"id":92423,"name":"Damaged Chest","type":3,"zones":[400]}
@@ -496,9 +502,15 @@
 {"id":177747,"name":"Quel'Thalas Registry","type":3,"zones":[139]}
 {"id":177750,"name":"Lunar Fungal Bloom","type":3,"zones":[148]}
 {"id":177784,"name":"Giant Softshell Clam","type":3,"zones":[405]}
+{"id":177785,"name":"Bauble Container","type":3,"zones":[493]}
+{"id":177789,"name":"Augustus' Receipt Book","type":3,"zones":[139]}
+{"id":177790,"name":"Strange Lockbox","type":3,"zones":[40]}
+{"id":177792,"name":"Strange Lockbox","type":3,"zones":[148]}
+{"id":177794,"name":"Strange Lockbox","type":3,"zones":[17]}
 {"id":177804,"name":"Mangled Human Remains","type":3,"zones":[139]}
 {"id":177805,"name":"Mangled Human Remains","type":3,"zones":[139]}
 {"id":177806,"name":"Mangled Human Remains","type":3,"zones":[139]}
+{"id":177844,"name":"Strange Lockbox","type":3,"zones":[130]}
 {"id":177926,"name":"Gaea Seed","type":3,"zones":[406]}
 {"id":177964,"name":"Fathom Stone","type":3,"zones":[719]}
 {"id":178084,"name":"Felix's Chest","type":3,"zones":[1]}
@@ -572,6 +584,7 @@
 {"id":180671,"name":"Xandivious' Demon Bag","type":3,"zones":[618]}
 {"id":180690,"name":"Large Scarab Coffer","type":3,"zones":[3428]}
 {"id":180691,"name":"Scarab Coffer","type":3,"zones":[3429]}
+{"id":180754,"name":"Toasting Goblet","type":3,"zones":[14,1519,1637]}
 {"id":180905,"name":"Festive Mug","type":3,"zones":[33,141,1519]}
 {"id":181053,"name":"Basket of Bloodkelp","type":3,"zones":[15]}
 {"id":181068,"name":"Small Obsidian Chunk","type":-4,"skill":305,"zones":[1377,3428,3429]}
@@ -653,6 +666,8 @@
 {"id":415614,"name":"Mysterious Formulae","type":3,"zones":[719]}
 {"id":421526,"name":"Research Notes","type":3,"zones":[33]}
 {"id":421568,"name":"Weathered Cache","type":3,"zones":[400]}
+{"id":422896,"name":"Tear of Theradras","type":3,"zones":[405]}
+{"id":422902,"name":"Crystal Waters of Lake Elune'ara","type":3,"zones":[493]}
 {"id":422911,"name":"Sealed Barrel","type":3,"zones":[45]}
 {"id":422919,"name":"Tapped Shadowforge Keg","type":3,"zones":[3]}
 {"id":423569,"name":"Dropped Pouch","type":3,"zones":[45]}
@@ -667,14 +682,29 @@
 {"id":423900,"name":"Waterlogged Book","type":3,"zones":[15]}
 {"id":423901,"name":"Book","type":3,"zones":[8]}
 {"id":423920,"name":"Warrior's Bounty","type":3,"zones":[400]}
+{"id":423930,"name":"Sizable Stolen Strongbox","type":-5,"skill":25,"zones":[400]}
+{"id":424002,"name":"Kurzen Supply Crate","type":-5,"skill":125,"zones":[33]}
 {"id":424110,"name":"Swordsman's Reward","type":3,"zones":[3]}
+{"id":424264,"name":"Grave","type":3,"zones":[15]}
+{"id":424265,"name":"Grave","type":3,"zones":[8]}
+{"id":424266,"name":"Grave","type":3,"zones":[796]}
+{"id":424267,"name":"Grave","type":3,"zones":[45]}
 {"id":424373,"name":"Remnant","type":3,"zones":[796]}
 {"id":428144,"name":"Fount","type":3,"zones":[33]}
 {"id":428228,"name":"Conspicuous Cache","type":3,"zones":[8]}
+{"id":433066,"name":"Sandfury Cache","type":3,"zones":[1176]}
+{"id":433067,"name":"Clay Vessel","type":3,"zones":[1176]}
+{"id":433591,"name":"Shallow Grave","type":3,"zones":[1176]}
 {"id":433593,"name":"Zum'Rah's Satchel","type":3,"zones":[1176]}
+{"id":433594,"name":"Antu'Sul's Satchel","type":3,"zones":[1176]}
 {"id":433596,"name":"Spellbound War Chest","type":3,"zones":[1176]}
+{"id":439557,"name":"Nightmare Moss","type":-3,"skill":125,"zones":[10]}
 {"id":439558,"name":"Cold Iron Deposit","type":-4,"skill":125,"zones":[10]}
+{"id":439627,"name":"Dreamroot","type":-3,"skill":205,"zones":[331]}
 {"id":439628,"name":"Fool's Gold Vein","type":-4,"skill":175,"zones":[331]}
+{"id":439762,"name":"Star Lotus","type":-3,"skill":250,"zones":[47]}
+{"id":439778,"name":"Starsilver Vein","type":-4,"skill":245,"zones":[47]}
+{"id":439810,"name":"Moonroot","type":-3,"skill":250,"zones":[357]}
 {"id":439815,"name":"Greater Moonstone Formation","type":-4,"skill":245,"zones":[357]}
 {"id":441113,"name":"Ogre Magi Text","type":3,"zones":[10]}
 {"id":441114,"name":"Mysterious Box","type":3,"zones":[10]}
@@ -685,6 +715,7 @@
 {"id":441133,"name":"Star-Touched Dragon Egg","type":3,"zones":[47]}
 {"id":441140,"name":"Humming Box","type":3,"zones":[47]}
 {"id":441141,"name":"Dreampearl","type":3,"zones":[47]}
+{"id":441222,"name":"Grave Mound","type":3,"zones":[2100]}
 {"id":441248,"name":"Book","type":3,"zones":[440]}
 {"id":441249,"name":"Book","type":3,"zones":[357]}
 {"id":441250,"name":"Book","type":3,"zones":[16]}
@@ -694,9 +725,18 @@
 {"id":441310,"name":"Moonglow Dragon Egg","type":3,"zones":[357]}
 {"id":441312,"name":"Mad Keeper's Notes","type":3,"zones":[357]}
 {"id":441314,"name":"Harpy Screed","type":3,"zones":[357]}
+{"id":441865,"name":"Traveller's Knapsack","type":3,"zones":[16]}
+{"id":441870,"name":"Satyrweed Bramble","type":3,"zones":[16]}
+{"id":441912,"name":"Giant Golem Foot","type":3,"zones":[51]}
+{"id":441913,"name":"Giant Golem Foot","type":3,"zones":[51]}
+{"id":441914,"name":"Giant Golem Arm","type":3,"zones":[51]}
+{"id":441915,"name":"Giant Golem Arm","type":3,"zones":[51]}
 {"id":442398,"name":"Treasure of the Bat","type":3,"zones":[47]}
+{"id":442404,"name":"Stormcrow Egg","type":3,"zones":[51]}
+{"id":442688,"name":"Old Crate","type":3,"zones":[357]}
 {"id":442722,"name":"Resonating Nightmare Bloom","type":3,"zones":[331]}
 {"id":442728,"name":"Chest","type":3,"zones":[440]}
+{"id":442742,"name":"Box of Scarlet Dye","type":3,"zones":[28]}
 {"id":443727,"name":"Grimtotem Chest","type":3,"zones":[357]}
 {"id":443728,"name":"Woodpaw Bag","type":3,"zones":[357]}
 {"id":445036,"name":"Extraplanar Eye","type":3,"zones":[4]}
@@ -729,6 +769,7 @@
 {"id":457387,"name":"Heirloom Coffer","type":3,"zones":[28]}
 {"id":457389,"name":"Family Records","type":3,"zones":[28]}
 {"id":457390,"name":"Survivor Journal","type":3,"zones":[28]}
+{"id":461632,"name":"Marked Crate","type":3,"zones":[28]}
 {"id":461633,"name":"Belavus' Safe Box","type":3,"zones":[28]}
 {"id":461639,"name":"Orthas' Hammer","type":3,"zones":[139]}
 {"id":463207,"name":"Book","type":3,"zones":[139]}
@@ -737,7 +778,9 @@
 {"id":463212,"name":"Book","type":3,"zones":[139]}
 {"id":463213,"name":"Book","type":3,"zones":[28]}
 {"id":463214,"name":"Book","type":3,"zones":[618]}
+{"id":463540,"name":"Scarlet Toolbox","type":3,"zones":[28]}
 {"id":464128,"name":"Gift of the Wisp","type":3,"zones":[361]}
+{"id":476412,"name":"Gift of Nandieb","type":3,"zones":[15938]}
 {"id":478442,"name":"Scrap of Torn Cloth","type":3,"zones":[15828]}
 {"id":495500,"name":"Shadowflame Cache","type":3,"zones":[2677]}
 {"id":495503,"name":"Chromatic Hoard","type":3,"zones":[2677]}

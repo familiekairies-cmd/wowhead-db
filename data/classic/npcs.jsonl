@@ -482,12 +482,12 @@
 {"id":1160,"name":"Captain Halyndor","minLevel":30,"maxLevel":30,"classification":0,"type":6,"react":[-1,null],"zones":[11],"pageFetchedAt":"2026-12-30","spawns":{"1437":[[15.2,23.6],[15.4,23.4],[15.6,23.4]]}}
 {"id":1161,"name":"Stonesplinter Trogg","minLevel":11,"maxLevel":12,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-30","spawns":{"1432":[[25.2,48],[26.2,48.8],[26.2,52],[26.4,47.4],[26.4,48.4],[26.4,50.4],[26.4,50.6],[26.4,52.6],[26.4,56.4],[26.4,57],[26.6,48],[26.6,50],[26.8,47.2],[26.8,51.8],[27,46.4],[27,52.6],[27.2,54.4],[27.2,55.4],[27.2,56.4],[27.2,56.6],[27.4,45.2],[27.4,49],[27.4,50.6],[27.4,58],[27.4,58.6],[27.6,46],[27.6,48.4],[27.6,48.8],[27.6,50],[27.6,50.6],[27.6,51.6],[27.6,54.2],[27.6,55.4],[27.6,55.8],[27.6,56.8],[27.6,58.4],[27.6,58.6],[27.8,47.4],[28,59.6],[28.6,48.4],[28.6,49],[28.6,56.4],[28.6,57],[28.6,58.2],[29,59.2],[29.4,50],[29.4,60],[29.4,60.6],[29.4,67],[29.4,72.4],[29.6,59.8],[29.6,67.6],[29.8,59.2],[29.8,72.4],[29.8,72.6],[30.2,82],[30.4,69.4],[30.4,69.6],[30.4,71.4],[30.4,75.2],[30.4,79.2],[30.4,80],[30.4,80.6],[30.6,58],[30.8,75],[31,71.4],[31,71.8],[31,73.8],[31.2,70.4],[31.2,72.6],[31.4,75.6],[31.4,76.6],[31.4,78],[31.4,79.4],[31.4,79.6],[31.4,80.6],[31.6,75.6],[31.6,80.6],[31.8,74.2],[31.8,75],[32,69.4],[32,70.4],[32,70.6],[32,72],[32.2,72.6],[32.4,77.4],[32.4,77.8],[32.4,79.4],[32.4,79.6],[32.6,69.4],[32.6,72.6],[32.6,77.4],[32.6,77.6],[32.6,79],[32.6,79.6],[33.2,70.2],[33.2,70.6],[33.2,73.8],[33.2,76.2],[33.4,72],[33.4,75.4],[33.6,70.4],[33.6,71.4],[33.6,75.4],[33.6,77.6],[33.6,78.6],[33.8,71.8],[33.8,72.8],[34.2,74],[34.4,76.4],[34.4,76.6],[34.6,72.8],[34.6,74],[34.6,76.6],[34.8,74.8],[34.8,76.4],[35.2,71.4],[35.2,72],[35.6,73.8]]}}
 {"id":1162,"name":"Stonesplinter Scout","minLevel":11,"maxLevel":12,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-30","spawns":{"1432":[[25.4,48.4],[26,57.8],[26.2,48.8],[26.2,52],[26.2,52.6],[26.4,46.8],[26.4,48.4],[26.4,50.4],[26.4,50.6],[26.4,56.4],[26.4,57.2],[26.6,48.4],[26.6,48.8],[26.6,50],[26.6,56.8],[27,46.6],[27,56.4],[27.2,46.4],[27.2,54.2],[27.2,55.4],[27.4,50.6],[27.4,53.4],[27.4,58],[27.4,58.6],[27.6,46.2],[27.6,46.8],[27.6,48.4],[27.6,50.4],[27.6,50.6],[27.6,54.2],[27.6,55.4],[27.6,55.8],[27.6,56.6],[27.6,58.4],[27.6,58.6],[28.4,48.8],[28.4,59.6],[28.6,48.4],[28.6,49],[29,59.4],[29.2,59.6],[29.4,72.4],[29.4,72.6],[29.8,72.4],[29.8,72.6],[30.2,79.6],[30.4,71],[30.4,73.8],[30.4,75.2],[30.4,80.8],[30.8,73.4],[30.8,73.8],[30.8,75],[31,71.2],[31,71.6],[31.4,70.4],[31.4,76.4],[31.4,76.6],[31.4,77.6],[31.4,79.4],[31.4,80.4],[31.4,80.6],[31.6,75.4],[31.6,75.6],[31.6,77.2],[31.6,80.6],[31.8,74.4],[32,70.4],[32,70.6],[32,79.4],[32.2,69.4],[32.2,72.2],[32.2,72.6],[32.4,77.6],[32.4,79.6],[32.6,77.6],[32.6,79.4],[32.6,79.6],[33.2,74],[33.2,75.4],[33.2,77.4],[33.4,70.4],[33.4,70.8],[33.4,71.6],[33.4,73.4],[33.4,75.8],[33.6,70.4],[33.6,70.8],[33.6,71.6],[33.6,75.4],[33.6,77.8],[34.4,73.4],[34.4,74],[34.4,76.4],[34.4,76.6],[34.6,74],[34.6,74.8],[34.6,76.6],[34.8,72.6],[34.8,76.4],[35.2,71.4],[35.2,72]]}}
-{"id":1163,"name":"Stonesplinter Skullthumper","minLevel":13,"maxLevel":14,"classification":0,"type":7,"react":[-1,-1],"zones":[38]}
+{"id":1163,"name":"Stonesplinter Skullthumper","minLevel":13,"maxLevel":14,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-31","spawns":{"1432":[[27.4,85.4],[27.4,85.6],[27.6,85.8],[28,82.4],[28.2,81.2],[28.2,83.4],[28.2,86.8],[28.4,83.6],[28.4,85.4],[28.6,83.6],[28.8,83.4],[28.8,85.6],[29,85.2],[29,87.6],[29.2,81.2],[29.2,87.4],[29.4,82.4],[29.6,82.6],[29.8,81.2],[29.8,81.6],[29.8,84],[30,80],[30.4,84.6],[30.8,85],[31.4,85.6],[32.4,87.4],[32.8,90],[33.2,88],[33.4,89],[33.8,88.6],[34,88],[34.2,86.2],[34.4,81.4],[34.4,82],[34.4,85],[34.4,87.2],[34.6,84.8],[34.8,79.2],[34.8,89.4],[34.8,89.8],[35,90.6],[35.2,81],[35.2,82.4],[35.2,84],[35.2,87.4],[35.4,79.6],[35.4,83.4],[35.4,87.6],[35.6,79.6],[35.6,83.2],[35.6,83.6],[35.8,89],[36,84.8],[36,86.6],[36.2,81.2],[36.2,82.2],[36.2,86.2],[36.4,78],[36.4,79.2],[36.4,88.4],[36.6,78.2],[36.6,79.2],[36.6,80.2],[36.6,81.2],[36.6,84.4],[36.6,85.8],[36.6,88.4],[36.8,84.8],[37,88.6],[47,21.6],[47.4,19.6],[47.4,21.4],[47.8,19.4],[47.8,27.4],[48,22.4],[48.2,22.6],[48.2,23.6],[48.2,28],[48.4,20.4],[48.4,20.6],[48.4,29.4],[48.4,29.6],[48.6,20.4],[48.8,28.4],[48.8,29.4],[48.8,29.6],[49,21.2],[49,21.6],[49,22.6],[49.2,19.4],[49.6,21.2],[49.6,30.2],[49.8,19.6],[49.8,23.2],[49.8,29.4],[50.2,23.6],[50.2,26.8],[50.4,25.4],[50.4,25.6],[50.6,25],[50.6,29.2],[51,23.4],[51.4,24],[51.6,24.2],[51.8,24.6],[52,23.4]]}}
 {"id":1164,"name":"Stonesplinter Bonesnapper","minLevel":15,"maxLevel":16,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-30","spawns":{"1432":[[32.2,90.8],[32.8,89.8],[33,89.4],[33.2,90.8],[33.8,93.4],[33.8,93.6],[34,91.4],[34,92.4],[34.4,94.6],[34.6,90.4],[34.6,90.6],[34.8,94.6],[35,94.4],[35.2,91.6],[35.6,94],[36,91.2],[36,92.4],[36,92.6],[36.2,83.2],[36.4,85.4],[36.4,85.8],[36.6,84.4],[36.6,93.6],[37,85.2],[37.2,92.8],[37.4,86.2],[37.4,89.4],[37.4,89.6],[37.4,90.6],[37.4,91.8],[37.6,86.4],[38,87.4],[38,87.6],[50.6,21.4],[51.2,23.4],[51.4,21.8],[51.4,24],[51.4,24.6],[51.6,24],[52,22],[52,25.6],[52.2,23.4],[52.2,26.6],[52.2,27.8],[52.4,24.8],[52.6,22.4],[52.8,21.4],[52.8,22.6],[52.8,24],[52.8,25],[53,26.4],[53,28],[53.2,26.6],[53.6,22.4],[53.6,23],[53.6,24.4],[53.6,25.2],[54.2,26.4],[54.2,26.8],[54.4,28.4],[54.4,28.6],[54.6,23.4],[54.6,24.4],[54.6,26.2],[54.8,25.4],[54.8,27.2],[54.8,28.6],[55,27.6],[55.6,25.6],[55.6,27.4],[55.6,28]]}}
-{"id":1165,"name":"Stonesplinter Geomancer","minLevel":17,"maxLevel":18,"classification":0,"type":7,"react":[-1,-1],"zones":[38]}
-{"id":1166,"name":"Stonesplinter Seer","minLevel":13,"maxLevel":14,"classification":0,"type":7,"react":[-1,-1],"zones":[38]}
-{"id":1167,"name":"Stonesplinter Digger","minLevel":18,"maxLevel":19,"classification":0,"type":7,"react":[-1,-1],"zones":[38]}
-{"id":1169,"name":"Dark Iron Insurgent","minLevel":18,"maxLevel":19,"classification":0,"type":7,"react":[-1,-1],"zones":[11,38]}
+{"id":1165,"name":"Stonesplinter Geomancer","minLevel":17,"maxLevel":18,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-31","spawns":{"1432":[[66,56],[66.2,60.4],[66.2,63.2],[66.4,57],[66.4,58.4],[66.4,60.8],[66.6,57.2],[66.8,58],[66.8,61],[66.8,61.8],[66.8,64.8],[67,60],[67,63.6],[67,68.8],[67.2,59.4],[67.2,68.4],[67.4,63.2],[68.2,68.6],[68.4,59],[68.4,59.8],[68.4,62.4],[68.4,62.8],[68.4,63.6],[68.4,66],[68.4,68.4],[68.6,55.6],[68.6,57.2],[68.6,59.8],[68.6,62.4],[68.8,63.6],[69,68.2],[69.2,58.2],[69.2,66.4],[69.4,59.2],[69.4,63],[69.4,67.2],[69.6,67.4],[69.8,59.4],[69.8,62.8],[69.8,66],[70.2,62.2],[70.4,60.4],[70.4,61.4],[70.4,64.4],[70.4,64.6],[70.4,67.8],[70.6,63.2],[70.6,65.4],[70.6,65.6],[70.6,66.6],[70.6,67.8],[70.8,60.2],[71,64.2],[71.4,60.8],[71.4,68.6],[71.6,61],[71.8,68.6],[72,64.2],[72.2,68],[72.4,61.6],[72.4,64.6],[72.4,66.4],[72.4,67],[72.6,62],[72.6,62.8],[72.6,64.2],[72.6,65.2],[72.6,66],[72.6,66.6],[72.6,68.8]]}}
+{"id":1166,"name":"Stonesplinter Seer","minLevel":13,"maxLevel":14,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-31","spawns":{"1432":[[27.4,85.4],[27.4,85.6],[27.6,85.8],[28,81.2],[28,81.6],[28.2,83.4],[28.2,86.8],[28.4,83.6],[28.6,83.6],[28.8,83.4],[29,81.2],[29,84.8],[29,87.6],[29.2,81.6],[29.2,86.4],[29.2,87.4],[29.6,81.2],[29.8,81.6],[30,83.8],[30.4,84.6],[31.2,85.2],[31.4,85.6],[31.6,86.2],[32.2,87.2],[33.4,88.2],[33.4,89],[33.8,88.6],[34,85.6],[34.2,81.6],[34.4,81.4],[34.4,85],[34.4,87.4],[34.4,87.6],[34.6,81.4],[34.6,84.8],[34.6,89.4],[34.6,89.6],[34.8,84.4],[35,90.6],[35.2,82.4],[35.2,87.4],[35.4,80],[35.4,82.6],[35.4,87.6],[35.6,87.4],[35.8,84],[35.8,89],[36,84.8],[36,88],[36.2,82.4],[36.2,83.4],[36.2,86],[36.4,78],[36.4,79.4],[36.4,79.6],[36.4,81.4],[36.6,78.2],[36.6,79.6],[36.6,81.2],[36.6,84.4],[36.6,88.4],[37,85],[37.2,85.6],[46.4,21.4],[46.4,21.8],[46.6,21.6],[47.4,19.6],[47.4,21.2],[47.4,28.2],[47.6,28.2],[47.8,19.4],[48,21.6],[48,23.2],[48,29],[48.2,23.6],[48.4,20.4],[48.4,20.6],[48.4,29.8],[48.6,20.4],[48.6,21],[48.6,28.4],[48.8,29.4],[48.8,29.8],[49,21.6],[49.6,29.4],[49.6,29.8],[50.2,23.4],[50.2,27],[50.4,23.8],[50.4,25.4],[50.6,25],[51,23.2],[51.2,23.6],[51.6,23.8]]}}
+{"id":1167,"name":"Stonesplinter Digger","minLevel":18,"maxLevel":19,"classification":0,"type":7,"react":[-1,-1],"zones":[38],"pageFetchedAt":"2026-12-31","spawns":{"1432":[[66.2,60.4],[66.4,57],[66.4,60.8],[66.4,63.2],[66.6,57.2],[66.8,58],[66.8,61],[66.8,61.6],[66.8,64.6],[67,63.6],[67,68.4],[67.2,59.4],[67.2,59.6],[67.4,63.2],[67.4,68.8],[67.8,68.6],[68.2,62.8],[68.2,66],[68.4,59],[68.4,59.8],[68.4,62.4],[68.4,68.4],[68.6,55.6],[68.6,59.8],[68.6,62.4],[68.8,63.6],[68.8,66],[69,57.4],[69,68.2],[69.2,58],[69.4,59.4],[69.4,63],[69.4,67.2],[69.6,59.2],[69.6,67.4],[69.8,62.8],[69.8,66],[70.2,61.6],[70.4,60.4],[70.4,61.4],[70.4,64.4],[70.4,64.6],[70.4,67.8],[70.6,60.2],[70.6,63.2],[70.6,65],[70.6,66.4],[70.6,66.6],[70.6,67.8],[71.2,64.2],[71.4,61],[71.4,68.6],[71.6,61],[71.8,68.4],[71.8,68.6],[72,64.2],[72.4,61.6],[72.4,64.6],[72.4,66.4],[72.4,67],[72.6,62],[72.6,62.8],[72.6,63.8],[72.6,65],[72.6,66.2],[72.6,66.6]]}}
+{"id":1169,"name":"Dark Iron Insurgent","minLevel":18,"maxLevel":19,"classification":0,"type":7,"react":[-1,-1],"zones":[11,38],"pageFetchedAt":"2026-12-31","spawns":{"1432":[[57.4,15.8],[57.4,19.2],[57.4,19.8],[57.6,16],[57.6,19.2],[57.6,19.6],[58.2,18],[58.6,18],[59.2,14],[59.6,15.6]],"1437":[[63.2,77.2],[63.4,77.6],[63.8,78.2]]}}
 {"id":1172,"name":"Tunnel Rat Vermin","minLevel":10,"maxLevel":11,"classification":0,"type":7,"react":[-1,-1],"zones":[38]}
 {"id":1173,"name":"Tunnel Rat Scout","minLevel":10,"maxLevel":11,"classification":0,"type":7,"react":[-1,-1],"zones":[38]}
 {"id":1174,"name":"Tunnel Rat Geomancer","minLevel":12,"maxLevel":13,"classification":0,"type":7,"react":[-1,null],"zones":[38]}
@@ -1502,6 +1502,7 @@
 {"id":3135,"name":"Malissa","tag":"Poison Supplier","minLevel":24,"maxLevel":24,"classification":0,"type":7,"react":[1,-1],"zones":[10],"pageFetchedAt":"2026-12-30","spawns":{"1431":[[79.4,44.4],[79.4,44.6]]}}
 {"id":3138,"name":"Scott Carevin","tag":"Mushroom Seller","minLevel":25,"maxLevel":25,"classification":0,"type":7,"react":[1,null],"zones":[10],"pageFetchedAt":"2026-12-30","spawns":{"1431":[[75.6,48.4],[75.6,48.6]]}}
 {"id":3141,"name":"Makrura Elder","minLevel":8,"maxLevel":9,"classification":0,"type":7,"react":[null,-1],"zones":[14],"pageFetchedAt":"2026-12-30","spawns":{"1411":[[57.4,9.6],[57.6,9.8],[58,23.6],[58.4,10.6],[58.4,13.2],[58.4,15],[58.6,14.6],[58.8,13],[58.8,14.4],[59,11],[59,15.6],[59,27.8],[59.2,11.6],[59.2,22.6],[59.2,28.6],[59.4,29.6],[59.6,12.8],[59.6,15.2],[59.6,15.8],[59.6,29.4],[59.8,20.6],[60,17.4],[60,18.2],[60,22.2],[60,26.4],[60,30],[60.2,18.6],[60.2,31.2],[60.2,31.6],[60.2,34],[60.2,36],[60.2,36.6],[60.2,40.2],[60.2,40.8],[60.4,19.8],[60.4,23.4],[60.4,27],[60.4,27.6],[60.4,35.4],[60.4,37.8],[60.4,39.4],[60.6,18.8],[60.6,22.8],[60.6,25.4],[60.6,26.4],[60.6,27.4],[60.6,27.6],[60.6,30.4],[60.6,31.4],[60.8,19.6],[60.8,21.8],[60.8,31.6],[60.8,34],[60.8,35],[60.8,36.4],[60.8,36.8],[60.8,38.4],[60.8,39.6],[61,32.8],[61,38.8],[61.2,23.6],[61.8,40]]}}
+{"id":3144,"name":"Eitrigg","minLevel":20,"maxLevel":20,"classification":0,"type":7,"react":[null,1],"zones":[1637]}
 {"id":3158,"name":"Duokna","tag":"General Goods","minLevel":10,"maxLevel":10,"classification":0,"type":7,"react":[null,1],"zones":[14],"pageFetchedAt":"2026-12-30","spawns":{"1411":[[42.6,67.4]]}}
 {"id":3159,"name":"Kzan Thornslash","tag":"Weaponsmith","minLevel":34,"maxLevel":34,"classification":0,"type":7,"react":[null,1],"zones":[14],"pageFetchedAt":"2026-12-30","spawns":{"1411":[[40.4,68],[40.6,68]]}}
 {"id":3160,"name":"Huklah","tag":"Cloth & Leather Armor Merchant","minLevel":11,"maxLevel":11,"classification":0,"type":7,"react":[null,1],"zones":[14],"pageFetchedAt":"2026-12-30","spawns":{"1411":[[40.6,67.8]]}}
@@ -2472,6 +2473,7 @@
 {"id":5045,"name":"Private Hallan","minLevel":36,"maxLevel":36,"classification":0,"type":7,"react":[null,-1],"zones":[15]}
 {"id":5046,"name":"Lieutenant Caldwell","minLevel":37,"maxLevel":37,"classification":0,"type":7,"react":[null,-1],"zones":[15]}
 {"id":5048,"name":"Deviate Adder","minLevel":18,"maxLevel":19,"classification":1,"type":1,"react":[-1,-1],"zones":[718]}
+{"id":5049,"name":"Lyesa Steelbrow","tag":"Guild Tabard Vendor","minLevel":25,"maxLevel":25,"classification":0,"type":7,"react":[1,null],"zones":[1537]}
 {"id":5053,"name":"Deviate Crocolisk","minLevel":18,"maxLevel":19,"classification":0,"type":1,"family":6,"react":[-1,-1],"zones":[718]}
 {"id":5055,"name":"Deviate Lasher","minLevel":19,"maxLevel":20,"classification":0,"type":10,"react":[-1,-1],"zones":[718]}
 {"id":5056,"name":"Deviate Dreadfang","minLevel":20,"maxLevel":21,"classification":1,"type":1,"family":27,"react":[-1,-1],"zones":[718]}
@@ -2523,6 +2525,11 @@
 {"id":5178,"name":"Soolie Berryfizz","tag":"Alchemy Supplies","minLevel":30,"maxLevel":30,"classification":0,"type":7,"react":[1,null],"zones":[1537]}
 {"id":5184,"name":"Theramore Sentry","minLevel":35,"maxLevel":36,"classification":0,"type":7,"react":[1,-1],"zones":[15]}
 {"id":5185,"name":"Hammerhead Shark","minLevel":31,"maxLevel":32,"classification":1,"type":1,"react":[-1,-1],"zones":[11,267]}
+{"id":5188,"name":"Garyl","tag":"Tabard Vendor","minLevel":30,"maxLevel":30,"classification":0,"type":7,"react":[null,1],"zones":[1637]}
+{"id":5189,"name":"Thrumn","tag":"Tabard Vendor","minLevel":25,"maxLevel":25,"classification":0,"type":7,"react":[null,1],"zones":[1638]}
+{"id":5190,"name":"Merill Pleasance","tag":"Tabard Vendor","minLevel":25,"maxLevel":25,"classification":0,"type":7,"react":[null,1],"zones":[1497]}
+{"id":5191,"name":"Shalumon","tag":"Tabard Vendor","minLevel":25,"maxLevel":25,"classification":0,"type":7,"react":[1,null],"zones":[1657]}
+{"id":5193,"name":"Rebecca Laughlin","tag":"Tabard Vendor","minLevel":25,"maxLevel":25,"classification":0,"type":7,"react":[1,null],"zones":[1519]}
 {"id":5224,"name":"Murk Slitherer","minLevel":45,"maxLevel":46,"classification":1,"type":1,"react":[-1,-1],"zones":[8]}
 {"id":5225,"name":"Murk Spitter","minLevel":46,"maxLevel":47,"classification":1,"type":1,"react":[-1,-1]}
 {"id":5226,"name":"Murk Worm","minLevel":47,"maxLevel":50,"classification":1,"type":1,"react":[-1,-1],"zones":[1477]}
@@ -3283,6 +3290,7 @@
 {"id":7736,"name":"Innkeeper Shyria","tag":"Innkeeper","minLevel":30,"maxLevel":30,"classification":0,"type":7,"react":[1,null],"zones":[357]}
 {"id":7737,"name":"Innkeeper Greul","tag":"Innkeeper","minLevel":30,"maxLevel":30,"classification":0,"type":7,"react":[null,1],"zones":[357]}
 {"id":7744,"name":"Innkeeper Thulfram","tag":"Innkeeper","minLevel":30,"maxLevel":30,"classification":0,"type":7,"react":[1,null],"zones":[47]}
+{"id":7772,"name":"Kalin Windflight","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[357]}
 {"id":7775,"name":"Gregan Brewspewer","minLevel":45,"maxLevel":45,"classification":0,"type":7,"react":[1,1],"zones":[357]}
 {"id":7787,"name":"Sandfury Slave","minLevel":43,"maxLevel":44,"classification":0,"type":7,"react":[-1,-1],"zones":[1176]}
 {"id":7788,"name":"Sandfury Drudge","minLevel":44,"maxLevel":45,"classification":0,"type":7,"react":[-1,-1],"zones":[1176]}
@@ -3307,6 +3315,8 @@
 {"id":7857,"name":"Southsea Dock Worker","minLevel":44,"maxLevel":45,"classification":0,"type":7,"react":[-1,-1],"zones":[440]}
 {"id":7858,"name":"Southsea Swashbuckler","minLevel":44,"maxLevel":45,"classification":0,"type":7,"react":[-1,-1],"zones":[440]}
 {"id":7864,"name":"Lingering Highborne","minLevel":48,"maxLevel":50,"classification":0,"type":6,"react":[-1,-1],"zones":[16]}
+{"id":7866,"name":"Peter Galen","tag":"Master Dragonscale Leatherworker","minLevel":50,"maxLevel":50,"classification":0,"type":7,"react":[1,-1],"zones":[16]}
+{"id":7867,"name":"Thorkaf Dragoneye","tag":"Master Dragonscale Leatherworker","minLevel":50,"maxLevel":50,"classification":0,"type":7,"react":[-1,1],"zones":[3]}
 {"id":7872,"name":"Death's Head Cultist","minLevel":33,"maxLevel":34,"classification":1,"type":7,"react":[-1,-1],"zones":[17,400]}
 {"id":7873,"name":"Razorfen Battleguard","minLevel":33,"maxLevel":34,"classification":1,"type":7,"react":[-1,-1],"zones":[17,400]}
 {"id":7874,"name":"Razorfen Thornweaver","minLevel":33,"maxLevel":34,"classification":1,"type":7,"react":[-1,-1],"zones":[17,400]}
@@ -3341,6 +3351,7 @@
 {"id":8121,"name":"Jaxxil Sparks","tag":"Holiday Fireworks Vendor","minLevel":24,"maxLevel":24,"classification":0,"type":7,"zones":[17]}
 {"id":8122,"name":"Kizzak Sparks","tag":"Holiday Fireworks Vendor","minLevel":24,"maxLevel":24,"classification":0,"type":7,"react":[null,1],"zones":[1637]}
 {"id":8125,"name":"Dirge Quikcleave","tag":"Butcher","minLevel":43,"maxLevel":43,"classification":0,"type":7,"react":[1,1],"zones":[440]}
+{"id":8126,"name":"Nixx Sprocketspring","tag":"Master Goblin Engineer","minLevel":55,"maxLevel":55,"classification":0,"type":7,"react":[1,1],"zones":[440]}
 {"id":8127,"name":"Antu'sul","tag":"Overseer of Sul","minLevel":48,"maxLevel":48,"classification":1,"type":7,"react":[-1,-1],"boss":1,"zones":[1176]}
 {"id":8129,"name":"Wrinkle Goodsteel","tag":"Superior Armor Crafter","minLevel":40,"maxLevel":40,"classification":0,"type":7,"react":[1,1],"zones":[440]}
 {"id":8131,"name":"Blizrik Buckshot","tag":"Gunsmith","minLevel":45,"maxLevel":45,"classification":0,"type":7,"react":[1,1],"zones":[440]}
@@ -3950,6 +3961,7 @@
 {"id":11022,"name":"Alexi Barov","tag":"House of Barov","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,1],"zones":[85]}
 {"id":11023,"name":"Weldon Barov","tag":"House of Barov","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,-1],"zones":[28]}
 {"id":11032,"name":"Malor the Zealous","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"boss":1,"zones":[2017]}
+{"id":11036,"name":"Leonid Barthalomew the Revered","tag":"The Argent Dawn","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
 {"id":11038,"name":"Caretaker Alen","tag":"The Argent Dawn","minLevel":52,"maxLevel":52,"classification":0,"type":7,"react":[1,1],"zones":[139]}
 {"id":11043,"name":"Crimson Monk","minLevel":58,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[2017]}
 {"id":11056,"name":"Alchemist Arbington","minLevel":58,"maxLevel":58,"classification":0,"type":7,"react":[1,-1],"zones":[28]}
@@ -4412,6 +4424,7 @@
 {"id":13236,"name":"Primalist Thurloga","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,1],"zones":[2597]}
 {"id":13257,"name":"Murgot Deepforge","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,-1],"zones":[2597]}
 {"id":13276,"name":"Wildspawn Imp","minLevel":56,"maxLevel":56,"classification":0,"type":3,"react":[-1,-1],"zones":[2557]}
+{"id":13278,"name":"Duke Hydraxis","minLevel":60,"maxLevel":60,"classification":1,"type":4,"react":[1,1],"zones":[16]}
 {"id":13280,"name":"Hydrospawn","minLevel":57,"maxLevel":57,"classification":1,"type":4,"react":[-1,-1],"boss":1,"zones":[2557]}
 {"id":13282,"name":"Noxxion","minLevel":48,"maxLevel":48,"classification":1,"type":4,"react":[-1,-1],"boss":1,"zones":[2100]}
 {"id":13284,"name":"Frostwolf Shaman","minLevel":58,"maxLevel":58,"classification":1,"type":7,"react":[-1,1],"zones":[2597]}
@@ -4684,6 +4697,7 @@
 {"id":15175,"name":"Khur Hornstriker","tag":"Reagent Vendor","minLevel":57,"maxLevel":57,"classification":0,"type":7,"react":[1,1],"zones":[1377]}
 {"id":15176,"name":"Vargus","tag":"Blacksmith","minLevel":57,"maxLevel":57,"classification":0,"type":7,"react":[1,1],"zones":[1377]}
 {"id":15179,"name":"Mishta","tag":"General Trade Goods Vendor","minLevel":58,"maxLevel":58,"classification":0,"type":7,"react":[1,1],"zones":[1377]}
+{"id":15192,"name":"Anachronos","minLevel":9999,"maxLevel":9999,"classification":3,"type":2,"react":[-1,1],"zones":[440]}
 {"id":15196,"name":"Deathclasp","minLevel":59,"maxLevel":59,"classification":1,"type":1,"react":[-1,-1],"zones":[1377]}
 {"id":15197,"name":"Darkcaller Yanka","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,1],"zones":[85]}
 {"id":15199,"name":"Sergeant Hartman","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,-1],"zones":[267]}
@@ -4718,6 +4732,7 @@
 {"id":15275,"name":"Emperor Vek'nilash","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"boss":1,"zones":[3428]}
 {"id":15276,"name":"Emperor Vek'lor","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"boss":1,"zones":[3428]}
 {"id":15277,"name":"Anubisath Defender","minLevel":62,"maxLevel":62,"classification":1,"type":10,"react":[-1,-1],"zones":[3428]}
+{"id":15282,"name":"Aurel Goldleaf","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[1377]}
 {"id":15286,"name":"Xil'xix","tag":"Hive'Regal Overlord","minLevel":62,"maxLevel":62,"classification":1,"type":10,"react":[-1,-1],"zones":[1377]}
 {"id":15288,"name":"Aluntir","tag":"Hive'Ashi Overlord","minLevel":62,"maxLevel":62,"classification":1,"type":10,"react":[-1,-1],"zones":[1377]}
 {"id":15290,"name":"Arakis","tag":"Hive'Zora Overlord","minLevel":62,"maxLevel":62,"classification":1,"type":10,"react":[-1,-1],"zones":[1377]}
@@ -4761,6 +4776,10 @@
 {"id":15461,"name":"Shrieker Scarab","minLevel":60,"maxLevel":60,"classification":1,"type":10,"react":[-1,-1],"zones":[3429]}
 {"id":15462,"name":"Spitting Scarab","minLevel":60,"maxLevel":60,"classification":1,"type":10,"react":[-1,-1],"zones":[3429]}
 {"id":15471,"name":"Lieutenant General Andorov","minLevel":61,"maxLevel":61,"classification":1,"type":7,"react":[1,1],"zones":[3429]}
+{"id":15500,"name":"Keyl Swiftclaw","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[1377]}
+{"id":15502,"name":"Andorgos","tag":"Brood of Malygos","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[3428]}
+{"id":15503,"name":"Kandrostrasz","tag":"Brood of Alexstrasza","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[3428]}
+{"id":15504,"name":"Vethsera","tag":"Brood of Ysera","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[3428]}
 {"id":15509,"name":"Princess Huhuran","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"boss":1,"zones":[3428]}
 {"id":15510,"name":"Fankriss the Unyielding","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"boss":1,"zones":[3428]}
 {"id":15511,"name":"Lord Kri","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"boss":1,"zones":[3428]}
@@ -4777,6 +4796,8 @@
 {"id":15685,"name":"Southsea Kidnapper","minLevel":45,"maxLevel":45,"classification":0,"type":7,"react":[-1,-1],"zones":[440]}
 {"id":15692,"name":"Dark Iron Kidnapper","minLevel":45,"maxLevel":45,"classification":0,"type":7,"react":[-1,-1],"zones":[51]}
 {"id":15727,"name":"C'Thun","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"boss":1,"zones":[3428]}
+{"id":15734,"name":"Ironforge Commendation Officer","minLevel":55,"maxLevel":55,"classification":0,"type":7,"react":[1,null],"zones":[1537]}
+{"id":15736,"name":"Orgrimmar Commendation Officer","minLevel":55,"maxLevel":55,"classification":0,"type":7,"react":[null,1],"zones":[1637]}
 {"id":15740,"name":"Colossus of Zora","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"zones":[1377]}
 {"id":15741,"name":"Colossus of Regal","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"zones":[1377]}
 {"id":15742,"name":"Colossus of Ashi","minLevel":9999,"maxLevel":9999,"classification":3,"type":10,"react":[-1,-1],"zones":[1377]}
@@ -4846,8 +4867,17 @@
 {"id":16097,"name":"Isalien","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"boss":1,"zones":[2557]}
 {"id":16101,"name":"Jarien","minLevel":9999,"maxLevel":9999,"classification":1,"type":6,"react":[-1,-1],"boss":1,"zones":[2017]}
 {"id":16102,"name":"Sothos","minLevel":9999,"maxLevel":9999,"classification":1,"type":6,"react":[-1,-1],"boss":1,"zones":[2017]}
+{"id":16112,"name":"Korfax, Champion of the Light","tag":"Brotherhood of the Light","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16113,"name":"Father Inigo Montoy","tag":"Brotherhood of the Light","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16115,"name":"Commander Eligor Dawnbringer","tag":"Brotherhood of the Light","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16116,"name":"Archmage Angela Dosantos","tag":"Brotherhood of the Light","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
 {"id":16117,"name":"Plagued Swine","minLevel":60,"maxLevel":60,"classification":0,"type":1,"family":5,"react":[0,0],"zones":[139]}
 {"id":16118,"name":"Kormok","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[2057]}
+{"id":16131,"name":"Rohan the Assassin","tag":"The Scarlet Crusade","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16132,"name":"Huntsman Leopold","tag":"The Scarlet Crusade","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16133,"name":"Mataus the Wrathcaster","tag":"The Scarlet Crusade","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16134,"name":"Rimblat Earthshatter","tag":"The Earthen Ring","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
+{"id":16135,"name":"Rayne","tag":"Cenarion Circle","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[139]}
 {"id":16141,"name":"Ghoul Berserker","minLevel":59,"maxLevel":60,"classification":0,"type":6,"react":[0,0],"zones":[4,46,139]}
 {"id":16143,"name":"Shadow of Doom","minLevel":60,"maxLevel":60,"classification":1,"type":6,"react":[0,0],"zones":[4,46,139]}
 {"id":16145,"name":"Deathknight Captain","minLevel":61,"maxLevel":61,"classification":1,"type":6,"react":[-1,-1],"zones":[3456]}
@@ -4884,7 +4914,10 @@
 {"id":16452,"name":"Necro Knight Guardian","minLevel":62,"maxLevel":62,"classification":1,"type":6,"react":[-1,-1],"zones":[3456]}
 {"id":16453,"name":"Necro Stalker","minLevel":61,"maxLevel":61,"classification":1,"type":1,"react":[-1,-1],"zones":[3456]}
 {"id":16458,"name":"Innkeeper Faralia","tag":"Innkeeper","minLevel":30,"maxLevel":30,"classification":0,"type":7,"react":[1,-1],"zones":[406]}
+{"id":17068,"name":"Chief Expeditionary Requisitioner Enkles","minLevel":55,"maxLevel":55,"classification":0,"type":7,"react":[1,null],"zones":[1377]}
+{"id":17070,"name":"Apothecary Quinard","minLevel":55,"maxLevel":55,"classification":0,"type":7,"react":[null,1],"zones":[1377]}
 {"id":17598,"name":"Renn'az","tag":"Ammunition Vendor","minLevel":46,"maxLevel":46,"classification":0,"type":7,"react":[null,1],"zones":[47]}
+{"id":17804,"name":"Squire Rowe","minLevel":52,"maxLevel":52,"classification":0,"type":7,"react":[1,-1],"zones":[12,1519]}
 {"id":166359,"name":"Zulian Tiger","minLevel":60,"maxLevel":60,"classification":1,"type":1,"family":2,"react":[-1,-1],"zones":[1977]}
 {"id":185333,"name":"Avelina Lilly","minLevel":22,"maxLevel":22,"classification":0,"type":7,"react":[null,-1],"zones":[130]}
 {"id":185334,"name":"Isaac Pearson","minLevel":22,"maxLevel":22,"classification":0,"type":7,"react":[1,-1],"zones":[17]}
@@ -5002,6 +5035,7 @@
 {"id":217302,"name":"Tam'kar","minLevel":37,"maxLevel":37,"classification":1,"type":7,"react":[null,-1],"zones":[45]}
 {"id":217305,"name":"Ancient Fire Elemental","minLevel":34,"maxLevel":35,"classification":0,"type":4,"react":[-1,-1],"zones":[36]}
 {"id":217392,"name":"Flameseer Dubelen","minLevel":35,"maxLevel":35,"classification":1,"type":7,"react":[-1,-1],"zones":[405]}
+{"id":217412,"name":"Amaryllis Webb","minLevel":35,"maxLevel":35,"classification":0,"type":6,"react":[1,1],"zones":[8]}
 {"id":217418,"name":"Zai'enki","minLevel":28,"maxLevel":28,"classification":0,"type":10,"react":[-1,-1],"zones":[400]}
 {"id":217580,"name":"Seductress Ceeyna","tag":"Mistress of Desire","minLevel":38,"maxLevel":38,"classification":1,"type":3,"react":[-1,-1],"zones":[405]}
 {"id":217582,"name":"Caverndeep Ambusher","minLevel":41,"maxLevel":41,"classification":1,"type":7,"react":[-1,-1],"zones":[721]}
@@ -5023,11 +5057,14 @@
 {"id":218537,"name":"Mekgineer Thermaplugg","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[721]}
 {"id":218571,"name":"Shade of Eranikus","minLevel":9999,"maxLevel":9999,"classification":1,"type":2,"react":[-1,-1],"zones":[1477]}
 {"id":218624,"name":"Atal'alarion","tag":"Guardian of the Idol","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
+{"id":218690,"name":"Kha'damu","tag":"Chosen of the Blood Loa","minLevel":9999,"maxLevel":9999,"classification":3,"type":7,"react":[0,0],"zones":[33]}
 {"id":218718,"name":"Ogom the Wretched","minLevel":9999,"maxLevel":9999,"classification":1,"type":6,"react":[-1,-1],"zones":[1477]}
 {"id":218721,"name":"Jammal'an the Prophet","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
 {"id":218819,"name":"Festering Rotslime","minLevel":9999,"maxLevel":9999,"classification":1,"type":4,"react":[-1,-1],"zones":[1477]}
 {"id":218868,"name":"Mijan","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
+{"id":218908,"name":"Scarlet Crusade Assassin","minLevel":40,"maxLevel":40,"classification":1,"type":7,"react":[-1,null]}
 {"id":218922,"name":"Hukku","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
+{"id":218931,"name":"Dark Rider","minLevel":41,"maxLevel":41,"classification":1,"type":7,"react":[-1,-1],"zones":[3,41,405]}
 {"id":220007,"name":"Viscous Fallout","minLevel":9999,"maxLevel":9999,"classification":1,"type":4,"react":[-1,-1],"zones":[721]}
 {"id":220072,"name":"Electrocutioner 6000","minLevel":9999,"maxLevel":9999,"classification":1,"type":9,"react":[-1,-1],"zones":[721]}
 {"id":220076,"name":"Witch Doctor Zum'rah","minLevel":46,"maxLevel":46,"classification":1,"type":7,"react":[-1,-1],"zones":[1176]}
@@ -5094,6 +5131,7 @@
 {"id":221406,"name":"Moonwalker Betrayer","minLevel":50,"maxLevel":50,"classification":0,"type":3,"react":[-1,-1],"zones":[357]}
 {"id":221407,"name":"Dreamshadow Imp","minLevel":50,"maxLevel":50,"classification":0,"type":3,"react":[-1,-1],"zones":[357]}
 {"id":221408,"name":"Night Hunter","minLevel":50,"maxLevel":50,"classification":0,"type":3,"react":[-1,-1],"zones":[357]}
+{"id":221575,"name":"Elrick","minLevel":45,"maxLevel":45,"classification":0,"type":7,"react":[1,null],"zones":[15]}
 {"id":221637,"name":"Gasher","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
 {"id":221638,"name":"Loro","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
 {"id":221639,"name":"Zolo","minLevel":9999,"maxLevel":9999,"classification":1,"type":7,"react":[-1,-1],"zones":[1477]}
@@ -5108,8 +5146,11 @@
 {"id":222198,"name":"Nightmare Amalgamation","minLevel":9999,"maxLevel":9999,"classification":1,"type":10,"react":[-1,-1],"zones":[331]}
 {"id":222233,"name":"Ohk'zi","minLevel":43,"maxLevel":43,"classification":1,"type":7,"react":[-1,-1],"zones":[357]}
 {"id":222243,"name":"Zopilote","minLevel":43,"maxLevel":43,"classification":1,"type":1,"family":7,"react":[0,0],"zones":[440]}
+{"id":222261,"name":"Maximillian \"The Greaser\"","minLevel":36,"maxLevel":36,"classification":0,"type":7,"react":[1,1],"zones":[400]}
 {"id":222286,"name":"Namida Grimtotem","minLevel":43,"maxLevel":43,"classification":1,"type":7,"react":[-1,-1],"zones":[357]}
+{"id":222316,"name":"Fizzbizz Coppercoil","minLevel":36,"maxLevel":36,"classification":0,"type":7,"react":[1,1],"zones":[400]}
 {"id":222407,"name":"Enraged Leywalker","minLevel":47,"maxLevel":47,"classification":1,"type":4,"react":[-1,-1],"zones":[16,51,357]}
+{"id":222408,"name":"Shadowtooth Emissary","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[361]}
 {"id":222413,"name":"Zalgo the Explorer","tag":"Purveyor of Lost Goods","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[33]}
 {"id":222525,"name":"Anvilrage Patrol","minLevel":50,"maxLevel":50,"classification":1,"type":7,"react":[-1,-1],"zones":[1584]}
 {"id":222546,"name":"Iodax the Obliterator","minLevel":50,"maxLevel":50,"classification":1,"type":5,"react":[-1,-1],"zones":[51]}
@@ -5150,6 +5191,7 @@
 {"id":224260,"name":"Atal'ai Corpse Eater","minLevel":51,"maxLevel":51,"classification":1,"type":6,"react":[-1,-1],"zones":[1477]}
 {"id":224262,"name":"Unliving Atal'ai","minLevel":51,"maxLevel":51,"classification":1,"type":6,"react":[0,0],"zones":[1477]}
 {"id":224263,"name":"Atal'ai Witch Doctor","minLevel":51,"maxLevel":51,"classification":1,"type":7,"react":[0,0],"zones":[1477]}
+{"id":224328,"name":"Zalgo the Explorer","tag":"Purveyor of Lost Goods","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[1,1],"zones":[1477]}
 {"id":224386,"name":"Fireguard Destroyer","minLevel":50,"maxLevel":51,"classification":1,"type":4,"react":[-1,-1],"zones":[1584]}
 {"id":226922,"name":"Zilbagob","minLevel":62,"maxLevel":62,"classification":1,"type":9,"react":[-1,-1],"zones":[15475]}
 {"id":226923,"name":"Grimroot","tag":"The Mourning Guardian","minLevel":62,"maxLevel":62,"classification":1,"type":4,"react":[-1,-1],"zones":[15475]}
@@ -5159,6 +5201,7 @@
 {"id":227140,"name":"Pyranis","minLevel":62,"maxLevel":62,"classification":1,"type":7,"react":[-1,-1],"zones":[15475]}
 {"id":227493,"name":"Sandworm","minLevel":60,"maxLevel":60,"classification":1,"type":1,"react":[-1,-1],"zones":[1377]}
 {"id":227746,"name":"Escaped Core Hound","minLevel":60,"maxLevel":60,"classification":0,"type":1,"family":312,"react":[-1,-1],"zones":[46]}
+{"id":227819,"name":"Duke Hydraxis","minLevel":60,"maxLevel":60,"classification":1,"type":4,"react":[1,1],"zones":[2717]}
 {"id":227853,"name":"Pix Xizzix","tag":"Undermine Trader","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[33]}
 {"id":227866,"name":"Testwerk","minLevel":9999,"maxLevel":9999,"classification":3,"type":6}
 {"id":227939,"name":"The Molten Core","minLevel":9999,"maxLevel":9999,"classification":3,"type":4,"react":[-1,-1],"zones":[2717]}
@@ -5227,10 +5270,18 @@
 {"id":230349,"name":"Felguard Elite","minLevel":62,"maxLevel":62,"classification":1,"type":3,"react":[-1,-1],"zones":[15531]}
 {"id":230565,"name":"Ironforge Guard","minLevel":55,"maxLevel":55,"classification":0,"type":7,"react":[1,null],"zones":[1537]}
 {"id":230566,"name":"Kor'kron Elite","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[null,1],"zones":[1637]}
+{"id":230775,"name":"Rage Talon Quartermaster","tag":"Razorgore's Appointee","minLevel":60,"maxLevel":60,"classification":1,"type":2,"react":[-1,-1],"zones":[1583]}
+{"id":231178,"name":"Duke Hydraxis","minLevel":60,"maxLevel":60,"classification":1,"type":4,"react":[1,1],"zones":[2717]}
 {"id":231430,"name":"Caius Blackwood","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[15809]}
 {"id":231494,"name":"Prince Thunderaan","tag":"The Wind Seeker","minLevel":9999,"maxLevel":9999,"classification":3,"type":4,"react":[-1,-1],"zones":[15825]}
+{"id":231711,"name":"Victor Nefriendius","minLevel":63,"maxLevel":63,"classification":0,"type":7,"react":[1,1],"zones":[2677]}
 {"id":231868,"name":"Cyclone Imperator","minLevel":62,"maxLevel":62,"classification":1,"type":4,"react":[-1,-1],"zones":[15825]}
 {"id":231887,"name":"Vale Tempest","minLevel":61,"maxLevel":62,"classification":1,"type":4,"react":[-1,-1],"zones":[15825]}
+{"id":232103,"name":"Black Whelp","minLevel":63,"maxLevel":63,"classification":0,"type":2,"react":[1,1],"zones":[2677]}
+{"id":232104,"name":"Bronze Whelp","minLevel":63,"maxLevel":63,"classification":0,"type":2,"react":[1,1],"zones":[2677]}
+{"id":232105,"name":"Red Whelp","minLevel":63,"maxLevel":63,"classification":0,"type":2,"react":[1,1],"zones":[2677]}
+{"id":232107,"name":"Blue Whelp","minLevel":63,"maxLevel":63,"classification":0,"type":2,"react":[1,1],"zones":[2677]}
+{"id":232109,"name":"Green Whelp","minLevel":63,"maxLevel":63,"classification":0,"type":2,"react":[1,1],"zones":[2677]}
 {"id":232398,"name":"Primordial Flame","minLevel":60,"maxLevel":60,"classification":0,"type":4,"react":[-1,-1],"zones":[46]}
 {"id":232399,"name":"Outcast Cryomancer","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[-1,-1],"zones":[618]}
 {"id":232529,"name":"Nandieb","tag":"Fallen Keeper","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[15938]}
@@ -5240,6 +5291,7 @@
 {"id":232630,"name":"Son of Nandieb","minLevel":60,"maxLevel":60,"classification":0,"type":1,"react":[-1,-1],"zones":[15938]}
 {"id":232632,"name":"Azgaloth","tag":"Lord of the Pit","minLevel":62,"maxLevel":62,"classification":1,"type":3,"react":[-1,-1],"zones":[15475]}
 {"id":232855,"name":"Prismatic Elemental","minLevel":62,"maxLevel":62,"classification":1,"type":4,"react":[null,-1],"zones":[46]}
+{"id":232886,"name":"Des'Altek","minLevel":60,"maxLevel":60,"classification":1,"type":3,"react":[0,0],"zones":[15475]}
 {"id":232896,"name":"Ravenous Felhound","minLevel":59,"maxLevel":59,"classification":0,"type":3,"react":[-1,-1],"zones":[139]}
 {"id":232900,"name":"Cursed Mage","minLevel":55,"maxLevel":56,"classification":0,"type":6,"react":[-1,-1],"zones":[139]}
 {"id":232903,"name":"Shadowmage","tag":"Cult of the Damned","minLevel":59,"maxLevel":60,"classification":0,"type":7,"react":[-1,-1],"zones":[139]}
@@ -5301,11 +5353,14 @@
 {"id":238657,"name":"Crypt Dweller","minLevel":62,"maxLevel":62,"classification":1,"type":6,"react":[-1,-1],"zones":[16074]}
 {"id":238678,"name":"Unk'omon","tag":"The Winged Sorrow","minLevel":9999,"maxLevel":9999,"classification":1,"type":3,"react":[-1,-1],"zones":[16074]}
 {"id":238679,"name":"Fallen Praetorian","minLevel":61,"maxLevel":62,"classification":1,"type":7,"react":[-1,-1],"zones":[16074]}
+{"id":238745,"name":"Scarlet Infiltrator","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[85]}
 {"id":238954,"name":"Solistrasza","minLevel":9999,"maxLevel":9999,"classification":1,"type":2,"react":[0,0],"zones":[16236]}
 {"id":239047,"name":"Scarlet Siege Commander","minLevel":59,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[139]}
 {"id":239328,"name":"Burning Ghoul","minLevel":60,"maxLevel":62,"classification":1,"type":6,"react":[-1,-1],"zones":[16074]}
 {"id":239329,"name":"Tortured Student","minLevel":59,"maxLevel":61,"classification":1,"type":6,"react":[-1,-1],"zones":[16074]}
 {"id":240247,"name":"Scarlet Bloodhound","minLevel":61,"maxLevel":62,"classification":1,"type":1,"react":[-1,-1],"zones":[139]}
+{"id":240248,"name":"Bryon Steelblade","tag":"Scarlet Quartermaster","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
+{"id":240568,"name":"Haunted Anvil","minLevel":1,"maxLevel":1,"classification":0,"type":10,"react":[1,1],"zones":[41]}
 {"id":240604,"name":"Carrie Hearthfire","tag":"Head Chef","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
 {"id":240607,"name":"Devon Woods","tag":"Security","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
 {"id":240631,"name":"Taylor Stitchings","tag":"Tailoring Supplies","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
@@ -5357,6 +5412,7 @@
 {"id":241409,"name":"Scarlet Armorer","minLevel":61,"maxLevel":61,"classification":1,"type":7,"react":[-1,-1],"zones":[16236]}
 {"id":241411,"name":"Scarlet Rifleman","minLevel":61,"maxLevel":61,"classification":1,"type":7,"react":[-1,-1],"zones":[16236]}
 {"id":241434,"name":"Scarlet Sentry","minLevel":60,"maxLevel":60,"classification":1,"type":7,"react":[-1,-1],"zones":[16236]}
+{"id":241437,"name":"Scarlet Courier","minLevel":56,"maxLevel":56,"classification":0,"type":7,"react":[-1,-1],"zones":[139]}
 {"id":241663,"name":"Gerald","tag":"Bartender","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
 {"id":241664,"name":"Malorie","tag":"Food & Drink","minLevel":60,"maxLevel":60,"classification":0,"type":7,"react":[1,1],"zones":[139]}
 {"id":241665,"name":"Archmagus Nilas Arcanister","minLevel":62,"maxLevel":62,"classification":1,"type":7,"react":[-1,-1],"zones":[16236]}
@@ -5418,3 +5474,4 @@
 {"id":244134,"name":"Scarlet Cavalry","minLevel":61,"maxLevel":61,"classification":1,"type":7,"react":[-1,-1],"zones":[16236]}
 {"id":244135,"name":"Scarlet Artillery","minLevel":61,"maxLevel":61,"classification":1,"type":9,"react":[-1,-1],"zones":[16236]}
 {"id":244136,"name":"Scarlet Archer","minLevel":61,"maxLevel":61,"classification":1,"type":7,"react":[-1,-1],"zones":[16236]}
+{"id":244949,"name":"Chicken","minLevel":1,"maxLevel":1,"classification":0,"type":8,"react":[0,0],"zones":[17,40]}

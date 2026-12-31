@@ -31,6 +31,7 @@
 {"id":89,"name":"The Everstill Bridge","level":20,"reqLevel":15,"side":1,"category":44}
 {"id":90,"name":"Seasoned Wolf Kabobs","level":25,"reqLevel":18,"side":1,"category":10}
 {"id":92,"name":"Redridge Goulash","level":18,"reqLevel":15,"side":1,"category":44}
+{"id":93,"name":"Dusky Crab Cakes","level":20,"reqLevel":17,"side":1,"category":10}
 {"id":96,"name":"Call of Water","level":23,"reqLevel":20,"side":2,"category":-82}
 {"id":98,"name":"The Legend of Stalvan","level":35,"reqLevel":22,"side":1,"category":10}
 {"id":99,"name":"Arugal's Folly","level":15,"reqLevel":9,"side":2,"category":130}
@@ -38,6 +39,7 @@
 {"id":102,"name":"Patrolling Westfall","level":14,"reqLevel":8,"side":1,"category":40}
 {"id":103,"name":"Keeper of the Flame","level":16,"reqLevel":10,"side":3,"category":40}
 {"id":104,"name":"The Coastal Menace","level":20,"reqLevel":15,"side":3,"category":40}
+{"id":105,"name":"Alas, Andorhal","level":60,"reqLevel":50,"side":2,"category":28}
 {"id":108,"name":"<TXT> Mystery Reward","level":1,"reqLevel":1,"category":0}
 {"id":114,"name":"The Escape","level":7,"reqLevel":5,"side":1,"category":12}
 {"id":116,"name":"Dry Times","level":15,"reqLevel":12,"side":1,"category":44}
@@ -72,6 +74,7 @@
 {"id":204,"name":"Bad Medicine","level":34,"reqLevel":30,"side":1,"category":33}
 {"id":206,"name":"Mai'Zoth","level":46,"reqLevel":30,"side":1,"category":33}
 {"id":208,"name":"Big Game Hunter","level":43,"reqLevel":28,"side":3,"category":33}
+{"id":211,"name":"Alas, Andorhal","level":60,"reqLevel":50,"side":1,"category":28}
 {"id":213,"name":"Hostile Takeover","level":36,"reqLevel":31,"side":3,"category":33}
 {"id":214,"name":"Red Silk Bandanas","level":17,"reqLevel":14,"side":1,"category":1581}
 {"id":217,"name":"In Defense of the King's Lands","level":17,"reqLevel":10,"side":1,"category":38}
@@ -87,6 +90,7 @@
 {"id":245,"name":"Eight-Legged Menaces","level":21,"reqLevel":17,"side":1,"category":10}
 {"id":247,"name":"The Hunt Completed","level":30,"reqLevel":20,"side":2,"category":331}
 {"id":249,"name":"Morganth","level":27,"reqLevel":20,"side":1,"category":44}
+{"id":252,"name":"Translation to Ello","level":30,"reqLevel":20,"side":1,"category":10}
 {"id":253,"name":"Bride of the Embalmer","level":30,"reqLevel":20,"side":1,"category":10}
 {"id":256,"name":"WANTED: Chok'sul","level":22,"reqLevel":17,"side":1,"category":38}
 {"id":257,"name":"A Hunter's Boast","level":16,"reqLevel":11,"side":1,"category":38}
@@ -157,6 +161,7 @@
 {"id":435,"name":"Escorting Erland","level":11,"reqLevel":10,"side":2,"category":130}
 {"id":437,"name":"The Dead Fields","level":14,"reqLevel":10,"side":2,"category":130}
 {"id":442,"name":"Assault on Fenris Isle","level":24,"reqLevel":10,"side":2,"category":130}
+{"id":446,"name":"Thule Ravenclaw","level":16,"reqLevel":10,"side":2,"category":130}
 {"id":447,"name":"A Recipe For Death","level":12,"reqLevel":9,"side":2,"category":130}
 {"id":448,"name":"Report to Hadrec","level":16,"reqLevel":10,"side":2,"category":130}
 {"id":451,"name":"A Recipe For Death","level":18,"reqLevel":9,"side":2,"category":130}
@@ -251,6 +256,7 @@
 {"id":745,"name":"Sharing the Land","level":6,"reqLevel":1,"side":2,"category":215}
 {"id":746,"name":"Dwarven Digging","level":8,"reqLevel":6,"side":2,"category":215}
 {"id":747,"name":"The Hunt Begins","level":2,"reqLevel":1,"side":2,"category":215}
+{"id":750,"name":"The Hunt Continues","level":3,"reqLevel":1,"side":2,"category":215}
 {"id":757,"name":"Rite of Strength","level":4,"reqLevel":1,"side":2,"category":215}
 {"id":758,"name":"Thunderhorn Cleansing","level":8,"reqLevel":4,"side":2,"category":215}
 {"id":760,"name":"Wildmane Cleansing","level":10,"reqLevel":4,"side":2,"category":215}
@@ -261,16 +267,22 @@
 {"id":769,"name":"Kodo Hide Bag","level":10,"reqLevel":4,"side":2,"category":1638}
 {"id":770,"name":"The Demon Scarred Cloak","level":12,"reqLevel":6,"side":2,"category":215}
 {"id":772,"name":"Rite of Vision","level":7,"reqLevel":3,"side":2,"category":215}
+{"id":776,"name":"Rites of the Earthmother","level":14,"reqLevel":3,"side":2,"category":215}
 {"id":778,"name":"This Is Going to Be Hard","level":45,"reqLevel":35,"side":3,"category":3}
 {"id":780,"name":"The Battleboars","level":4,"reqLevel":1,"side":2,"category":215}
+{"id":781,"name":"Attack on Camp Narache","level":4,"reqLevel":1,"side":2,"category":215}
 {"id":786,"name":"Thwarting Kolkar Aggression","level":8,"reqLevel":5,"side":2,"category":14}
+{"id":788,"name":"Cutting Teeth","level":2,"reqLevel":1,"side":2,"category":14}
+{"id":789,"name":"Sting of the Scorpid","level":3,"reqLevel":1,"side":2,"category":14}
 {"id":791,"name":"Carry Your Weight","level":7,"reqLevel":4,"side":2,"category":14}
 {"id":792,"name":"Vile Familiars","level":4,"reqLevel":2,"side":2,"category":14}
 {"id":793,"name":"Broken Alliances","level":50,"reqLevel":40,"side":2,"category":3}
 {"id":794,"name":"Burning Blade Medallion","level":5,"reqLevel":1,"side":2,"category":14}
+{"id":804,"name":"Sarkoth","level":5,"reqLevel":1,"side":2,"category":14}
 {"id":806,"name":"Dark Storms","level":12,"reqLevel":4,"side":2,"category":14}
 {"id":808,"name":"Minshina's Skull","level":9,"reqLevel":4,"side":2,"category":14}
 {"id":812,"name":"Need for a Cure","level":9,"reqLevel":7,"side":2,"category":14}
+{"id":813,"name":"Finding the Antidote","level":9,"reqLevel":7,"side":2,"category":14}
 {"id":815,"name":"Break a Few Eggs","level":8,"reqLevel":6,"side":2,"category":14}
 {"id":816,"name":"Lost But Not Forgotten","level":11,"reqLevel":8,"side":2,"category":14}
 {"id":818,"name":"A Solvent Spirit","level":7,"reqLevel":5,"side":2,"category":14}
@@ -284,6 +296,7 @@
 {"id":836,"name":"Rescue OOX-09/HL!","level":48,"reqLevel":43,"side":3,"category":47}
 {"id":841,"name":"Another Power Source?","level":46,"reqLevel":38,"side":2,"category":440}
 {"id":847,"name":"Guile of the Raptor","level":37,"reqLevel":29,"side":2,"category":45}
+{"id":849,"name":"Revenge of Gann","level":26,"reqLevel":17,"side":2,"category":17}
 {"id":852,"name":"Hezrul Bloodmark","level":19,"reqLevel":11,"side":2,"category":17}
 {"id":853,"name":"Apothecary Zamah","level":15,"reqLevel":10,"side":2,"category":17}
 {"id":855,"name":"Centaur Bracers","level":14,"reqLevel":9,"side":2,"category":17}
@@ -297,12 +310,16 @@
 {"id":873,"name":"Isha Awak","level":27,"reqLevel":10,"side":2,"category":17}
 {"id":876,"name":"Serena Bloodfeather","level":20,"reqLevel":12,"side":2,"category":17}
 {"id":888,"name":"Stolen Booty","level":16,"reqLevel":9,"side":3,"category":17}
+{"id":891,"name":"The Guns of Northwatch","level":20,"reqLevel":13,"side":2,"category":17}
 {"id":893,"name":"Weapons of Choice","level":24,"reqLevel":17,"side":2,"category":17}
 {"id":896,"name":"Miner's Fortune","level":18,"reqLevel":13,"side":3,"category":17}
+{"id":898,"name":"Free From the Hold","level":20,"reqLevel":13,"side":2,"category":17}
 {"id":899,"name":"Consumed by Hatred","level":20,"reqLevel":14,"side":2,"category":17}
 {"id":902,"name":"Samophlange","level":16,"reqLevel":10,"side":3,"category":17}
+{"id":906,"name":"Betrayal from Within","level":25,"reqLevel":17,"side":2,"category":17}
 {"id":909,"name":"Baron Aquanis","level":30,"reqLevel":25,"category":331}
 {"id":912,"name":"Stonesplinter Trogg Disguise","level":12,"reqLevel":10,"category":38}
+{"id":913,"name":"Cry of the Thunderhawk","level":20,"reqLevel":10,"side":2,"category":17}
 {"id":914,"name":"Leaders of the Fang","level":22,"reqLevel":10,"side":2,"category":718}
 {"id":916,"name":"Webwood Venom","level":4,"reqLevel":3,"side":1,"category":141}
 {"id":917,"name":"Webwood Egg","level":5,"reqLevel":1,"side":1,"category":141}
@@ -457,9 +474,12 @@
 {"id":1707,"name":"Water Pouch Bounty","level":44,"reqLevel":40,"side":3,"category":440}
 {"id":1709,"name":"Klockmort's Creation","level":30,"reqLevel":20,"side":1,"category":-81}
 {"id":1711,"name":"Mathiel's Armor","level":30,"reqLevel":20,"side":1,"category":-81}
+{"id":1714,"name":"Essence of the Exile","level":37,"reqLevel":30,"side":3,"category":-81}
 {"id":1739,"name":"The Binding","level":20,"reqLevel":20,"side":1,"category":-61}
 {"id":1740,"name":"The Orb of Soran'ruk","level":25,"reqLevel":20,"side":3,"category":-61}
 {"id":1782,"name":"Furen's Armor","level":28,"reqLevel":20,"side":1,"category":0}
+{"id":1789,"name":"The Symbol of Life","level":12,"reqLevel":12,"side":1,"category":-141}
+{"id":1790,"name":"The Symbol of Life","level":12,"reqLevel":12,"side":1,"category":-141}
 {"id":1792,"name":"Whirlwind Weapon","level":40,"reqLevel":30,"side":3,"category":-81}
 {"id":1793,"name":"The Tome of Valor","level":20,"reqLevel":20,"side":1,"category":-141}
 {"id":1794,"name":"The Tome of Valor","level":20,"reqLevel":20,"side":1,"category":-141}
@@ -486,6 +506,7 @@
 {"id":1978,"name":"The Deathstalkers","level":13,"reqLevel":10,"side":2,"category":-162}
 {"id":2038,"name":"Bingles' Missing Supplies","level":15,"reqLevel":12,"side":1,"category":38}
 {"id":2040,"name":"Underground Assault","level":20,"reqLevel":15,"side":1,"category":1581}
+{"id":2078,"name":"Gyromast's Revenge","level":20,"reqLevel":14,"side":1,"category":148}
 {"id":2139,"name":"Tharnariun's Hope","level":18,"reqLevel":10,"side":1,"category":148}
 {"id":2158,"name":"Rest and Relaxation","level":5,"reqLevel":1,"side":1,"category":12}
 {"id":2159,"name":"Dolanaar Delivery","level":5,"reqLevel":1,"side":1,"category":141}
@@ -526,6 +547,7 @@
 {"id":2604,"name":"Spiritual Domination","level":50,"reqLevel":45,"side":3,"category":4}
 {"id":2609,"name":"The Touch of Zanzil","level":20,"reqLevel":20,"side":1,"category":-162}
 {"id":2662,"name":"Noggenfogger Elixir","level":49,"reqLevel":44,"side":3,"category":440}
+{"id":2701,"name":"Heroes of Old","level":57,"reqLevel":45,"side":3,"category":4}
 {"id":2741,"name":"The Super Egg-O-Matic","level":47,"reqLevel":42,"side":3,"category":440}
 {"id":2747,"name":"An Extraordinary Egg","level":60,"reqLevel":42,"side":3,"category":440}
 {"id":2748,"name":"A Fine Egg","level":60,"reqLevel":42,"side":3,"category":440}
@@ -549,10 +571,14 @@
 {"id":2843,"name":"Gnomer-gooooone!","level":35,"reqLevel":20,"side":2,"category":721}
 {"id":2845,"name":"Wandering Shay","level":49,"reqLevel":44,"side":1,"category":357}
 {"id":2846,"name":"Tiara of the Deep","level":46,"reqLevel":40,"side":3,"category":1176}
+{"id":2848,"name":"Wild Leather Shoulders","level":45,"reqLevel":30,"side":1,"category":-182}
+{"id":2849,"name":"Wild Leather Vest","level":45,"reqLevel":30,"side":1,"category":-182}
 {"id":2850,"name":"Wild Leather Helmet","level":45,"reqLevel":30,"side":1,"category":-182}
 {"id":2851,"name":"Wild Leather Boots","level":45,"reqLevel":30,"side":1,"category":-182}
 {"id":2852,"name":"Wild Leather Leggings","level":45,"reqLevel":30,"side":1,"category":-182}
 {"id":2853,"name":"Master of the Wild Leather","level":45,"reqLevel":30,"side":1,"category":-182}
+{"id":2855,"name":"Wild Leather Shoulders","level":45,"reqLevel":30,"side":2,"category":-182}
+{"id":2856,"name":"Wild Leather Vest","level":45,"reqLevel":30,"side":2,"category":-182}
 {"id":2857,"name":"Wild Leather Helmet","level":45,"reqLevel":30,"side":2,"category":-182}
 {"id":2858,"name":"Wild Leather Boots","level":45,"reqLevel":30,"side":2,"category":-182}
 {"id":2859,"name":"Wild Leather Leggings","level":45,"reqLevel":30,"side":2,"category":-182}
@@ -584,6 +610,8 @@
 {"id":3301,"name":"Mura Runetotem","level":15,"reqLevel":10,"side":2,"category":17}
 {"id":3321,"name":"Did You Lose This?","level":50,"reqLevel":40,"side":3,"category":-121}
 {"id":3341,"name":"Bring the End","level":42,"reqLevel":37,"side":2,"category":722}
+{"id":3369,"name":"In Nightmares","level":25,"reqLevel":10,"side":2,"category":17}
+{"id":3370,"name":"In Nightmares","level":25,"reqLevel":10,"side":1,"category":17}
 {"id":3373,"name":"The Essence of Eranikus","level":55,"reqLevel":48,"side":3,"category":1477}
 {"id":3375,"name":"Replacement Phial","level":42,"reqLevel":37,"side":1,"category":1337}
 {"id":3376,"name":"Break Sharptusk!","level":5,"reqLevel":3,"side":2,"category":215}
@@ -602,6 +630,7 @@
 {"id":3502,"name":"One Draenei's Junk...","level":55,"reqLevel":45,"side":3,"category":4}
 {"id":3507,"name":"Betrayed","level":56,"reqLevel":44,"side":2,"category":1637}
 {"id":3514,"name":"Horde Presence","level":29,"reqLevel":15,"side":2,"category":17}
+{"id":3522,"name":"Iverron's Antidote","level":4,"reqLevel":2,"side":1,"category":141}
 {"id":3525,"name":"Extinguishing the Idol","level":37,"reqLevel":32,"side":3,"category":722}
 {"id":3528,"name":"The God Hakkar","level":53,"reqLevel":40,"side":3,"category":1477}
 {"id":3566,"name":"Rise, Obsidion!","level":52,"reqLevel":40,"side":1,"category":51}
@@ -694,6 +723,7 @@
 {"id":4768,"name":"The Darkstone Tablet","level":60,"reqLevel":57,"side":2,"category":1583}
 {"id":4771,"name":"Dawn's Gambit","level":60,"reqLevel":57,"side":3,"category":2057}
 {"id":4785,"name":"Fine Gold Thread","level":37,"reqLevel":31,"side":3,"category":-61}
+{"id":4786,"name":"The Completed Robe","level":38,"reqLevel":31,"side":3,"category":-61}
 {"id":4801,"name":"Frostsaber E'ko","level":60,"reqLevel":55,"side":3,"category":618}
 {"id":4802,"name":"Winterfall E'ko","level":60,"reqLevel":55,"side":3,"category":618}
 {"id":4803,"name":"Shardtooth E'ko","level":60,"reqLevel":55,"side":3,"category":618}
@@ -790,6 +820,7 @@
 {"id":5524,"name":"Chromatic Mantle of the Dawn","level":60,"reqLevel":55,"side":2,"category":28}
 {"id":5526,"name":"Shards of the Felvine","level":60,"reqLevel":56,"side":3,"category":493}
 {"id":5528,"name":"The Gordok Taste Test","level":60,"reqLevel":56,"side":3,"category":2557}
+{"id":5530,"name":"<NYI> <TXT> Necklace of the Dawn","level":30,"reqLevel":30,"category":139}
 {"id":5532,"name":"<NYI> <TXT> Ring of the Dawn","level":58,"reqLevel":53,"category":139}
 {"id":5561,"name":"Kodo Roundup","level":34,"reqLevel":30,"side":3,"category":405}
 {"id":5581,"name":"Portals of the Legion","level":38,"reqLevel":32,"side":2,"category":405}
@@ -857,10 +888,16 @@
 {"id":6984,"name":"A Smokywood Pastures' Thank You!","level":60,"reqLevel":30,"side":2,"category":-1001}
 {"id":7003,"name":"Zapped Giants","level":48,"reqLevel":45,"side":3,"category":357}
 {"id":7025,"name":"Treats for Greatfather Winter","level":60,"reqLevel":10,"side":1,"category":-1001}
+{"id":7028,"name":"Twisted Evils","level":47,"reqLevel":41,"side":3,"category":2100}
+{"id":7029,"name":"Vyletongue Corruption","level":47,"reqLevel":41,"side":2,"category":2100}
+{"id":7041,"name":"Vyletongue Corruption","level":47,"reqLevel":41,"side":1,"category":2100}
 {"id":7045,"name":"A Smokywood Pastures' Thank You!","level":60,"reqLevel":30,"side":1,"category":-1001}
 {"id":7046,"name":"The Scepter of Celebras","level":49,"reqLevel":41,"side":3,"category":2100}
 {"id":7064,"name":"Corruption of Earth and Seed","level":51,"reqLevel":45,"side":2,"category":2100}
 {"id":7065,"name":"Corruption of Earth and Seed","level":51,"reqLevel":45,"side":1,"category":2100}
+{"id":7067,"name":"The Pariah's Instructions","level":48,"reqLevel":39,"side":3,"category":2100}
+{"id":7068,"name":"Shadowshard Fragments","level":42,"reqLevel":39,"side":2,"category":2100}
+{"id":7070,"name":"Shadowshard Fragments","level":42,"reqLevel":39,"side":1,"category":2100}
 {"id":7161,"name":"Proving Grounds","level":60,"reqLevel":51,"side":2,"category":2597}
 {"id":7162,"name":"Proving Grounds","level":60,"reqLevel":51,"side":1,"category":2597}
 {"id":7163,"name":"Rise and Be Recognized","level":60,"reqLevel":51,"side":2,"category":2597}
@@ -906,6 +943,7 @@
 {"id":7583,"name":"Suppression","level":60,"reqLevel":60,"side":3,"category":-61}
 {"id":7603,"name":"Kroshius' Infernal Core","level":55,"reqLevel":50,"side":3,"category":-61}
 {"id":7604,"name":"A Binding Contract","level":60,"reqLevel":60,"side":3,"category":1584}
+{"id":7622,"name":"The Balance of Light and Shadow","level":60,"reqLevel":60,"side":3,"category":-262}
 {"id":7634,"name":"Ancient Sinew Wrapped Lamina","level":60,"reqLevel":60,"side":3,"category":-261}
 {"id":7635,"name":"A Proper String","level":60,"reqLevel":60,"side":3,"category":-261}
 {"id":7636,"name":"Stave of the Ancients","level":60,"reqLevel":60,"side":3,"category":-261}
@@ -993,6 +1031,7 @@
 {"id":7907,"name":"Darkmoon Beast Deck","level":55,"reqLevel":1,"side":3,"category":-364}
 {"id":7926,"name":"The Darkmoon Faire","level":60,"reqLevel":6,"side":2,"category":1637}
 {"id":7927,"name":"Darkmoon Portals Deck","level":55,"reqLevel":1,"side":3,"category":-364}
+{"id":7928,"name":"Darkmoon Warlords Deck","level":55,"reqLevel":1,"side":3,"category":-364}
 {"id":7929,"name":"Darkmoon Elementals Deck","level":55,"reqLevel":1,"side":3,"category":-364}
 {"id":7930,"name":"5 Tickets - Darkmoon Flower","level":60,"reqLevel":6,"side":3,"category":-364}
 {"id":7931,"name":"5 Tickets - Minor Darkmoon Prize","level":60,"reqLevel":15,"side":3,"category":-364}
@@ -1038,17 +1077,24 @@
 {"id":8056,"name":"Paragons of Power: The Augur's Bracers","level":60,"reqLevel":58,"side":2,"category":1977}
 {"id":8057,"name":"Paragons of Power: The Haruspex's Bracers","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8058,"name":"Paragons of Power: The Vindicator's Armguards","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8059,"name":"Paragons of Power: The Demoniac's Wraps","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8060,"name":"Paragons of Power: The Illusionist's Wraps","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8061,"name":"Paragons of Power: The Confessor's Wraps","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8062,"name":"Paragons of Power: The Predator's Bracers","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8063,"name":"Paragons of Power: The Madcap's Bracers","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8064,"name":"Paragons of Power: The Haruspex's Belt","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8065,"name":"Paragons of Power: The Haruspex's Tunic","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8066,"name":"Paragons of Power: The Predator's Belt","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8067,"name":"Paragons of Power: The Predator's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8068,"name":"Paragons of Power: The Illusionist's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8069,"name":"Paragons of Power: The Illusionist's Robes","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8070,"name":"Paragons of Power: The Confessor's Bindings","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8071,"name":"Paragons of Power: The Confessor's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8072,"name":"Paragons of Power: The Madcap's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8073,"name":"Paragons of Power: The Madcap's Tunic","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8074,"name":"Paragons of Power: The Augur's Belt","level":60,"reqLevel":58,"side":2,"category":1977}
 {"id":8075,"name":"Paragons of Power: The Augur's Hauberk","level":60,"reqLevel":58,"side":2,"category":1977}
+{"id":8076,"name":"Paragons of Power: The Demoniac's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8077,"name":"Paragons of Power: The Demoniac's Robes","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8078,"name":"Paragons of Power: The Vindicator's Belt","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8079,"name":"Paragons of Power: The Vindicator's Breastplate","level":60,"reqLevel":58,"side":3,"category":1977}
@@ -1081,6 +1127,7 @@
 {"id":8149,"name":"Honoring a Hero","level":60,"reqLevel":30,"side":1,"category":-1005}
 {"id":8150,"name":"Honoring a Hero","level":60,"reqLevel":30,"side":2,"category":-1005}
 {"id":8181,"name":"Confront Yeh'kinya","level":58,"reqLevel":40,"side":3,"category":1977}
+{"id":8183,"name":"The Heart of Hakkar","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8184,"name":"Presence of Might","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8185,"name":"Syncretist's Sigil","level":60,"reqLevel":58,"side":1,"category":1977}
 {"id":8186,"name":"Death's Embrace","level":60,"reqLevel":58,"side":3,"category":1977}
@@ -1091,6 +1138,7 @@
 {"id":8191,"name":"Prophetic Aura","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8192,"name":"Animist's Caress","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8193,"name":"Master Angler","level":60,"reqLevel":1,"side":3,"category":-101}
+{"id":8195,"name":"Zulian, Razzashi, and Hakkari Coins","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8196,"name":"Essence Mangoes","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8201,"name":"A Collection of Heads","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8221,"name":"Rare Fish - Keefer's Angelfish","level":60,"reqLevel":1,"side":3,"category":-101}
@@ -1103,6 +1151,9 @@
 {"id":8229,"name":"Could I get a Fishing Flier?","level":60,"reqLevel":35,"side":1,"category":0}
 {"id":8232,"name":"The Green Drake","level":52,"reqLevel":50,"side":3,"category":-261}
 {"id":8236,"name":"The Azure Key","level":52,"reqLevel":50,"side":3,"category":-162}
+{"id":8238,"name":"Gurubashi, Vilebranch, and Witherbark Coins","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8239,"name":"Sandfury, Skullsplitter, and Bloodscalp Coins","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":8240,"name":"A Bijou for Zanza","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8243,"name":"Zanza's Potent Potables","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8246,"name":"Signets of the Zandalar","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":8249,"name":"Junkboxes Needed","level":60,"reqLevel":50,"side":3,"category":-162}
@@ -1426,6 +1477,7 @@
 {"id":8764,"name":"The Changing of Paths - Protector No More","level":60,"reqLevel":60,"side":3,"category":440}
 {"id":8765,"name":"The Changing of Paths - Invoker No More","level":60,"reqLevel":60,"category":440}
 {"id":8766,"name":"The Changing of Paths - Conqueror No More","level":60,"reqLevel":60,"side":3,"category":440}
+{"id":8767,"name":"A Gently Shaken Gift","level":1,"reqLevel":1,"side":3,"category":-1001}
 {"id":8768,"name":"A Gaily Wrapped Present","level":20,"reqLevel":20,"side":3,"category":-1001}
 {"id":8769,"name":"A Ticking Present","level":40,"reqLevel":40,"side":3,"category":-1001}
 {"id":8770,"name":"Target: Hive'Ashi Defenders","level":60,"reqLevel":60,"side":3,"category":1377}
@@ -1445,6 +1497,9 @@
 {"id":8785,"name":"The Orgrimmar Legion Needs Mojo!","level":60,"reqLevel":60,"side":2,"category":1377}
 {"id":8786,"name":"Arms for the Field","level":60,"reqLevel":60,"side":2,"category":1377}
 {"id":8787,"name":"Armor Kits for the Field","level":60,"reqLevel":60,"side":2,"category":1377}
+{"id":8788,"name":"A Gently Shaken Gift","level":1,"reqLevel":1,"side":3,"category":-1001}
+{"id":8789,"name":"Imperial Qiraji Armaments","level":60,"reqLevel":60,"side":3,"category":3428}
+{"id":8790,"name":"Imperial Qiraji Regalia","level":60,"reqLevel":60,"side":3,"category":3428}
 {"id":8791,"name":"The Fall of Ossirian","level":60,"reqLevel":60,"side":3,"category":3429}
 {"id":8799,"name":"The Hero of the Day","level":60,"reqLevel":40,"side":2,"category":-1001}
 {"id":8802,"name":"The Savior of Kalimdor","level":60,"reqLevel":60,"side":3,"category":3428}
@@ -1639,14 +1694,54 @@
 {"id":9107,"name":"Plagueheart Sandals","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9108,"name":"Plagueheart Gloves","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9109,"name":"Plagueheart Belt","level":60,"reqLevel":60,"side":3,"category":3456}
+{"id":9110,"name":"Plagueheart Bindings","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9111,"name":"Robe of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9112,"name":"Leggings of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9113,"name":"Circlet of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9114,"name":"Shoulderpads of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9115,"name":"Sandals of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9116,"name":"Gloves of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
+{"id":9117,"name":"Belt of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
+{"id":9118,"name":"Bindings of Faith","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9120,"name":"The Fall of Kel'Thuzad","level":60,"reqLevel":60,"side":3,"category":3456}
+{"id":9124,"name":"Cryptstalker Armor Doesn't Make Itself...","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9125,"name":"Crypt Fiend Parts","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9126,"name":"Bonescythe Digs","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9127,"name":"Bone Fragments","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9128,"name":"The Elemental Equation","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9129,"name":"Core of Elements","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9131,"name":"Binding the Dreadnaught","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9132,"name":"Dark Iron Scraps","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9136,"name":"Savage Flora","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9137,"name":"Savage Fronds","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9141,"name":"They Call Me \"The Rooster\"","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9142,"name":"Craftsman's Writ","level":60,"reqLevel":55,"side":3,"category":139}
 {"id":9153,"name":"Under the Shadow","level":60,"reqLevel":50,"side":3,"category":-368}
+{"id":9165,"name":"Writ of Safe Passage","level":60,"reqLevel":55,"category":139}
+{"id":9178,"name":"Craftsman's Writ - Dense Weightstone","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9179,"name":"Craftsman's Writ - Imperial Plate Chest","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9181,"name":"Craftsman's Writ - Volcanic Hammer","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9182,"name":"Craftsman's Writ - Huge Thorium Battleaxe","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9183,"name":"Craftsman's Writ - Radiant Circlet","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9184,"name":"Craftsman's Writ - Wicked Leather Headband","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9185,"name":"Craftsman's Writ - Rugged Armor Kit","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9186,"name":"Craftsman's Writ - Wicked Leather Belt","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9187,"name":"Craftsman's Writ - Runic Leather Pants","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9188,"name":"Craftsman's Writ - Brightcloth Pants","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9190,"name":"Craftsman's Writ - Runecloth Boots","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9191,"name":"Craftsman's Writ - Runecloth Bag","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9194,"name":"Craftsman's Writ - Runecloth Robe","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9195,"name":"Craftsman's Writ - Goblin Sapper Charge","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9196,"name":"Craftsman's Writ - Thorium Grenade","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9197,"name":"Craftsman's Writ - Gnomish Battle Chicken","level":60,"reqLevel":55,"side":1,"category":139}
+{"id":9198,"name":"Craftsman's Writ - Thorium Tube","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9200,"name":"Craftsman's Writ - Major Mana Potion","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9201,"name":"Craftsman's Writ - Greater Arcane Protection Potion","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9202,"name":"Craftsman's Writ - Major Healing Potion","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9203,"name":"Craftsman's Writ - Flask of Petrification","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9204,"name":"Craftsman's Writ - Stonescale Eel","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9205,"name":"Craftsman's Writ - Plated Armorfish","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":9206,"name":"Craftsman's Writ - Lightning Eel","level":60,"reqLevel":55,"side":3,"category":139}
 {"id":9208,"name":"The Savage Guard - Arcanum of Protection","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":9209,"name":"The Savage Guard - Arcanum of Rapidity","level":60,"reqLevel":58,"side":3,"category":1977}
 {"id":9210,"name":"The Savage Guard - Arcanum of Focus","level":60,"reqLevel":58,"side":3,"category":1977}
@@ -1785,6 +1880,7 @@
 {"id":78270,"name":"Goblin Lockpicks","level":23,"reqLevel":1,"side":3,"category":-162}
 {"id":78297,"name":"You've Got Yourself A Deal","level":25,"reqLevel":20,"side":1,"category":392}
 {"id":78304,"name":"You've Got Yourself A Deal","level":25,"reqLevel":20,"side":2,"category":392}
+{"id":78307,"name":"The Horn of Xelthos","level":23,"reqLevel":1,"side":3,"category":-162}
 {"id":78575,"name":"Hirzek","level":25,"reqLevel":1,"side":2,"category":-82}
 {"id":78699,"name":"The Eye of Bhossca","level":23,"reqLevel":1,"side":3,"category":-162}
 {"id":78702,"name":"Raszel Ander","level":28,"reqLevel":20,"side":3,"category":17}
@@ -1832,7 +1928,9 @@
 {"id":79594,"name":"Copper Modulator","level":60,"reqLevel":1,"side":3,"category":-364}
 {"id":79595,"name":"Carnival Boots","level":60,"reqLevel":1,"side":3,"category":-364}
 {"id":79626,"name":"The Salvagematic 9000!","level":40,"reqLevel":40,"side":3,"category":721}
+{"id":79637,"name":"A Ticking Present","level":40,"reqLevel":20,"side":3,"category":-22}
 {"id":79678,"name":"Taste Testing","level":40,"reqLevel":26,"side":3,"category":-81}
+{"id":79704,"name":"The Salvagematic 9000!","level":40,"reqLevel":40,"side":3,"category":721}
 {"id":79947,"name":"Geomancy: The Stone-Cold Truth","level":35,"reqLevel":1,"side":3,"category":-161}
 {"id":79948,"name":"Defensive Magics 101","level":35,"reqLevel":1,"side":3,"category":-161}
 {"id":79949,"name":"A Web of Lies: Debunking Myths and Legends","level":35,"reqLevel":1,"side":3,"category":-161}
@@ -1843,9 +1941,15 @@
 {"id":79974,"name":"Wet Job","level":40,"reqLevel":14,"side":3,"category":406}
 {"id":79976,"name":"This Must Be The Place","level":40,"reqLevel":14,"side":3,"category":293}
 {"id":79980,"name":"Scramble","level":40,"reqLevel":14,"side":3,"category":406}
+{"id":79982,"name":"Warranty Claim","level":40,"reqLevel":40,"side":3,"category":721}
 {"id":79985,"name":"A Fine Mess","level":40,"reqLevel":40,"side":3,"category":721}
 {"id":80001,"name":"Rekindle","level":40,"reqLevel":1,"side":3,"category":406}
+{"id":80120,"name":"A Service to Dalaran","level":40,"reqLevel":1,"side":3,"category":41}
+{"id":80131,"name":"Gnome Improvement","level":40,"reqLevel":40,"side":1,"category":1537}
+{"id":80132,"name":"Rig Wars","level":40,"reqLevel":40,"side":2,"category":721}
 {"id":80134,"name":"Gnomer-gooooone!","level":40,"reqLevel":40,"side":2,"category":721}
+{"id":80141,"name":"Nogg's Ring Redo","level":40,"reqLevel":40,"side":2,"category":1637}
+{"id":80143,"name":"Data Rescue","level":40,"reqLevel":40,"side":1,"category":721}
 {"id":80155,"name":"More Sparklematic Action","level":40,"reqLevel":40,"side":3,"category":721}
 {"id":80157,"name":"The Sparklematic 5200!","level":40,"reqLevel":40,"side":3,"category":721}
 {"id":80160,"name":"More Sparklematic Action","level":40,"reqLevel":40,"side":3,"category":721}
@@ -1857,13 +1961,96 @@
 {"id":80168,"name":"Firework Launcher","level":60,"reqLevel":1,"side":3,"category":-366}
 {"id":80169,"name":"Cluster Launcher","level":60,"reqLevel":1,"side":3,"category":-366}
 {"id":80170,"name":"Festive Recipes","level":60,"reqLevel":1,"side":3,"category":-366}
+{"id":80180,"name":"The Grand Betrayal","level":40,"reqLevel":40,"side":1,"category":721}
+{"id":80181,"name":"Gyrodrillmatic Excavationators","level":40,"reqLevel":40,"side":1,"category":721}
+{"id":80241,"name":"The Origins of Smithing","level":40,"reqLevel":40,"side":1,"category":-121}
 {"id":80324,"name":"The Mad King","level":40,"reqLevel":40,"side":1,"category":721}
 {"id":80325,"name":"The Mad King","level":40,"reqLevel":40,"side":2,"category":721}
 {"id":80417,"name":"Soft Bushy Tails","level":60,"reqLevel":20,"side":3,"category":-364}
 {"id":80421,"name":"Green Iron Bracers","level":60,"reqLevel":20,"side":3,"category":-364}
 {"id":80422,"name":"Green Fireworks","level":60,"reqLevel":20,"side":3,"category":-364}
 {"id":80423,"name":"The World's Largest Gnome!","level":60,"reqLevel":20,"side":3,"category":-364}
+{"id":80455,"name":"Biding Our Time","level":50,"reqLevel":45,"side":3,"category":-162}
 {"id":81570,"name":"Jarl Needs a Blade","level":35,"reqLevel":30,"side":3,"category":15}
+{"id":81716,"name":"Recover Incursion Field Report: Duskwood","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81727,"name":"Recover Incursion Field Report: Ashenvale","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81728,"name":"Recover Incursion Field Report: Hinterlands","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81729,"name":"Recover Incursion Field Report: Feralas","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81730,"name":"Duskwood Mission I: Defeat Worgen","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81731,"name":"Duskwood Mission II: Defeat Ogres","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81732,"name":"Duskwood Mission III: Defeat Dragonkin","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81733,"name":"Duskwood Mission IV: Ogre Intelligence","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81734,"name":"Duskwood Mission V: Worgen Intelligence","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81735,"name":"Duskwood Mission VI: Dragon Intelligence","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81736,"name":"Duskwood Mission VII: Recover Shadowscythe","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81737,"name":"Duskwood Mission VIII: Recover Ogre Magi text","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81738,"name":"Duskwood Mission IX: Recover Dragon Egg","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81739,"name":"Duskwood Mission X: Nightmare Moss","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81740,"name":"Duskwood Mission XI: Cold Iron Ore","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81741,"name":"Duskwood Mission XII: Dream-Touched Dragonscale","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81742,"name":"Duskwood Mission XIII: Defeat Ylanthrius","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81743,"name":"Duskwood Mission XIV: Defeat Vvarc'zul","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81744,"name":"Duskwood Mission XV: Defeat Amokarok","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81745,"name":"Duskwood Mission XVI: Rescue Kroll Mountainshade","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81746,"name":"Duskwood Mission XVII: Rescue Alara Grovemender","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81747,"name":"Duskwood Mission XVIII: Rescue Elenora Marshwalker","level":27,"reqLevel":23,"side":3,"category":10}
+{"id":81768,"name":"Ashenvale Mission I: Defeat Satyrs","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81769,"name":"Ashenvale Mission II: Defeat Treants","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81770,"name":"Ashenvale Mission III: Defeat Dragonkin","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81771,"name":"Ashenvale Mission IV: Dragon Intelligence","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81772,"name":"Ashenvale Mission V: Satyr Intelligence","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81773,"name":"Ashenvale Mission VI: Treant Intelligence","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81774,"name":"Ashenvale Mission VII: Recover Dreamengine","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81775,"name":"Ashenvale Mission VIII: Recover Azsharan Prophecy","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81776,"name":"Ashenvale Mission IX: Recover Dream-Touched Dragonegg","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81777,"name":"Ashenvale Mission X: Dreamroot","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81778,"name":"Ashenvale Mission XI: Fool's Gold Dust","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81779,"name":"Ashenvale Mission XII: Dream-Infused Dragonscale","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81780,"name":"Ashenvale Mission XIII: Defeat Larsera","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81781,"name":"Ashenvale Mission XIV: Defeat Zalius","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81782,"name":"Ashenvale Mission XV: Defeat Shredder 9000","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81783,"name":"Ashenvale Mission XVI: Rescue Alyssian Windcaller","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81784,"name":"Ashenvale Mission XVII: Rescue Doran Dreambough","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81785,"name":"Ashenvale Mission XVIII: Rescue Maseara Autumnmoon","level":42,"reqLevel":37,"side":3,"category":331}
+{"id":81786,"name":"Hinterlands Mission I: Defeat Moonkin","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81787,"name":"Hinterlands Mission II: Defeat Giant Turtles","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81788,"name":"Hinterlands Mission III: Defeat Dragonkin","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81789,"name":"Hinterlands Mission IV: Dragon Intelligence","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81817,"name":"Hinterlands Mission V: Turtle Intelligence","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81820,"name":"Hinterlands Mission VI: Moonkin Intelligence","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81826,"name":"Hinterlands Mission VII: Recover Star-Touched Dragonegg","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81830,"name":"Hinterlands Mission VIII: Recover Elunar Relic","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81832,"name":"Hinterlands Mission IX: Recover Dreampearl","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81833,"name":"Hinterlands Mission X: Star Lotus","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81834,"name":"Hinterlands Mission XI: Starsilver Ore","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81835,"name":"Hinterlands Mission XII: Starshells","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81837,"name":"Hinterlands Mission XIII: Defeat Florius","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81838,"name":"Hinterlands Mission XIV: Defeat Doomkin","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81839,"name":"Hinterlands Mission XV: Defeat Ghamoo-Raja","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81850,"name":"Hinterlands Mission XVI: Rescue Elianar Shadowdrinker","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81851,"name":"Hinterlands Mission XVII: Rescue Serlina Starbright","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81852,"name":"Hinterlands Mission XVIII: Rescue Veanna Cloudsleeper","level":52,"reqLevel":47,"side":3,"category":47}
+{"id":81855,"name":"Feralas Mission I: Defeat Children of Cenarius","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81856,"name":"Feralas Mission II: Defeat Harpies","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81857,"name":"Feralas Mission III: Defeat Dragonkin","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81858,"name":"Feralas Mission IV: Dragon Intelligence","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81859,"name":"Feralas Mission V: Cenarion Intelligence","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81860,"name":"Feralas Mission VI: Harpy Intelligence","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81861,"name":"Feralas Mission VII: Recover Moonglow Dragonegg","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81863,"name":"Feralas Mission VIII: Recover Keeper's Notes","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81864,"name":"Feralas Mission IX: Recover Harpy Screed","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81865,"name":"Feralas Mission X: Moonroot","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81866,"name":"Feralas Mission XI: Greater Moonstone","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81867,"name":"Feralas Mission XII: Greater Moondragon Scales","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81868,"name":"Feralas Mission XIII: Defeat Tyrannikus","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81870,"name":"Feralas Mission XIV: Defeat Alondrius","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81871,"name":"Feralas Mission XV: Defeat Slirena","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81872,"name":"Feralas Mission XVI: Rescue Mellias Earthtender","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81873,"name":"Feralas Mission XVII: Rescue Nerene Brooksinger","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81874,"name":"Feralas Mission XVIII: Rescue Jamniss Treemender","level":52,"reqLevel":47,"side":3,"category":357}
+{"id":81877,"name":"Fight Night","level":50,"reqLevel":45,"side":3,"category":-81}
+{"id":81919,"name":"Brought to Heel","level":50,"reqLevel":45,"side":3,"category":-261}
+{"id":81924,"name":"Wisdom of the Guardians","level":50,"reqLevel":45,"side":3,"category":-263}
 {"id":81947,"name":"Sanguine Sorcery","level":45,"reqLevel":1,"side":3,"category":-161}
 {"id":81949,"name":"Legends of the Tidesages","level":45,"reqLevel":1,"side":3,"category":-161}
 {"id":81951,"name":"The Liminal and the Arcane","level":45,"reqLevel":1,"side":3,"category":-161}
@@ -1872,9 +2059,30 @@
 {"id":81954,"name":"Venomous Journeys","level":45,"reqLevel":1,"side":3,"category":-161}
 {"id":81955,"name":"A Mind of Metal","level":45,"reqLevel":1,"side":3,"category":-161}
 {"id":81956,"name":"Conjurer's Codex","level":45,"reqLevel":1,"side":3,"category":-161}
+{"id":81986,"name":"Waking the Nightmare","level":50,"reqLevel":50,"side":3,"category":-641}
+{"id":82004,"name":"Hush Money","level":55,"reqLevel":50,"side":3,"category":439}
+{"id":82013,"name":"Hush Money","level":55,"reqLevel":50,"side":3,"category":439}
+{"id":82016,"name":"Atal'ai Potent Potables","level":60,"reqLevel":50,"side":3,"category":3357}
+{"id":82022,"name":"The Bad News...","level":50,"reqLevel":50,"side":3,"category":493}
+{"id":82023,"name":"The Lost Vambraces","level":50,"reqLevel":50,"side":3,"category":493}
+{"id":82044,"name":"The Wild Gods","level":45,"reqLevel":40,"side":3,"category":361}
+{"id":82055,"name":"Darkmoon Dunes Deck","level":45,"reqLevel":1,"side":3,"category":-364}
+{"id":82056,"name":"Darkmoon Nightmares Deck","level":45,"reqLevel":1,"side":3,"category":-364}
+{"id":82057,"name":"Darkmoon Plagues Deck","level":45,"reqLevel":1,"side":3,"category":-364}
+{"id":82058,"name":"Darkmoon Wilds Deck","level":45,"reqLevel":1,"side":3,"category":-364}
+{"id":82062,"name":"Ever After","level":56,"reqLevel":48,"side":3,"category":1584}
+{"id":82081,"name":"A Broken Ritual","level":50,"reqLevel":50,"side":1,"category":1477}
+{"id":82083,"name":"A Broken Ritual","level":50,"reqLevel":50,"side":2,"category":1477}
+{"id":82084,"name":"A Lesson in Literacy","level":45,"reqLevel":42,"side":3,"category":-161}
+{"id":82086,"name":"A Lesson in Literacy","level":45,"reqLevel":42,"category":-161}
+{"id":82093,"name":"Jungle Durian","level":60,"reqLevel":50,"side":3,"category":3357}
+{"id":82094,"name":"Signets of the Lost Temple","level":60,"reqLevel":50,"side":3,"category":3357}
+{"id":82095,"name":"The God Hakkar","level":50,"reqLevel":50,"side":3,"category":1477}
 {"id":82097,"name":"Secret of the Circle","level":50,"reqLevel":50,"side":3,"category":1477}
 {"id":82098,"name":"Into The Temple of Atal'Hakkar","level":50,"reqLevel":50,"side":1,"category":1477}
 {"id":82100,"name":"The Temple of Atal'Hakkar","level":50,"reqLevel":50,"side":2,"category":1477}
+{"id":82102,"name":"The Essence of Eranikus","level":50,"reqLevel":50,"side":3,"category":1477}
+{"id":82104,"name":"Jammal'an the Prophet","level":50,"reqLevel":50,"side":3,"category":1477}
 {"id":82106,"name":"Forging the Mightstone","level":50,"reqLevel":50,"side":1,"category":-141}
 {"id":82107,"name":"Voodoo Feathers","level":50,"reqLevel":50,"side":3,"category":-81}
 {"id":82108,"name":"The Green Drake","level":50,"reqLevel":50,"side":3,"category":-261}
@@ -1884,6 +2092,7 @@
 {"id":82113,"name":"Da Voodoo","level":50,"reqLevel":50,"side":2,"category":-82}
 {"id":82114,"name":"Destroy Morphaz","level":50,"reqLevel":50,"side":3,"category":-161}
 {"id":82115,"name":"Trolls of a Feather","level":50,"reqLevel":50,"side":3,"category":-61}
+{"id":82135,"name":"The Price of Hope","level":50,"reqLevel":44,"side":1,"category":-141}
 {"id":82209,"name":"Water Pouch Bounty","level":44,"reqLevel":40,"side":3,"category":440}
 {"id":82271,"name":"More Glowing Scorpid Blood","level":60,"reqLevel":40,"side":3,"category":-364}
 {"id":82272,"name":"Glowing Scorpid Blood","level":60,"reqLevel":40,"side":3,"category":-364}
@@ -1898,9 +2107,101 @@
 {"id":82281,"name":"More Armor Kits","level":60,"reqLevel":40,"side":3,"category":-364}
 {"id":82282,"name":"Armor Kits","level":60,"reqLevel":40,"side":3,"category":-364}
 {"id":82283,"name":"Crocolisk Boy and the Bearded Murloc","level":60,"reqLevel":30,"side":3,"category":-364}
+{"id":82301,"name":"Otherworldly Treasure","level":25,"reqLevel":1,"side":3,"category":-61}
+{"id":82302,"name":"Otherworldly Treasure","level":35,"reqLevel":1,"side":3,"category":-61}
+{"id":82303,"name":"Otherworldly Treasure","level":10,"reqLevel":1,"side":3,"category":-61}
 {"id":82323,"name":"Vibrant Plumes","level":60,"reqLevel":30,"side":3,"category":-364}
+{"id":82656,"name":"Wild Leather Vest","level":45,"reqLevel":30,"side":2,"category":-182}
+{"id":82657,"name":"Wild Leather Vest","level":45,"reqLevel":30,"side":1,"category":-182}
+{"id":83188,"name":"Otherworldly Treasure","level":60,"reqLevel":1,"side":3,"category":-61}
+{"id":83189,"name":"Otherworldly Treasure","level":60,"reqLevel":1,"side":3,"category":-61}
+{"id":83190,"name":"Otherworldly Treasure","level":60,"reqLevel":1,"side":3,"category":-61}
+{"id":83191,"name":"Otherworldly Treasure","level":60,"reqLevel":1,"side":3,"category":-61}
+{"id":83192,"name":"Otherworldly Treasure","level":60,"reqLevel":1,"side":3,"category":-61}
+{"id":83823,"name":"A Lesson in Violence","level":55,"reqLevel":50,"side":1,"category":-141}
+{"id":84008,"name":"A Lesson in Grace","level":55,"reqLevel":50,"side":1,"category":-141}
+{"id":84011,"name":"More Star Lotus","level":53,"reqLevel":53,"side":3,"category":47}
+{"id":84012,"name":"More Starsilver Ore","level":53,"reqLevel":53,"side":3,"category":47}
+{"id":84013,"name":"More Starshells","level":53,"reqLevel":53,"side":3,"category":47}
+{"id":84014,"name":"More Moonroot","level":53,"reqLevel":53,"side":3,"category":357}
+{"id":84015,"name":"More Greater Moonstones","level":53,"reqLevel":53,"side":3,"category":357}
+{"id":84016,"name":"More Moondragon Scales","level":53,"reqLevel":53,"side":3,"category":357}
 {"id":84124,"name":"Legacy of Valor","level":60,"reqLevel":55,"side":3,"category":-81}
+{"id":84126,"name":"Finish the Fight","level":60,"reqLevel":50,"side":1,"category":-141}
+{"id":84135,"name":"Beach Bot","level":60,"reqLevel":55,"side":3,"category":-81}
+{"id":84146,"name":"Red Bag Blues","level":60,"reqLevel":55,"side":3,"category":-81}
+{"id":84147,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84148,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84149,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84150,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84151,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84152,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84153,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84154,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84155,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84156,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84157,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84158,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84159,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84160,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84161,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84162,"name":"An Earnest Proposition","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84163,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84164,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84165,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84166,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84167,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84168,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84169,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84170,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84171,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84172,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84173,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84174,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84175,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84176,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84177,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84178,"name":"Just Compensation","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84179,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84180,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84181,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84182,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84183,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84184,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84185,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84186,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84187,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84188,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84189,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84190,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84191,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84192,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84193,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84194,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84195,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84196,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84197,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84198,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84199,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84200,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84201,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84202,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":84203,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84204,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84205,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84206,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84207,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84208,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84209,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84210,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":2,"category":1637}
+{"id":84211,"name":"Poacher's Den","level":60,"reqLevel":55,"side":3,"category":-81}
 {"id":84213,"name":"Rift Away","level":65,"reqLevel":55,"side":3,"category":-81}
+{"id":84317,"name":"Infinite Midnight","level":60,"reqLevel":55,"side":3,"category":-81}
+{"id":84323,"name":"The Prize Within","level":50,"reqLevel":48,"side":1,"category":-262}
+{"id":84324,"name":"Diplomatic Overtures","level":60,"reqLevel":60,"side":1,"category":-262}
+{"id":84326,"name":"Diplomat Ring","level":60,"reqLevel":60,"side":1,"category":-262}
+{"id":84332,"name":"A Thane's Gratitude","level":55,"reqLevel":50,"side":1,"category":-141}
+{"id":84338,"name":"A Binding Contract","level":60,"reqLevel":60,"side":3,"category":1584}
 {"id":84348,"name":"Priority Target: Duke Tectonis","level":60,"reqLevel":53,"side":3,"category":-644}
 {"id":84349,"name":"Priority Target: Duke Searbrand","level":60,"reqLevel":53,"side":3,"category":-644}
 {"id":84350,"name":"Grinding Them Down","level":58,"reqLevel":53,"side":3,"category":-644}
@@ -1909,6 +2210,7 @@
 {"id":84359,"name":"Sleepless Nights","level":58,"reqLevel":53,"side":3,"category":-644}
 {"id":84360,"name":"Firefighting","level":58,"reqLevel":53,"side":3,"category":-644}
 {"id":84372,"name":"Lava Diving","level":58,"reqLevel":53,"side":3,"category":-644}
+{"id":84384,"name":"Demonic Deceptions","level":60,"reqLevel":55,"side":3,"category":618}
 {"id":84395,"name":"Undead Potatoes","level":60,"reqLevel":1,"side":3,"category":-161}
 {"id":84396,"name":"Magma or Lava?","level":60,"reqLevel":1,"side":3,"category":-161}
 {"id":84397,"name":"Northern Kalimdor - A Comprehensive Guide","level":60,"reqLevel":1,"side":3,"category":-161}
@@ -1917,21 +2219,176 @@
 {"id":84400,"name":"The Knight and the Lady","level":60,"reqLevel":1,"side":3,"category":-161}
 {"id":84401,"name":"Scourge: Undead Menace or Misunderstood?","level":60,"reqLevel":1,"side":3,"category":-161}
 {"id":84402,"name":"Necromancy 101","level":60,"reqLevel":1,"side":3,"category":-161}
+{"id":84407,"name":"The Prize Within","level":50,"reqLevel":48,"side":2,"category":-262}
+{"id":84408,"name":"Diplomatic Overtures","level":60,"reqLevel":60,"side":2,"category":-262}
+{"id":84411,"name":"Diplomat Ring","level":60,"reqLevel":60,"side":2,"category":-262}
+{"id":84495,"name":"Fiery Plate Gauntlets","level":60,"reqLevel":55,"side":3,"category":618}
+{"id":84525,"name":"Otherworldly Treasure","level":10,"reqLevel":1,"side":3,"category":-61}
+{"id":84545,"name":"A Hero's Reward","level":60,"reqLevel":55,"side":3,"category":16}
+{"id":84546,"name":"Stave of the Ancients","level":60,"reqLevel":60,"side":3,"category":-261}
+{"id":84549,"name":"The Arcanist's Cookbook","level":60,"reqLevel":54,"side":3,"category":2557}
+{"id":84550,"name":"Codex of Defense","level":60,"reqLevel":54,"side":3,"category":2557}
+{"id":84551,"name":"The Light and How To Swing It","level":60,"reqLevel":54,"side":1,"category":2557}
+{"id":84557,"name":"The Forging of Quel'Serrar","level":60,"reqLevel":60,"side":3,"category":2159}
+{"id":84560,"name":"Celebrating Good Times","level":60,"reqLevel":60,"side":1,"category":1519}
+{"id":84561,"name":"For All To See","level":60,"reqLevel":60,"side":2,"category":1637}
+{"id":84590,"name":"The Balance of Light and Shadow","level":60,"reqLevel":60,"side":3,"category":-262}
+{"id":84881,"name":"Into the Hold of Shadows","level":60,"reqLevel":55,"side":3,"category":-162}
+{"id":85063,"name":"Culmination","level":60,"reqLevel":60,"side":1,"category":-141}
+{"id":85092,"name":"Truthbearer","level":60,"reqLevel":60,"side":1,"category":-141}
+{"id":85093,"name":"UNUSED","level":60,"reqLevel":60,"category":-141}
+{"id":85388,"name":"A Foul Interference","level":60,"reqLevel":55,"side":3,"category":-161}
+{"id":85401,"name":"The Frigid Barrow","level":60,"reqLevel":55,"side":3,"category":-263}
+{"id":85413,"name":"Essence of Fire","level":60,"reqLevel":55,"side":1,"category":-161}
+{"id":85423,"name":"Essence of Frost","level":60,"reqLevel":55,"category":-161}
+{"id":85435,"name":"A Foul Interference","level":60,"reqLevel":55,"category":-161}
+{"id":85443,"name":"Rise, Thunderfury!","level":60,"reqLevel":60,"side":3,"category":-344}
+{"id":85454,"name":"A Just Reward","level":60,"reqLevel":60,"side":3,"category":-81}
+{"id":85480,"name":"Procrastimond's Gratitude","level":60,"reqLevel":1,"side":3,"category":-262}
+{"id":85558,"name":"Commit to Quality","level":60,"reqLevel":60,"category":-82}
+{"id":85559,"name":"Night Falls","level":60,"reqLevel":60,"side":3,"category":-261}
+{"id":85597,"name":"Falcon's Call","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85600,"name":"Presence of Sight","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85604,"name":"The Unmarred Vision of Voodress","level":60,"reqLevel":58,"side":2,"category":1977}
+{"id":85605,"name":"Paragons of Power: The Augur's Bracers","level":60,"reqLevel":58,"side":2,"category":1977}
+{"id":85606,"name":"Paragons of Power: The Augur's Belt","level":60,"reqLevel":58,"side":2,"category":1977}
+{"id":85607,"name":"Paragons of Power: The Augur's Hauberk","level":60,"reqLevel":58,"side":2,"category":1977}
+{"id":85608,"name":"Pristine Enchanted South Seas Kelp","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85609,"name":"Paragons of Power: The Haruspex's Bracers","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85610,"name":"Paragons of Power: The Haruspex's Belt","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85611,"name":"Paragons of Power: The Haruspex's Tunic","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85616,"name":"The All-Seeing Eye of Zuldazar","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85617,"name":"The Hero's Brand","level":60,"reqLevel":58,"side":1,"category":1977}
+{"id":85618,"name":"Paragons of Power: The Freethinker's Armguards","level":60,"reqLevel":58,"side":1,"category":1977}
+{"id":85619,"name":"Paragons of Power: The Freethinker's Belt","level":60,"reqLevel":58,"side":1,"category":1977}
+{"id":85620,"name":"Paragons of Power: The Freethinker's Breastplate","level":60,"reqLevel":58,"side":1,"category":1977}
+{"id":85622,"name":"Paragons of Power: The Confessor's Wraps","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85623,"name":"Paragons of Power: The Confessor's Bindings","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85624,"name":"Paragons of Power: The Confessor's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85625,"name":"Kezan's Unstoppable Taint","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85626,"name":"Paragons of Power: The Demoniac's Wraps","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85629,"name":"The Jewel of Kajaro","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85630,"name":"Paragons of Power: The Illusionist's Wraps","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85631,"name":"Paragons of Power: The Illusionist's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85632,"name":"Paragons of Power: The Illusionist's Robes","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85633,"name":"Zandalarian Shadow Mastery Talisman","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85634,"name":"Paragons of Power: The Madcap's Bracers","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85635,"name":"Paragons of Power: The Madcap's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85636,"name":"Paragons of Power: The Madcap's Tunic","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85637,"name":"Maelstrom's Wrath","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85638,"name":"Paragons of Power: The Predator's Bracers","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85639,"name":"Paragons of Power: The Predator's Belt","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85640,"name":"Paragons of Power: The Predator's Mantle","level":60,"reqLevel":58,"side":3,"category":1977}
+{"id":85643,"name":"The Lord of Blackrock","level":60,"reqLevel":60,"side":1,"category":1519}
+{"id":85644,"name":"The Lord of Blackrock","level":60,"reqLevel":60,"side":2,"category":1637}
 {"id":85699,"name":"Snakestone of the Shadow Huntress","level":60,"reqLevel":50,"side":3,"category":-121}
 {"id":85700,"name":"Corruption","level":60,"reqLevel":50,"side":3,"category":-121}
 {"id":85798,"name":"Arms for the Field","level":60,"reqLevel":60,"side":1,"category":1377}
+{"id":86326,"name":"Desert Power","level":60,"reqLevel":55,"side":3,"category":3428}
+{"id":86442,"name":"Nefarius's Corruption","level":60,"reqLevel":60,"side":2,"category":2677}
+{"id":86443,"name":"The Nightmare Manifests","level":60,"reqLevel":60,"side":3,"category":493}
+{"id":86444,"name":"The Only Prescription","level":60,"reqLevel":60,"side":3,"category":440}
+{"id":86445,"name":"The Wrath of Neptulon","level":60,"reqLevel":60,"side":2,"category":16}
+{"id":86449,"name":"Treasure of the Timeless One","level":60,"reqLevel":60,"side":3,"category":1377}
+{"id":86670,"name":"The Savior of Kalimdor","level":60,"reqLevel":60,"side":2,"category":3428}
+{"id":86671,"name":"Imperial Qiraji Regalia","level":60,"reqLevel":60,"side":3,"category":3428}
+{"id":86672,"name":"Imperial Qiraji Armaments","level":60,"reqLevel":60,"side":3,"category":3428}
+{"id":86673,"name":"The Fall of Ossirian","level":60,"reqLevel":60,"side":3,"category":3429}
+{"id":86674,"name":"The Perfect Poison","level":60,"reqLevel":60,"side":3,"category":1377}
+{"id":86675,"name":"Volunteer's Battlegear","level":60,"reqLevel":60,"side":3,"category":1377}
+{"id":86676,"name":"Veteran's Battlegear","level":60,"reqLevel":60,"side":3,"category":1377}
+{"id":86677,"name":"Stalwart's Battlegear","level":60,"reqLevel":60,"side":3,"category":1377}
+{"id":86678,"name":"Champion's Battlegear","level":60,"reqLevel":60,"side":3,"category":1377}
+{"id":86680,"name":"Waking Legends","level":60,"reqLevel":60,"side":3,"category":-1}
+{"id":86760,"name":"Darkmoon Beast Deck","level":55,"reqLevel":1,"side":3,"category":-364}
+{"id":86761,"name":"Darkmoon Warlords Deck","level":55,"reqLevel":1,"side":3,"category":-364}
+{"id":86762,"name":"Darkmoon Elementals Deck","level":55,"reqLevel":1,"side":1,"category":-364}
+{"id":86763,"name":"Darkmoon Portals Deck","level":55,"reqLevel":1,"side":3,"category":-364}
+{"id":86971,"name":"Curious Karazhan Curios!","level":60,"reqLevel":60,"side":3,"category":16074}
+{"id":86972,"name":"Curious Karazhan Curios!","level":60,"reqLevel":60,"side":3,"category":16074}
+{"id":87360,"name":"The Fall of Kel'Thuzad","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":87361,"name":"Laid to Rest","level":60,"reqLevel":60,"side":3,"category":139}
+{"id":87362,"name":"Hope Begins in the Dark","level":60,"reqLevel":60,"side":3,"category":0}
+{"id":87364,"name":"Seal the Deal","level":60,"reqLevel":60,"side":3,"category":0}
+{"id":87365,"name":"Valor Grows by Daring","level":60,"reqLevel":60,"side":3,"category":0}
+{"id":87366,"name":"Knight Time","level":60,"reqLevel":60,"side":3,"category":0}
+{"id":87367,"name":"A New Light","level":60,"reqLevel":60,"side":3,"category":0}
+{"id":87368,"name":"A Product of Faith","level":60,"reqLevel":60,"side":3,"category":0}
+{"id":87369,"name":"Cultivating Faith","level":60,"reqLevel":60,"side":3,"category":0}
 {"id":87377,"name":"Never at Rest","level":60,"reqLevel":60,"side":3,"category":139}
+{"id":87433,"name":"Argent Dawn Plate Gloves","level":60,"reqLevel":50,"side":2,"category":0}
+{"id":87434,"name":"Argent Dawn Plate Gloves","level":60,"reqLevel":50,"side":1,"category":0}
+{"id":87435,"name":"Argent Dawn Mail Gloves","level":60,"reqLevel":50,"side":2,"category":0}
+{"id":87436,"name":"Argent Dawn Mail Gloves","level":60,"reqLevel":50,"side":1,"category":0}
+{"id":87437,"name":"Argent Dawn Leather Gloves","level":60,"reqLevel":50,"side":2,"category":0}
+{"id":87438,"name":"Argent Dawn Leather Gloves","level":60,"reqLevel":50,"side":1,"category":0}
+{"id":87439,"name":"Argent Dawn Cloth Gloves","level":60,"reqLevel":50,"side":2,"category":0}
+{"id":87440,"name":"Argent Dawn Cloth Gloves","level":60,"reqLevel":50,"side":1,"category":0}
+{"id":87441,"name":"Atiesh, Greatstaff of the Guardian","level":60,"reqLevel":60,"side":3,"category":-344}
+{"id":87442,"name":"Atiesh, Greatstaff of the Guardian","level":60,"reqLevel":60,"side":2,"category":-344}
+{"id":87443,"name":"Atiesh, Greatstaff of the Guardian","level":60,"reqLevel":60,"side":2,"category":-344}
+{"id":87444,"name":"Atiesh, Greatstaff of the Guardian","level":60,"reqLevel":60,"side":2,"category":-344}
+{"id":87459,"name":"Scarlet Activities","level":60,"reqLevel":60,"side":3,"category":139}
+{"id":87518,"name":"Fall of the Grand Crusader","level":60,"reqLevel":60,"side":3,"category":16236}
+{"id":87520,"name":"Antithesis of the Light","level":60,"reqLevel":60,"category":139}
 {"id":88713,"name":"Never at Rest","level":60,"reqLevel":60,"side":3,"category":139}
 {"id":88714,"name":"Never at Rest","level":60,"reqLevel":60,"side":3,"category":139}
 {"id":88715,"name":"Never at Rest","level":60,"reqLevel":60,"side":3,"category":139}
 {"id":88716,"name":"Never at Rest","level":60,"reqLevel":60,"side":3,"category":139}
 {"id":88717,"name":"Never at Rest","level":60,"reqLevel":60,"side":3,"category":139}
 {"id":88718,"name":"Never at Rest","level":60,"reqLevel":60,"side":2,"category":139}
+{"id":88721,"name":"Superior Armaments of Battle - Friend of the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88722,"name":"Superior Armaments of Battle - Honored Amongst the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88723,"name":"Superior Armaments of Battle - Revered Amongst the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88724,"name":"Superior Armaments of Battle - Exalted Amongst the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88725,"name":"Epic Armaments of Battle - Friend of the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88726,"name":"Epic Armaments of Battle - Honored Amongst the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88727,"name":"Epic Armaments of Battle - Revered Amongst the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88728,"name":"Epic Armaments of Battle - Exalted Amongst the Dawn","level":60,"reqLevel":55,"side":3,"category":139}
+{"id":88729,"name":"Ramaladni's Icy Grasp","level":60,"reqLevel":60,"side":3,"category":3456}
+{"id":88730,"name":"The Only Song I Know...","level":60,"reqLevel":60,"side":3,"category":3456}
+{"id":88744,"name":"Under the Shadow","level":60,"reqLevel":50,"side":3,"category":-368}
+{"id":88745,"name":"Shadows of Doom","level":60,"reqLevel":50,"side":3,"category":-368}
+{"id":88746,"name":"Consecrated Sharpening Stones","level":60,"reqLevel":50,"side":1,"category":0}
+{"id":88747,"name":"Consecrated Sharpening Stones","level":60,"reqLevel":50,"side":2,"category":0}
+{"id":88748,"name":"Cracked Necrotic Crystal","level":60,"reqLevel":1,"side":1,"category":-368}
+{"id":88749,"name":"Faint Necrotic Crystal","level":60,"reqLevel":1,"side":2,"category":-368}
+{"id":88882,"name":"Blessed Wizard Oil","level":60,"reqLevel":50,"side":2,"category":0}
+{"id":88883,"name":"Blessed Wizard Oil","level":60,"reqLevel":50,"side":1,"category":0}
+{"id":89229,"name":"The Right Path","level":60,"reqLevel":60,"side":3,"category":139}
+{"id":89236,"name":"Wrangling Apples","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89245,"name":"Fish in a Barrel","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89253,"name":"Main Course","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89255,"name":"Prove Your Worth: Headgear","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89256,"name":"Prove Your Worth: Shoulderpads","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89257,"name":"Prove Your Worth: Chestpiece","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89258,"name":"Prove Your Worth: Wristguards","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89259,"name":"Prove Your Worth: Gloves","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89260,"name":"Prove Your Worth: Belt","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89261,"name":"Prove Your Worth: Legguards","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89262,"name":"Prove Your Worth: Boots","level":60,"reqLevel":60,"side":3,"category":16335}
 {"id":89341,"name":"The Great Feast","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89381,"name":"Pin Cushion","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89421,"name":"Bullet Heaven","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89442,"name":"Emblem of Darkness","level":60,"reqLevel":60,"side":3,"category":-344}
+{"id":89444,"name":"The Corrupted Emblem","level":60,"reqLevel":60,"side":3,"category":16236}
+{"id":89463,"name":"Nondisclosure Arguement","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89471,"name":"Goblin Tinkering","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89485,"name":"Whimsical Horrors","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89486,"name":"A Pinch of Gunpowder","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89487,"name":"Much Ado About Magnets","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89488,"name":"A Kind of Peace","level":60,"reqLevel":60,"side":3,"category":-344}
+{"id":89489,"name":"Increased Drop Rate","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":89491,"name":"A Complicated Escape Plan","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":90107,"name":"The Blade Reformed","level":60,"reqLevel":60,"side":3,"category":-344}
+{"id":90116,"name":"Holy Threads","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":90120,"name":"Red is Not Dead","level":60,"reqLevel":60,"side":3,"category":16335}
 {"id":90518,"name":"An Apple a Day Keeps the Undead at Bay","level":60,"reqLevel":60,"side":3,"category":16335}
 {"id":90519,"name":"Fish On Demand","level":60,"reqLevel":60,"side":3,"category":16335}
 {"id":90520,"name":"Food Safety","level":60,"reqLevel":60,"side":3,"category":16335}
+{"id":90559,"name":"The Tempering","level":60,"reqLevel":60,"side":3,"category":-344}
+{"id":90566,"name":"Oh, My Bleeding Hearts!","level":60,"reqLevel":60,"side":2,"category":16335}
 {"id":90567,"name":"Unfamiliar Foulness","level":60,"reqLevel":60,"side":1,"category":16335}
+{"id":90627,"name":"Crafty the Crafter","level":60,"reqLevel":60,"side":3,"category":2557}
 {"id":91888,"name":"A Special Delivery","level":60,"reqLevel":1,"category":0}
 {"id":91889,"name":"Your Reward has Arrived!","level":60,"reqLevel":1,"category":0}
