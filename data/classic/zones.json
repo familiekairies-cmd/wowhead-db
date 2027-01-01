@@ -64,7 +64,8 @@
   "uiMapId": 1436
  },
  "41": {
-  "name": "Deadwind Pass"
+  "name": "Deadwind Pass",
+  "uiMapId": 1430
  },
  "44": {
   "name": "Redridge Mountains",
@@ -83,7 +84,8 @@
   "uiMapId": 1425
  },
  "51": {
-  "name": "Searing Gorge"
+  "name": "Searing Gorge",
+  "uiMapId": 1427
  },
  "85": {
   "name": "Tirisfal Glades",
@@ -94,7 +96,8 @@
   "uiMapId": 1421
  },
  "139": {
-  "name": "Eastern Plaguelands"
+  "name": "Eastern Plaguelands",
+  "uiMapId": 1423
  },
  "141": {
   "name": "Teldrassil",
@@ -140,10 +143,12 @@
   "uiMapId": 1442
  },
  "440": {
-  "name": "Tanaris"
+  "name": "Tanaris",
+  "uiMapId": 1446
  },
  "490": {
-  "name": "Un'Goro Crater"
+  "name": "Un'Goro Crater",
+  "uiMapId": 1449
  },
  "491": {
   "name": "Razorfen Kraul"
@@ -181,7 +186,8 @@
   "name": "Uldaman"
  },
  "1377": {
-  "name": "Silithus"
+  "name": "Silithus",
+  "uiMapId": 1451
  },
  "1477": {
   "name": "The Temple of Atal'Hakkar"

@@ -405,6 +405,7 @@
 {"id":165739,"name":"Grim Guzzler Boar","type":3,"zones":[1584]}
 {"id":166863,"name":"Fresh Threshadon Carcass","type":3,"zones":[490]}
 {"id":169243,"name":"Chest of The Seven","type":3,"zones":[1584]}
+{"id":171938,"name":"Cactus Apple","type":3,"zones":[14]}
 {"id":173232,"name":"Blacksmithing Plans","type":3,"zones":[1584]}
 {"id":173234,"name":"Blacksmithing Plans","type":3,"zones":[1584]}
 {"id":173266,"name":"Goodsteel Ledger","type":3,"zones":[51]}
@@ -772,6 +773,7 @@
 {"id":461632,"name":"Marked Crate","type":3,"zones":[28]}
 {"id":461633,"name":"Belavus' Safe Box","type":3,"zones":[28]}
 {"id":461639,"name":"Orthas' Hammer","type":3,"zones":[139]}
+{"id":462233,"name":"Shimmering Molten Crag","type":3,"zones":[51]}
 {"id":463207,"name":"Book","type":3,"zones":[139]}
 {"id":463208,"name":"Book","type":3,"zones":[139]}
 {"id":463209,"name":"Book","type":3,"zones":[361]}

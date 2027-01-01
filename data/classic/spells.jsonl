@@ -769,6 +769,7 @@
 {"id":13714,"name":"Create Samophlange Manual","reagents":[[11148,5]],"creates":[11149,1,1]}
 {"id":13739,"name":"Greater Nether Essence","reagents":[[11174,3]],"creates":[11175,1,1]}
 {"id":13740,"name":"Lesser Nether Essence","creates":[11174,4,4]}
+{"id":13909,"name":"Create Elemental Totem","reagents":[[11172,11],[11173,1]],"creates":[11522,1,1]}
 {"id":13982,"name":"Bael'Gar's Fiery Essence","creates":[11230,1,1]}
 {"id":14199,"name":"Create Samophlange Manual","reagents":[[11147,1],[11148,4]],"creates":[11149,1,1]}
 {"id":14209,"name":"Signing","creates":[11270,1,1]}
@@ -788,6 +789,8 @@
 {"id":15120,"name":"Cenarion Beacon","creates":[11511,1,1]}
 {"id":15187,"name":"Create Sparkling Stone","creates":[9307,1,1]}
 {"id":15211,"name":"Create Pylon User's Manual","creates":[11482,1,1]}
+{"id":15247,"name":"Conjure Fel Salve","creates":[11582,1,1]}
+{"id":15255,"name":"Mechanical Repair Kit","skill":[202],"learnedAt":200,"reagents":[[3860,1],[4338,1],[10505,1]],"creates":[11590,1,1]}
 {"id":15292,"name":"Dark Iron Pulverizer","skill":[164],"learnedAt":265,"reagents":[[11371,18],[7077,4]],"creates":[11608,1,1]}
 {"id":15293,"name":"Dark Iron Mail","skill":[164],"learnedAt":270,"reagents":[[11371,10],[7077,2]],"creates":[11606,1,1]}
 {"id":15294,"name":"Dark Iron Sunderer","skill":[164],"learnedAt":275,"reagents":[[11371,26],[7077,4]],"creates":[11607,1,1]}
@@ -1716,6 +1719,11 @@
 {"id":370654,"name":"Skeletal Hitching Post","creates":[191480,1,1]}
 {"id":398609,"name":"Runecarving Test - Crippling Poison","reagents":[[2930,1],[3371,1]],"creates":[202316,1,1]}
 {"id":401495,"name":"Cutty - Trade Letter for Rune","creates":[203990,1,1]}
+{"id":401683,"name":"Translate Spell Notes","creates":[203746,1,1]}
+{"id":401684,"name":"Translate Spell Notes","creates":[203747,1,1]}
+{"id":401699,"name":"Translate Spell Notes","reagents":[[203756,8]],"creates":[203749,1,1]}
+{"id":401847,"name":"Combine Map Pieces","reagents":[[203784,1],[203785,1],[203786,1],[203787,1]],"creates":[203750,1,1]}
+{"id":402319,"name":"Translate Spell Notes","reagents":[[204864,6]],"creates":[203749,1,1]}
 {"id":406112,"name":"Viktoria Woods - Trade Kobold Head For Rune Fragment","creates":[204688,1,1]}
 {"id":406113,"name":"Viktoria Woods - Trade Murloc Head For Rune Fragment","creates":[204689,1,1]}
 {"id":406116,"name":"Viktoria Woods - Trade Gnoll Head For Rune Fragment","creates":[204690,1,1]}
@@ -1753,6 +1761,7 @@
 {"id":418138,"name":"Junni Steelpass - Trade Heart For Rune Fragment","creates":[204688,1,1]}
 {"id":418139,"name":"Junni Steelpass - Trade Head For Rune Fragment","creates":[204689,1,1]}
 {"id":418140,"name":"Junni Steelpass - Trade Paw For Rune Fragment","creates":[204690,1,1]}
+{"id":418347,"name":"Translate Spell Notes","reagents":[[208183,6]],"creates":[203749,1,1]}
 {"id":418358,"name":"Polymorphed Alchemist - Give Notes","creates":[208183,1,1]}
 {"id":418545,"name":"Blackrat - Trade Letter for Rune","creates":[203990,1,1]}
 {"id":418600,"name":"Combine Map Pieces","reagents":[[208213,1],[208215,1],[208218,1],[208219,1]],"creates":[208220,1,1]}
@@ -1966,6 +1975,8 @@
 {"id":440830,"name":"Imbue Emblem","reagents":[[217717,1],[217719,1]],"creates":[217718,1,1]}
 {"id":443635,"name":"Conjure Ocean Water","creates":[3772,20,20]}
 {"id":444844,"name":"Create Duskwood Field Report","creates":[219759,1,1]}
+{"id":445514,"name":"Clarifying Air - Give Sapta","creates":[220351,1,1]}
+{"id":445748,"name":"Combine Fragment of Air","reagents":[[220375,1],[220510,3]],"creates":[220525,1,1]}
 {"id":446087,"name":"[DNT] Groddoc Matriarch Give Rune","creates":[220791,0,0]}
 {"id":446094,"name":"Geode Hammer Proc Effect","creates":[220914,0,0]}
 {"id":446132,"name":"Replace Supplies","reagents":[[16766,16]],"creates":[221008,1,1]}
@@ -2042,6 +2053,8 @@
 {"id":446851,"name":"Flask of Nightmarish Mojo","skill":[171],"learnedAt":250,"reagents":[[221021,5],[8925,1],[221312,5]],"creates":[221313,1,1]}
 {"id":447051,"name":"Decipher Notes","reagents":[[221549,1]],"creates":[221545,1,1]}
 {"id":447472,"name":"Brew Tincture","reagents":[[221019,3]],"creates":[221199,0,0]}
+{"id":447537,"name":"Combine Immolation Aura","reagents":[[221973,1],[221972,1],[221971,1]],"creates":[220618,1,1]}
+{"id":447551,"name":"[DNT]Jabbey Give Rune","creates":[221428,0,0]}
 {"id":447556,"name":"Combine Diseased Nature Staff","reagents":[[221975,1],[221974,1]],"creates":[221976,1,1]}
 {"id":448085,"name":"Flask of Restless Dreams","skill":[171],"learnedAt":250,"reagents":[[221021,10],[220688,1],[8925,1]],"creates":[222952,1,1]}
 {"id":448624,"name":"Scroll of Spatial Mending","skill":[333],"learnedAt":120,"reagents":[[4470,1],[10940,4]],"creates":[220792,1,1]}
@@ -2089,11 +2102,13 @@
 {"id":461675,"name":"Refined Arcanite Reaper","skill":[164],"learnedAt":320,"reagents":[[12784,1],[18262,10]],"creates":[227845,1,1]}
 {"id":461677,"name":"Living Green Dragonscale Gauntlets","skill":[165],"learnedAt":300,"reagents":[[8170,20],[15412,25],[14341,1]],"creates":[227878,1,1]}
 {"id":461688,"name":"Summon Shadowstrike","creates":[228272,0,0]}
+{"id":461689,"name":"Summon Thunderstrike","creates":[228273,0,0]}
 {"id":461690,"name":"Mastercrafted Shifting Cloak","skill":[165],"learnedAt":320,"reagents":[[8170,30],[7082,12],[12753,4],[12809,8],[15407,4],[14341,8]],"creates":[227854,1,1]}
 {"id":461692,"name":"Synthetic Gordok Ogre Suit","skill":[165,197],"learnedAt":285,"reagents":[[8170,4],[14048,2],[18240,1],[14341,1]],"creates":[227855,1,1]}
 {"id":461706,"name":"Swift Flight Vambraces","skill":[165],"learnedAt":320,"reagents":[[8170,12],[18512,8],[15420,60],[15407,4],[14341,4]],"creates":[227883,1,1]}
 {"id":461708,"name":"Incandescent Mooncloth Robe","skill":[197],"learnedAt":315,"reagents":[[14048,6],[14342,4],[13926,2],[14341,2]],"creates":[227861,1,1]}
 {"id":461710,"name":"Fiery Core Sharpshooter Rifle","skill":[202],"learnedAt":320,"reagents":[[17010,4],[17011,2],[12360,6],[16006,2],[16000,2]],"creates":[227849,1,1]}
+{"id":461712,"name":"Refined Hammer of the Titans","skill":[164],"learnedAt":320,"reagents":[[12796,1],[18262,10]],"creates":[228230,1,1]}
 {"id":461714,"name":"Desecration","skill":[164],"learnedAt":315,"reagents":[[12359,40],[12360,2],[12662,16],[12808,8],[12361,2],[12644,2],[8170,4]],"creates":[227857,1,1]}
 {"id":461716,"name":"Deadly Heartseeker","skill":[164],"learnedAt":320,"reagents":[[12360,10],[12655,10],[12810,2],[7910,6],[12800,6],[12799,6],[12644,4]],"creates":[227884,1,1]}
 {"id":461718,"name":"Tranquility","skill":[164],"learnedAt":310,"reagents":[[12655,6],[12360,2],[12804,4],[12799,2],[12361,2],[12364,1]],"creates":[227881,1,1]}
@@ -2111,11 +2126,19 @@
 {"id":461750,"name":"Incandescent Mooncloth Circlet","skill":[197],"learnedAt":315,"reagents":[[14048,4],[14342,6],[12800,1],[12810,2],[14341,2]],"creates":[227863,1,1]}
 {"id":461752,"name":"Incandescent Mooncloth Leggings","skill":[197],"learnedAt":305,"reagents":[[14048,6],[14342,4],[14341,1]],"creates":[227864,1,1]}
 {"id":461754,"name":"Girdle of Arcane Insight","skill":[165],"learnedAt":320,"reagents":[[8170,12],[12804,12],[15407,2],[14341,4]],"creates":[227882,1,1]}
+{"id":461961,"name":"Call Benediction","creates":[228335,0,0]}
+{"id":461962,"name":"Call Anathema","creates":[228336,0,0]}
 {"id":462227,"name":"Honed Blue Dragonscale Leggings","skill":[165],"learnedAt":320,"reagents":[[8170,28],[15415,36],[15407,2],[14341,2]],"creates":[227874,1,1]}
 {"id":462282,"name":"Embroidered Belt of the Archmage","skill":[197],"learnedAt":315,"reagents":[[14048,16],[9210,10],[14342,10],[7080,12],[7078,12],[14344,6],[14341,6]],"creates":[228476,1,1]}
+{"id":462623,"name":"Forming Rhok'delar","reagents":[[228659,1],[18724,1]],"creates":[228334,0,0]}
+{"id":462627,"name":"Create Hunter Epic Bow DND","creates":[228334,0,0]}
+{"id":462630,"name":"Create Hunter Epic Staff DND","creates":[228332,0,0]}
 {"id":462673,"name":"Conjure Dull Flat Elven Blade DND","creates":[228695,0,0]}
 {"id":462675,"name":"Plunging Blade into Onyxia","creates":[228697,1,1]}
+{"id":463008,"name":"Balance of Light and Shadow","reagents":[[228749,1],[18646,1],[18665,1]],"creates":[228335,0,0]}
 {"id":463555,"name":"Blood Alchemy","creates":[228323,1,1]}
+{"id":463556,"name":"Blood Alchemy","reagents":[[228323,99]],"creates":[228325,1,1]}
+{"id":463557,"name":"Blood Alchemy","reagents":[[228325,99]],"creates":[228324,1,1]}
 {"id":463866,"name":"Sigil of Flowing Waters","skill":[333],"learnedAt":305,"reagents":[[16204,1]],"creates":[228978,1,1]}
 {"id":463869,"name":"Conductive Shield Coating","skill":[333],"learnedAt":285,"reagents":[[16204,2],[4625,1],[8925,1]],"creates":[228980,0,0]}
 {"id":463972,"name":"Bottomless Bag","skill":[197],"learnedAt":315,"reagents":[[14048,8],[14342,12],[14344,2],[17012,2],[14341,2]],"creates":[228994,1,1]}
@@ -2168,6 +2191,10 @@
 {"id":469681,"name":"Summon Haruspex's BP DND","creates":[231317,0,0]}
 {"id":469682,"name":"Summon Haruspex's Belt DND","creates":[231318,0,0]}
 {"id":469683,"name":"Summon Haruspex's Bracers DND","creates":[231319,0,0]}
+{"id":469684,"name":"Create Zul'Gurub Talisman WAR R4 DND","creates":[231350,0,0]}
+{"id":469685,"name":"Summon Vindicator's BP DND","creates":[231353,0,0]}
+{"id":469686,"name":"Summon Vindicator's Belt DND","creates":[231352,0,0]}
+{"id":469687,"name":"Summon Vindicator's Armguards DND","creates":[231351,0,0]}
 {"id":469688,"name":"Zul'Gurub Talisman PAL R4 DND","creates":[231328,0,0]}
 {"id":469689,"name":"Summon Freethinker's BP DND","creates":[231329,0,0]}
 {"id":469690,"name":"Summon Freethinker's Belt DND","creates":[231330,0,0]}
@@ -2177,6 +2204,8 @@
 {"id":469731,"name":"Summon Confessor's Belt DND","creates":[231334,0,0]}
 {"id":469732,"name":"Summon Confessor's Bracers DND","creates":[231335,0,0]}
 {"id":469733,"name":"Create Zul'Gurub Talisman WLK R4 DND","creates":[231346,0,0]}
+{"id":469734,"name":"Summon Demoniac's BP DND","creates":[231348,0,0]}
+{"id":469735,"name":"Summon Demoniac's Mantle DND","creates":[231349,0,0]}
 {"id":469736,"name":"Summon Demoniac's Bracers DND","creates":[231347,0,0]}
 {"id":469742,"name":"Summon Illusionist's BP DND","creates":[231327,0,0]}
 {"id":469743,"name":"Summon Illusionist's Mantle DND","creates":[231325,0,0]}
@@ -2275,6 +2304,7 @@
 {"id":1214309,"name":"Dreamscale Visor","skill":[164],"learnedAt":320,"reagents":[[12360,20],[12810,4],[8146,8],[20381,8],[12803,4]],"creates":[234487,1,1]}
 {"id":1214884,"name":"Void-Touched","creates":[234650,0,0]}
 {"id":1215329,"name":"Blood Alchemy","creates":[233791,1,1]}
+{"id":1215507,"name":"Thick Obsidian Breastplate","skill":[164],"learnedAt":320,"reagents":[[22203,18],[22202,40],[12655,12],[7076,10],[12364,4]],"creates":[235040,1,1]}
 {"id":1216005,"name":"Libram of Righteousness","skill":[333],"learnedAt":320,"reagents":[[20725,3],[234008,10],[234003,2],[12810,4]],"creates":[234477,0,0]}
 {"id":1216007,"name":"Libram of the Exorcist","skill":[333],"learnedAt":320,"reagents":[[20725,3],[234008,10],[234003,2],[12810,4]],"creates":[234475,0,0]}
 {"id":1216010,"name":"Libram of Sanctity","skill":[333],"learnedAt":320,"reagents":[[20725,3],[234008,10],[234003,2],[12810,4]],"creates":[234476,0,0]}
@@ -2284,9 +2314,37 @@
 {"id":1216020,"name":"Idol of Sidereal Wrath","skill":[333],"learnedAt":320,"reagents":[[20725,2],[234012,20],[12810,3],[234011,4],[234010,4]],"creates":[234474,0,0]}
 {"id":1216022,"name":"Idol of Feline Ferocity","skill":[333],"learnedAt":320,"reagents":[[20725,2],[234012,20],[12810,3],[234011,4],[234010,4]],"creates":[234469,0,0]}
 {"id":1216024,"name":"Idol of Ursin Power","skill":[333],"learnedAt":320,"reagents":[[20725,2],[234012,20],[12810,3],[234011,4],[234010,4]],"creates":[234468,0,0]}
+{"id":1216026,"name":"Blood Alchemy","reagents":[[235142,99]],"creates":[235143,1,1]}
+{"id":1216027,"name":"Blood Alchemy","reagents":[[233791,99]],"creates":[235142,1,1]}
+{"id":1216287,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19270,1],[19271,1],[19272,1],[19273,1],[19274,1],[19275,1]],"creates":[235276,0,0]}
+{"id":1216291,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19279,1],[19280,1],[19281,1],[19282,1],[19283,1],[19284,1]],"creates":[235275,0,0]}
 {"id":1216294,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19231,1],[19232,1],[19233,1],[19234,1],[19235,1],[19236,1]],"creates":[235278,0,0]}
+{"id":1216296,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19260,1],[19261,1],[19262,1],[19263,1],[19264,1],[19265,1]],"creates":[235277,0,0]}
+{"id":1216319,"name":"Void-Touched","creates":[235014,0,0]}
+{"id":1216327,"name":"Void-Touched","creates":[235013,0,0]}
+{"id":1216340,"name":"Void-Touched","creates":[235012,0,0]}
+{"id":1216349,"name":"Void-Touched","creates":[235011,0,0]}
+{"id":1216350,"name":"Void-Touched","creates":[235010,0,0]}
+{"id":1216354,"name":"Void-Touched","creates":[235009,0,0]}
+{"id":1216355,"name":"Void-Touched","creates":[235008,0,0]}
+{"id":1216356,"name":"Void-Touched","creates":[235007,0,0]}
+{"id":1216357,"name":"Void-Touched","creates":[235006,0,0]}
+{"id":1216360,"name":"Void-Touched","creates":[235005,0,0]}
+{"id":1216361,"name":"Void-Touched","creates":[235004,0,0]}
+{"id":1216362,"name":"Void-Touched","creates":[235003,0,0]}
+{"id":1216363,"name":"Void-Touched","creates":[235002,0,0]}
+{"id":1216364,"name":"Void-Touched","creates":[235001,0,0]}
+{"id":1216365,"name":"Void-Touched","creates":[235000,0,0]}
+{"id":1216366,"name":"Void-Touched","creates":[234999,0,0]}
+{"id":1216367,"name":"Void-Touched","creates":[234998,0,0]}
+{"id":1216368,"name":"Void-Touched","creates":[234997,0,0]}
+{"id":1216369,"name":"Void-Touched","creates":[234996,0,0]}
+{"id":1216370,"name":"Void-Touched","creates":[234995,0,0]}
+{"id":1216371,"name":"Void-Touched","creates":[234994,0,0]}
+{"id":1216372,"name":"Void-Touched","creates":[234993,0,0]}
 {"id":1216373,"name":"Void-Touched","creates":[234992,0,0]}
 {"id":1216374,"name":"Void-Touched","creates":[234991,0,0]}
+{"id":1216375,"name":"Void-Touched","creates":[234990,0,0]}
 {"id":1216376,"name":"Void-Touched","creates":[234989,0,0]}
 {"id":1216377,"name":"Void-Touched","creates":[234987,0,0]}
 {"id":1216378,"name":"Void-Touched","creates":[234986,0,0]}
