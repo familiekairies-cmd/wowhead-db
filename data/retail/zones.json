@@ -480,6 +480,9 @@
  "4273": {
   "name": "Ulduar"
  },
+ "4277": {
+  "name": "Azjol-Nerub"
+ },
  "4298": {
   "name": "Plaguelands: The Scarlet Enclave"
  },
@@ -519,6 +522,9 @@
  },
  "4720": {
   "name": "The Lost Isles"
+ },
+ "4722": {
+  "name": "Trial of the Crusader"
  },
  "4723": {
   "name": "Trial of the Champion"
@@ -659,6 +665,9 @@
  "5963": {
   "name": "Stormstout Brewery"
  },
+ "6006": {
+  "name": "The Veiled Stair"
+ },
  "6040": {
   "name": "Theramore's Fall (H)"
  },
@@ -748,6 +757,9 @@
  },
  "6662": {
   "name": "Talador"
+ },
+ "6677": {
+  "name": "Fall of Shan Bu"
  },
  "6719": {
   "name": "Shadowmoon Valley"
@@ -849,11 +861,17 @@
  "7979": {
   "name": "Emerald Dreamway"
  },
+ "8022": {
+  "name": "Mardum, the Shattered Abyss"
+ },
  "8025": {
   "name": "The Nighthold"
  },
  "8094": {
   "name": "The Beyond"
+ },
+ "8161": {
+  "name": "Ulduar"
  },
  "8277": {
   "name": "The Exodar"
@@ -872,6 +890,9 @@
  },
  "8501": {
   "name": "Vol'dun"
+ },
+ "8524": {
+  "name": "Tomb of Sargeras"
  },
  "8567": {
   "name": "Tiragarde Sound"
@@ -996,6 +1017,9 @@
  "11462": {
   "name": "Maldraxxus"
  },
+ "11510": {
+  "name": "Ardenweald"
+ },
  "12623": {
   "name": "Vale of Eternal Twilight"
  },
@@ -1072,6 +1096,9 @@
  "14433": {
   "name": "The Forbidden Reach"
  },
+ "14514": {
+  "name": "Dawn of the Infinite"
+ },
  "14525": {
   "name": "Alterac Valley"
  },
@@ -1095,6 +1122,9 @@
  },
  "14771": {
   "name": "Dornogal"
+ },
+ "14776": {
+  "name": "The Proscenium"
  },
  "14795": {
   "name": "The Ringing Deeps"

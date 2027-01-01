@@ -41,6 +41,7 @@
 {"id":1270,"name":"Stinky's Escape","level":15,"reqLevel":15,"side":2,"category":15}
 {"id":1271,"name":"Feast at the Blue Recluse","level":15,"reqLevel":15,"side":1,"category":15}
 {"id":1442,"name":"Seeking the Kor Gem","level":7,"reqLevel":7,"side":1,"category":-141}
+{"id":1578,"name":"Supplying the Front","level":5,"reqLevel":5,"side":1,"category":-121}
 {"id":1581,"name":"Elixirs for the Bladeleafs","level":1,"reqLevel":1,"side":1,"category":-181}
 {"id":1582,"name":"Moonglow Vest","side":1,"category":-182}
 {"id":1618,"name":"Gearing Redridge","level":7,"reqLevel":7,"side":1,"category":-121}
@@ -133,8 +134,12 @@
 {"id":8150,"name":"Honoring a Hero","level":1,"reqLevel":1,"side":2,"category":-1005}
 {"id":8193,"name":"Grand Prize","level":1,"reqLevel":1,"side":3,"category":-101}
 {"id":8221,"name":"Rare Fish - Keefer's Angelfish","level":1,"reqLevel":1,"side":3,"category":-101}
+{"id":8224,"name":"Rare Fish - Dezian Queenfish","level":1,"reqLevel":1,"side":3,"category":-101}
+{"id":8225,"name":"Rare Fish - Brownell's Blue Striped Racer","level":1,"reqLevel":1,"side":3,"category":-101}
 {"id":8228,"name":"Could I get a Fishing Flier?","level":15,"reqLevel":15,"side":2,"category":-101}
 {"id":8229,"name":"Could I get a Fishing Flier?","level":15,"reqLevel":15,"side":1,"category":-101}
+{"id":8260,"name":"Arathor Basic Care Package","level":10,"reqLevel":10,"side":1,"category":3358}
+{"id":8261,"name":"Arathor Standard Care Package","level":10,"reqLevel":10,"side":1,"category":3358}
 {"id":8262,"name":"Arathor Advanced Care Package","level":10,"reqLevel":10,"side":1,"category":3358}
 {"id":8263,"name":"Defiler's Basic Care Package","level":10,"reqLevel":10,"side":2,"category":3358}
 {"id":8264,"name":"Defiler's Standard Care Package","level":10,"reqLevel":10,"side":2,"category":3358}
@@ -146,6 +151,8 @@
 {"id":8283,"name":"Wanted - Deathclasp, Terror of the Sands","level":15,"reqLevel":15,"side":3,"category":1377}
 {"id":8306,"name":"Into The Maw of Madness","level":15,"reqLevel":15,"side":3,"category":1377}
 {"id":8308,"name":"Brann Bronzebeard's Lost Letter","level":15,"reqLevel":15,"side":3,"category":1377}
+{"id":8311,"name":"Hallow's End Treats for Jesper!","level":1,"reqLevel":1,"side":1,"category":-1003}
+{"id":8312,"name":"Hallow's End Treats for Spoops!","level":1,"reqLevel":1,"side":2,"category":-1003}
 {"id":8321,"name":"Vyral the Vile","level":15,"reqLevel":15,"side":3,"category":1377}
 {"id":8325,"name":"Reclaiming Sunstrider Isle","level":1,"reqLevel":1,"side":2,"category":6455}
 {"id":8326,"name":"Unfortunate Measures","level":1,"reqLevel":1,"side":2,"category":6455}
@@ -164,11 +171,16 @@
 {"id":8470,"name":"Deadwood Ritual Totem","level":15,"reqLevel":15,"side":3,"category":361}
 {"id":8472,"name":"Major Malfunction","level":1,"reqLevel":1,"side":2,"category":3430}
 {"id":8475,"name":"The Dead Scar","level":1,"reqLevel":1,"side":2,"category":3430}
+{"id":8477,"name":"The Spearcrafter's Hammer","level":1,"reqLevel":1,"side":2,"category":3430}
 {"id":8479,"name":"Zul'Marosh","level":1,"reqLevel":1,"side":2,"category":3430}
+{"id":8480,"name":"Lost Armaments","level":1,"reqLevel":1,"side":2,"category":3430}
 {"id":8481,"name":"The Root of All Evil","level":15,"reqLevel":15,"side":3,"category":618}
 {"id":8483,"name":"The Dwarven Spy","level":1,"reqLevel":1,"side":2,"category":3430}
 {"id":8486,"name":"Arcane Instability","level":1,"reqLevel":1,"side":2,"category":3430}
 {"id":8544,"name":"Conqueror's Spaulders","level":30,"reqLevel":30,"side":3,"category":3428}
+{"id":8556,"name":"Signet of Unyielding Strength","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8557,"name":"Drape of Unyielding Strength","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8558,"name":"Sickle of Unyielding Strength","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8559,"name":"Conqueror's Greaves","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8560,"name":"Conqueror's Legguards","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8561,"name":"Conqueror's Crown","level":30,"reqLevel":30,"side":3,"category":3428}
@@ -186,7 +198,10 @@
 {"id":8624,"name":"Stormcaller's Leggings","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8625,"name":"Enigma Shoulderpads","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8626,"name":"Striker's Footguards","level":30,"reqLevel":30,"side":3,"category":3428}
+{"id":8627,"name":"Avenger's Breastplate","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8628,"name":"Avenger's Crown","level":30,"reqLevel":30,"side":3,"category":3428}
+{"id":8629,"name":"Avenger's Legguards","level":30,"reqLevel":30,"side":3,"category":3428}
+{"id":8630,"name":"Avenger's Pauldrons","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8631,"name":"Enigma Leggings","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8632,"name":"Enigma Circlet","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8633,"name":"Enigma Robes","level":30,"reqLevel":30,"side":3,"category":3428}
@@ -211,6 +226,7 @@
 {"id":8652,"name":"Graveborn the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":8653,"name":"Goldwell the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":8654,"name":"Primestone the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
+{"id":8655,"name":"Avenger's Greaves","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8656,"name":"Striker's Hauberk","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8657,"name":"Striker's Diadem","level":30,"reqLevel":30,"side":3,"category":3428}
 {"id":8658,"name":"Striker's Leggings","level":30,"reqLevel":30,"side":3,"category":3428}
@@ -243,11 +259,30 @@
 {"id":8685,"name":"Mistwalker the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":8686,"name":"High Mountain the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":8688,"name":"Windrun the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
+{"id":8689,"name":"Shroud of Infinite Wisdom","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8690,"name":"Cloak of the Gathering Storm","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8691,"name":"Drape of Vaulted Secrets","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8692,"name":"Cloak of Unending Life","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8693,"name":"Cloak of Veiled Shadows","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8694,"name":"Shroud of Unspoken Names","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8695,"name":"Cape of Eternal Justice","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8696,"name":"Cloak of the Unseen Path","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8697,"name":"Ring of Infinite Wisdom","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8698,"name":"Ring of the Gathering Storm","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8699,"name":"Band of Vaulted Secrets","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8700,"name":"Band of Unending Life","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8701,"name":"Band of Veiled Shadows","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8702,"name":"Ring of Unspoken Names","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8703,"name":"Ring of Eternal Justice","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8704,"name":"Signet of the Unseen Path","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8705,"name":"Gavel of Infinite Wisdom","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8706,"name":"Hammer of the Gathering Storm","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8707,"name":"Blade of Vaulted Secrets","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8708,"name":"Mace of Unending Life","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8709,"name":"Dagger of Veiled Shadows","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8710,"name":"Kris of Unspoken Names","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8711,"name":"Blade of Eternal Justice","level":30,"reqLevel":30,"side":3,"category":3429}
+{"id":8712,"name":"Scythe of the Unseen Path","level":30,"reqLevel":30,"side":3,"category":3429}
 {"id":8713,"name":"Starsong the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":8714,"name":"Moonstrike the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":8715,"name":"Bladeleaf the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
@@ -311,7 +346,9 @@
 {"id":9169,"name":"Deactivate An'owyn","level":1,"reqLevel":1,"side":2,"category":3433}
 {"id":9170,"name":"Dar'Khan's Lieutenants","level":1,"reqLevel":1,"side":2,"category":3433}
 {"id":9171,"name":"Culinary Crunch","level":1,"reqLevel":1,"side":2,"category":3433}
+{"id":9172,"name":"Report to Magister Kaendris","level":1,"reqLevel":1,"side":2,"category":3433}
 {"id":9176,"name":"The Twin Ziggurats","level":1,"reqLevel":1,"side":2,"category":3433}
+{"id":9199,"name":"Troll Juju","level":1,"reqLevel":1,"side":2,"category":3433}
 {"id":9212,"name":"Escape from the Catacombs","level":1,"reqLevel":1,"side":2,"category":3433}
 {"id":9215,"name":"Bring Me Kel'gash's Head!","level":1,"reqLevel":1,"side":2,"category":3433}
 {"id":9216,"name":"Rotting Hearts","level":1,"reqLevel":1,"side":2,"category":3433}
@@ -339,8 +376,12 @@
 {"id":9332,"name":"Stealing Darnassus's Flame","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":9339,"name":"A Thief's Reward","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":9345,"name":"Preparing the Salve","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":9349,"name":"Ravager Egg Roundup","level":10,"reqLevel":10,"side":3,"category":3483}
 {"id":9351,"name":"Voidwalkers Gone Wild","level":10,"reqLevel":10,"side":3,"category":3483}
 {"id":9355,"name":"A Job for an Intelligent Man","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":9356,"name":"Smooth as Butter","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":9361,"name":"Helboar, the Other White Meat","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":9363,"name":"Warning Fairbreeze Village","level":1,"reqLevel":1,"side":2,"category":3430}
 {"id":9365,"name":"A Thief's Reward","level":1,"reqLevel":1,"side":1,"category":-369}
 {"id":9369,"name":"Replenishing the Healing Crystals","level":1,"reqLevel":1,"side":1,"category":6456}
 {"id":9370,"name":"The Cleansing Must Be Stopped","level":10,"reqLevel":10,"side":2,"category":3483}
@@ -353,7 +394,9 @@
 {"id":9420,"name":"The Finest Down","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":9424,"name":"Makuru's Vengeance","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":9427,"name":"Cleansing the Waters","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":9437,"name":"Twilight of the Dawn Runner","level":15,"reqLevel":15,"side":2,"category":15}
 {"id":9452,"name":"Red Snapper - Very Tasty!","level":1,"reqLevel":1,"side":1,"category":3524}
+{"id":9454,"name":"The Great Moongraze Hunt","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9456,"name":"Nightstalker Clean Up, Isle 2...","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9466,"name":"WANTED: Blacktalon the Savage","level":10,"reqLevel":10,"side":2,"category":3483}
 {"id":9472,"name":"Arelion's Mistress","level":10,"reqLevel":10,"side":2,"category":3483}
@@ -361,11 +404,16 @@
 {"id":9490,"name":"The Rock Flayer Matriarch","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":9512,"name":"Cookie's Jumbo Gumbo","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9515,"name":"Warlord Sriss'tiz","level":1,"reqLevel":1,"side":1,"category":3524}
+{"id":9528,"name":"A Cry For Help","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9537,"name":"Show Gnomercy","level":1,"reqLevel":1,"side":1,"category":3524}
+{"id":9544,"name":"The Prophecy of Akida","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9545,"name":"The Seer's Relic","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":9549,"name":"Artifacts of the Blacksilt","level":1,"reqLevel":1,"side":1,"category":3525}
+{"id":9560,"name":"Beasts of the Apocalypse!","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9561,"name":"Nolkai's Words","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9564,"name":"Gurf's Dignity","level":1,"reqLevel":1,"side":1,"category":3524}
+{"id":9569,"name":"Containing the Threat","level":1,"reqLevel":1,"side":1,"category":3525}
+{"id":9571,"name":"The Kurken's Hide","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9573,"name":"Chieftain Oomooroo","level":1,"reqLevel":1,"side":1,"category":3524}
 {"id":9579,"name":"Galaen's Fate","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9581,"name":"Learning from the Crystals","level":1,"reqLevel":1,"side":1,"category":3525}
@@ -379,6 +427,7 @@
 {"id":9636,"name":"The Zapthrottle Mote Extractor!","level":10,"reqLevel":10,"side":1,"category":-201}
 {"id":9641,"name":"Irradiated Crystal Shards","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9642,"name":"More Irradiated Crystal Shards","level":1,"reqLevel":1,"side":1,"category":3525}
+{"id":9646,"name":"WANTED: Deathclaw","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9647,"name":"Culling the Flutterers","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9648,"name":"Maatparm Mushroom Menagerie","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9649,"name":"Ysera's Tears","level":1,"reqLevel":1,"side":1,"category":3525}
@@ -392,7 +441,10 @@
 {"id":9703,"name":"The Cryo-Core","level":1,"reqLevel":1,"side":1,"category":3525}
 {"id":9709,"name":"Stealing Back the Mushrooms","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9711,"name":"Matis the Cruel","level":1,"reqLevel":1,"side":1,"category":3525}
+{"id":9728,"name":"A Warm Welcome","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9729,"name":"Fhwoor Smash!","level":10,"reqLevel":10,"side":3,"category":3521}
+{"id":9730,"name":"Leader of the Darkcrest","level":10,"reqLevel":10,"side":3,"category":3521}
+{"id":9731,"name":"Drain Schematics","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9732,"name":"Return to the Marsh","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9752,"name":"Escape from Umbrafen","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9759,"name":"Ending Their World","level":1,"reqLevel":1,"side":1,"category":3525}
@@ -404,12 +456,19 @@
 {"id":9788,"name":"A Damp, Dark Place","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9800,"name":"A Rare Bean","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9802,"name":"Plants of Zangarmarsh","level":10,"reqLevel":10,"side":3,"category":3521}
+{"id":9803,"name":"Messenger to the Feralfen","level":10,"reqLevel":10,"side":1,"category":3521}
 {"id":9806,"name":"Fertile Spores","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9807,"name":"More Fertile Spores","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":9810,"name":"The Spirit Polluted","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9815,"name":"Muck Diving","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9816,"name":"Have You Ever Seen One of These?","level":10,"reqLevel":10,"side":2,"category":3521}
+{"id":9817,"name":"Leader of the Bloodscale","level":10,"reqLevel":10,"side":3,"category":3521}
+{"id":9823,"name":"Us or Them","level":10,"reqLevel":10,"side":2,"category":3521}
+{"id":9839,"name":"Overlord Gorefist","level":10,"reqLevel":10,"side":1,"category":3521}
+{"id":9847,"name":"A Spirit Ally?","level":10,"reqLevel":10,"side":2,"category":3521}
+{"id":9848,"name":"Secrets of the Daggerfen","level":10,"reqLevel":10,"side":1,"category":3521}
 {"id":9851,"name":"Clefthoof Mastery","level":15,"reqLevel":15,"side":3,"category":3518}
+{"id":9852,"name":"The Ultimate Bloodsport","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9853,"name":"Gurok the Usurper","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9856,"name":"Windroc Mastery","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9859,"name":"Talbuk Mastery","level":15,"reqLevel":15,"side":3,"category":3518}
@@ -424,9 +483,18 @@
 {"id":9885,"name":"Membership Benefits","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9886,"name":"Membership Benefits","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":9887,"name":"Membership Benefits","level":15,"reqLevel":15,"side":3,"category":3518}
+{"id":9896,"name":"Blacksting's Bane","level":10,"reqLevel":10,"side":1,"category":3521}
+{"id":9898,"name":"The Respect of Another","level":10,"reqLevel":10,"side":2,"category":3521}
 {"id":9900,"name":"Gava'xi","level":15,"reqLevel":15,"side":3,"category":3518}
+{"id":9901,"name":"Unfinished Business","level":10,"reqLevel":10,"side":1,"category":3521}
 {"id":9902,"name":"The Terror of Marshlight Lake","level":10,"reqLevel":10,"side":1,"category":3521}
+{"id":9903,"name":"The Biggest of Them All","level":10,"reqLevel":10,"side":2,"category":3521}
 {"id":9904,"name":"Pursuing Terrorclaw","level":10,"reqLevel":10,"side":2,"category":3521}
+{"id":9905,"name":"Maktu's Revenge","level":10,"reqLevel":10,"side":1,"category":3521}
+{"id":9907,"name":"An Audacious Advance","level":15,"reqLevel":15,"side":2,"category":3518}
+{"id":9916,"name":"Bleeding Hollow Supply Crates","level":15,"reqLevel":15,"side":2,"category":3518}
+{"id":9922,"name":"The Twin Clefts of Nagrand","level":15,"reqLevel":15,"side":1,"category":3518}
+{"id":9924,"name":"Corki's Gone Missing Again!","level":15,"reqLevel":15,"side":1,"category":3518}
 {"id":9933,"name":"Message to Telaar","level":15,"reqLevel":15,"side":1,"category":3518}
 {"id":9934,"name":"Message to Garadar","level":15,"reqLevel":15,"side":2,"category":3518}
 {"id":9937,"name":"WANTED: Durn the Hungerer","level":15,"reqLevel":15,"side":2,"category":3518}
@@ -455,36 +523,429 @@
 {"id":10043,"name":"Kill the Shadow Council!","level":15,"reqLevel":15,"side":2,"category":3519}
 {"id":10051,"name":"Escape from Firewing Point!","level":15,"reqLevel":15,"side":1,"category":3519}
 {"id":10052,"name":"Escape from Firewing Point!","level":15,"reqLevel":15,"side":2,"category":3519}
+{"id":10055,"name":"Waste Not, Want Not","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":10057,"name":"Looking to the Leadership","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":10074,"name":"Oshu'gun Crystal Powder","level":15,"reqLevel":15,"side":2,"category":3518}
 {"id":10075,"name":"Oshu'gun Crystal Powder","level":15,"reqLevel":15,"side":2,"category":3518}
 {"id":10076,"name":"Oshu'gun Crystal Powder","level":15,"reqLevel":15,"side":1,"category":3518}
 {"id":10077,"name":"Oshu'gun Crystal Powder","level":15,"reqLevel":15,"side":1,"category":3518}
+{"id":10078,"name":"Laying Waste to the Unwanted","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":10086,"name":"I Work... For the Horde!","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10087,"name":"Burn It Up... For the Horde!","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10096,"name":"Saving the Sporeloks","level":10,"reqLevel":10,"side":3,"category":3521}
 {"id":10099,"name":"The Mastermind","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":10106,"name":"Hellfire Fortifications","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":10110,"name":"Hellfire Fortifications","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10111,"name":"Bring Me The Egg!","level":15,"reqLevel":15,"side":3,"category":3518}
 {"id":10112,"name":"A Personal Favor","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10123,"name":"Felspark Ravine","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10129,"name":"Mission: Gateways Murketh and Shaadraz","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10142,"name":"The Path of Anguish","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":10144,"name":"Disrupt Their Reinforcements","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":10146,"name":"Mission: The Murketh and Shaadraz Gateways","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":10161,"name":"In Case of Emergency...","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10162,"name":"Mission: The Abyssal Shelf","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10163,"name":"Mission: The Abyssal Shelf","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":10172,"name":"There Is No Hope","level":15,"reqLevel":15,"side":2,"category":3518}
+{"id":10176,"name":"Ar'kelos the Guardian","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10185,"name":"A Fate Worse Than Death","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10186,"name":"You're Hired!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10188,"name":"The Sigil of Krasus","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10191,"name":"Mark V is Alive!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10198,"name":"Information Gathering","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10199,"name":"That Little Extra Kick","level":25,"reqLevel":25,"side":3,"category":3523}
 {"id":10201,"name":"And Now, the Moment of Truth","level":15,"reqLevel":15,"side":2,"category":3519}
+{"id":10208,"name":"Disrupt Their Reinforcements","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10221,"name":"Dr. Boom!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10223,"name":"Down With Daellis","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10226,"name":"Elemental Power Extraction","level":25,"reqLevel":25,"side":3,"category":3523}
 {"id":10236,"name":"Outland Sucks!","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10238,"name":"How to Serve Goblins","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10240,"name":"Building a Perimeter","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10253,"name":"Levixus the Soul Caller","level":15,"reqLevel":15,"side":3,"category":3790}
 {"id":10255,"name":"Testing the Antidote","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10258,"name":"Honor the Fallen","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10261,"name":"WANTED: Annihilator Servo!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10274,"name":"Securing the Celestial Ridge","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10280,"name":"Special Delivery to Shattrath City","level":25,"reqLevel":25,"side":3,"category":3703}
+{"id":10293,"name":"Hitting the Motherlode","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10295,"name":"From the Abyss","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10297,"name":"The Opening of the Dark Portal","level":25,"reqLevel":25,"side":3,"category":2366}
 {"id":10303,"name":"The Blood Elves","level":1,"reqLevel":1,"side":1,"category":6456}
+{"id":10310,"name":"Sabotage the Warp-Gate!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10313,"name":"Measuring Warp Energies","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10318,"name":"Dealing with the Overmaster","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10320,"name":"Destroy Naberius!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10323,"name":"Shutting Down Manaforge Ara","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10324,"name":"The Great Moongraze Hunt","level":1,"reqLevel":1,"side":1,"category":3524}
+{"id":10332,"name":"Master Smith Rhonsus","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10335,"name":"Surveying the Ruins","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10337,"name":"When the Cows Come Home","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10341,"name":"Kick Them While They're Down","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10345,"name":"The Flesh Lies...","level":25,"reqLevel":25,"side":3,"category":3523}
 {"id":10350,"name":"Behomat","level":1,"reqLevel":1,"side":1,"category":-81}
+{"id":10351,"name":"Natural Remedies","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10353,"name":"Arconus the Insatiable","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10365,"name":"Shutting Down Manaforge Ara","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10381,"name":"Aldor No More","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10406,"name":"Delivering the Message","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10409,"name":"Deathblow to the Legion","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10413,"name":"The Horrors of Pollution","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10416,"name":"Synthesis of Power","level":15,"reqLevel":15,"side":3,"category":3703}
+{"id":10419,"name":"Arcane Tomes","level":15,"reqLevel":15,"side":3,"category":3703}
+{"id":10420,"name":"A Cleansing Light","level":15,"reqLevel":15,"side":3,"category":3703}
+{"id":10421,"name":"Fel Armaments","level":15,"reqLevel":15,"side":3,"category":3703}
+{"id":10425,"name":"Escape from the Staging Grounds","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10435,"name":"Retrieving the Goods","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10439,"name":"Dimensius the All-Devouring","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10440,"name":"Success!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10446,"name":"The Final Code","level":15,"reqLevel":15,"side":1,"category":3519}
+{"id":10447,"name":"The Final Code","level":15,"reqLevel":15,"side":2,"category":3519}
+{"id":10450,"name":"Bonechewer Blood","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10451,"name":"Escape from Coilskar Cistern","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10457,"name":"Protecting Our Own","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10460,"name":"Defender's Pledge","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10461,"name":"Restorer's Pledge","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10462,"name":"Champion's Pledge","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10463,"name":"Sage's Pledge","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10464,"name":"Sage's Vow","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10465,"name":"Restorer's Vow","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10466,"name":"Champion's Vow","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10467,"name":"Defender's Vow","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10468,"name":"Sage's Oath","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10469,"name":"Restorer's Oath","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10470,"name":"Champion's Oath","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10471,"name":"Defender's Oath","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10472,"name":"Sage's Covenant","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10473,"name":"Restorer's Covenant","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10474,"name":"Champion's Covenant","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10475,"name":"Defender's Covenant","level":30,"reqLevel":30,"side":3,"category":3606}
+{"id":10481,"name":"Enraged Spirits of Air","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10482,"name":"Fel Orc Scavengers","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":10488,"name":"Protecting Our Own","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10489,"name":"Felling an Ancient Tree","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10504,"name":"The Bladespire Ogres","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10505,"name":"The Bloodmaul Ogres","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10507,"name":"Turning Point","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10510,"name":"Into the Draenethyst Mine","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10514,"name":"I Was A Lot Of Things...","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10518,"name":"Planting the Banner","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10523,"name":"The Cipher of Damnation - The First Fragment Recovered","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10526,"name":"The Thunderspike","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10541,"name":"The Cipher of Damnation - The Second Fragment Recovered","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10544,"name":"A Curse Upon Both of Your Clans!","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10564,"name":"Blast the Infernals!","level":25,"reqLevel":25,"side":1,"category":3520}
+{"id":10579,"name":"The Cipher of Damnation - The Third Fragment Recovered","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10588,"name":"The Cipher of Damnation","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10594,"name":"Gauging the Resonant Frequency","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10598,"name":"Blast the Infernals!","level":25,"reqLevel":25,"side":2,"category":3520}
+{"id":10607,"name":"Whispers of the Raven God","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10609,"name":"What Came First, the Drake or the Egg?","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10620,"name":"Ridgespine Menace","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10626,"name":"Capture the Weapons","level":25,"reqLevel":25,"side":1,"category":3520}
+{"id":10627,"name":"Capture the Weapons","level":25,"reqLevel":25,"side":2,"category":3520}
 {"id":10629,"name":"Shizz Work","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10630,"name":"Beneath Thrallmar","level":10,"reqLevel":10,"side":3,"category":3483}
+{"id":10632,"name":"Cutting Your Teeth","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10639,"name":"Teron Gorefiend, I am...","level":25,"reqLevel":25,"side":2,"category":3520}
+{"id":10645,"name":"Teron Gorefiend, I am...","level":25,"reqLevel":25,"side":1,"category":3520}
+{"id":10647,"name":"WANTED: Uvuros, Scourge of Shadowmoon","level":25,"reqLevel":25,"side":2,"category":3520}
+{"id":10648,"name":"WANTED: Uvuros, Scourge of Shadowmoon","level":25,"reqLevel":25,"side":1,"category":3520}
+{"id":10651,"name":"Varedis Must Be Stopped","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10657,"name":"Ride the Lightning","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10675,"name":"Show Them Gnome Mercy!","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10679,"name":"Quenching the Blade","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10690,"name":"The Den Mother","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10692,"name":"Varedis Must Be Stopped","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10704,"name":"How to Break Into the Arcatraz","level":25,"reqLevel":25,"side":3,"category":3845}
+{"id":10708,"name":"Akama's Promise","level":25,"reqLevel":25,"category":3520}
+{"id":10713,"name":"...and a Time for Action","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10715,"name":"Into the Churning Gulch","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10723,"name":"Gorgrom the Dragon-Eater","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10729,"name":"Path of the Violet Mage","side":3,"category":3457}
+{"id":10730,"name":"Path of the Violet Restorer","side":3,"category":3457}
+{"id":10731,"name":"Path of the Violet Assassin","side":3,"category":3457}
+{"id":10732,"name":"Path of the Violet Protector","side":3,"category":3457}
+{"id":10742,"name":"Showdown","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10744,"name":"News of Victory","level":25,"reqLevel":25,"side":1,"category":3520}
+{"id":10745,"name":"News of Victory","level":25,"reqLevel":25,"side":2,"category":3520}
+{"id":10747,"name":"Whelps of the Wyrmcult","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10748,"name":"Maxnar Must Die!","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10769,"name":"Dissension Amongst the Ranks...","level":25,"reqLevel":25,"side":2,"category":3520}
+{"id":10771,"name":"From the Ashes","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10776,"name":"Dissension Amongst the Ranks...","level":25,"reqLevel":25,"side":1,"category":3520}
+{"id":10781,"name":"Battle of the Crimson Watch","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10784,"name":"Crush the Bloodmaul Camp","level":20,"reqLevel":20,"side":2,"category":3522}
 {"id":10791,"name":"Welcoming the Wolf Spirit","level":15,"reqLevel":15,"side":2,"category":3519}
+{"id":10792,"name":"Zeth'Gor Must Burn!","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10796,"name":"Crush the Bloodmaul Camp!","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10799,"name":"Into the Churning Gulch","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10802,"name":"Gorgrom the Dragon-Eater","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10806,"name":"Showdown","level":20,"reqLevel":20,"side":1,"category":3522}
+{"id":10808,"name":"Thwart the Dark Conclave","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10816,"name":"Reclaiming Holy Grounds","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10817,"name":"The Great Retribution","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":10821,"name":"You're Fired!","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10830,"name":"Exorcising the Trees","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10838,"name":"The Demoniac Scryer","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10845,"name":"Slay the Brood Mother","level":20,"reqLevel":20,"side":2,"category":3522}
 {"id":10847,"name":"The Eyes of Skettis","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10848,"name":"Veil Rhaze: Unliving Evil","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10852,"name":"Missing Friends","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10853,"name":"Spirit Calling","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10857,"name":"Teleport This!","level":25,"reqLevel":25,"side":3,"category":3523}
+{"id":10860,"name":"Mok'Nathal Treats","level":20,"reqLevel":20,"side":2,"category":3522}
 {"id":10861,"name":"Veil Lithic: Preemptive Strike","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10867,"name":"There Can Be Only One Response","level":20,"reqLevel":20,"side":2,"category":3522}
+{"id":10870,"name":"Ally of the Netherwing","level":25,"reqLevel":25,"side":3,"category":3520}
 {"id":10874,"name":"Veil Shalas: Signal Fires","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10876,"name":"The Foot of the Citadel","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":10879,"name":"The Skettis Offensive","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10881,"name":"The Shadow Tomb","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10887,"name":"Escaping the Tomb","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10888,"name":"Trial of the Naaru: Magtheridon","level":30,"reqLevel":30,"side":3,"category":3836}
+{"id":10898,"name":"Skywing","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10912,"name":"The Hound-Master","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":10915,"name":"The Fallen Exarch","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10930,"name":"The Big Bone Worm","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":10937,"name":"Drill the Drillmaster","level":10,"reqLevel":10,"side":1,"category":3483}
+{"id":10938,"name":"Darkmoon Blessings Deck","level":1,"side":3,"category":-364}
+{"id":10939,"name":"Darkmoon Storms Deck","level":1,"reqLevel":1,"side":3,"category":-364}
+{"id":10940,"name":"Darkmoon Furies Deck","level":1,"reqLevel":1,"side":3,"category":-364}
+{"id":10941,"name":"Darkmoon Lunacy Deck","level":1,"reqLevel":1,"side":3,"category":-364}
+{"id":10959,"name":"The Fall of the Betrayer","level":30,"reqLevel":30,"side":3,"category":3959}
+{"id":10966,"name":"Back to the Orphanage","level":10,"reqLevel":10,"side":1,"category":-1002}
+{"id":10967,"name":"Back to the Orphanage","level":10,"reqLevel":10,"side":2,"category":-1002}
+{"id":10974,"name":"Stasis Chambers of Bash'ir","level":25,"reqLevel":25,"side":3,"category":3522}
+{"id":10975,"name":"Purging the Chambers of Bash'ir","level":25,"reqLevel":25,"side":3,"category":3522}
+{"id":10981,"name":"Nexus-Prince Shaffar's Personal Chamber","level":25,"reqLevel":25,"side":3,"category":3792}
+{"id":10982,"name":"The Eye of Haramad","level":25,"reqLevel":25,"side":3,"category":3522}
+{"id":10985,"name":"A Distraction for Akama","level":30,"reqLevel":30,"side":3,"category":3520}
+{"id":11002,"name":"The Fall of Magtheridon","level":30,"reqLevel":30,"side":1,"category":3836}
+{"id":11003,"name":"The Fall of Magtheridon","level":30,"reqLevel":30,"side":2,"category":3836}
+{"id":11004,"name":"World of Shadows","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":11006,"name":"More Shadow Dust","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":11007,"name":"Kael'thas and the Verdant Sphere","level":30,"reqLevel":30,"side":3,"category":3842}
+{"id":11023,"name":"Bomb Them Again!","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":11031,"name":"Archmage No More","level":1,"reqLevel":1,"side":3,"category":3457}
+{"id":11032,"name":"Protector No More","level":1,"reqLevel":1,"side":3,"category":3457}
+{"id":11033,"name":"Assassin No More","level":1,"reqLevel":1,"side":3,"category":3457}
+{"id":11034,"name":"Restorer No More","level":1,"reqLevel":1,"side":3,"category":3457}
+{"id":11041,"name":"A Job Unfinished...","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11051,"name":"Banish More Demons","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":11053,"name":"Rise, Overseer!","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11066,"name":"Wrangle More Aether Rays!","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":11071,"name":"Dragonmaw Race: Captain Skyshatter","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11072,"name":"Adversarial Blood","level":15,"reqLevel":15,"category":3519}
+{"id":11074,"name":"Tokens of the Descendants","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":11080,"name":"The Relic's Emanation","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":11084,"name":"Stand Tall, Captain!","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11090,"name":"Subdue the Subduer","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11091,"name":"A Special Thank You","level":20,"reqLevel":20,"side":3,"category":3522}
+{"id":11092,"name":"Hail, Commander!","level":25,"reqLevel":25,"side":3,"category":3520}
 {"id":11093,"name":"Hungry Nether Rays","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":11103,"name":"Sage No More","level":30,"reqLevel":30,"side":3,"category":1941}
+{"id":11104,"name":"Restorer No More","level":30,"reqLevel":30,"side":3,"category":1941}
+{"id":11105,"name":"Champion No More","level":30,"reqLevel":30,"side":3,"category":1941}
+{"id":11106,"name":"Defender No More","level":30,"reqLevel":30,"side":3,"category":1941}
+{"id":11109,"name":"Jorus the Cobalt Netherwing Drake","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11110,"name":"Malfas the Purple Netherwing Drake","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11111,"name":"Onyxien the Onyx Netherwing Drake","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11112,"name":"Suraku the Azure Netherwing Drake","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11113,"name":"Voranaku the Violet Netherwing Drake","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11114,"name":"Zoya the Veridian Netherwing Drake","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11117,"name":"Catch the Wild Wolpertinger!","level":1,"reqLevel":1,"side":1,"category":-370}
+{"id":11131,"name":"Stop the Fires!","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":11155,"name":"Shoveltusk Soup Again?","level":10,"reqLevel":10,"side":1,"category":495}
 {"id":11219,"name":"Stop the Fires!","level":10,"reqLevel":10,"side":2,"category":-1003}
 {"id":11242,"name":"Free at Last!","level":25,"reqLevel":25,"side":1,"category":-1003}
+{"id":11360,"name":"Fire Brigade Practice","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":11361,"name":"Fire Training","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":11364,"name":"WANTED: Shattered Hand Centurions","level":20,"reqLevel":20,"side":3,"category":3714}
+{"id":11371,"name":"WANTED: Coilfang Myrmidons","level":20,"reqLevel":20,"side":3,"category":3715}
+{"id":11376,"name":"WANTED: Malicious Instructors","level":20,"reqLevel":20,"side":3,"category":3789}
+{"id":11377,"name":"Revenge is Tasty","level":30,"reqLevel":30,"side":3,"category":-304}
+{"id":11379,"name":"Super Hot Stew","level":30,"reqLevel":30,"side":3,"category":-304}
+{"id":11380,"name":"Manalicious","level":30,"reqLevel":30,"side":3,"category":-304}
+{"id":11381,"name":"Soup for the Soul","level":30,"reqLevel":30,"side":3,"category":-304}
+{"id":11383,"name":"WANTED: Rift Lords","level":25,"reqLevel":25,"side":3,"category":2366}
+{"id":11385,"name":"WANTED: Sunseeker Channelers","level":20,"reqLevel":20,"side":3,"category":3847}
+{"id":11387,"name":"WANTED: Tempest-Forge Destroyers","level":20,"reqLevel":20,"side":3,"category":3849}
+{"id":11389,"name":"WANTED: Arcatraz Sentinels","level":25,"reqLevel":25,"side":3,"category":3848}
 {"id":11390,"name":"I've Got a Flying Machine!","level":10,"reqLevel":10,"side":1,"category":495}
 {"id":11391,"name":"Steel Gate Patrol","level":10,"reqLevel":10,"side":1,"category":495}
 {"id":11403,"name":"Free at Last!","level":25,"reqLevel":25,"side":2,"category":-1003}
+{"id":11431,"name":"Catch the Wild Wolpertinger!","level":1,"reqLevel":1,"side":2,"category":-370}
+{"id":11439,"name":"Fire Brigade Practice","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":11440,"name":"Fire Brigade Practice","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":11441,"name":"Brewfest!","level":1,"reqLevel":1,"side":1,"category":-370}
+{"id":11446,"name":"Brewfest!","level":1,"reqLevel":1,"side":2,"category":-370}
+{"id":11449,"name":"Fire Training","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":11450,"name":"Fire Training","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":11467,"name":"Dead Man's Debt","level":10,"reqLevel":10,"side":3,"category":495}
+{"id":11500,"name":"WANTED: Sisters of Torment","level":25,"reqLevel":25,"side":3,"category":4131}
+{"id":11515,"name":"Blood for Blood","level":25,"reqLevel":25,"side":3,"category":3483}
+{"id":11528,"name":"A Winter Veil Gift","level":10,"reqLevel":10,"side":1,"category":-1001}
+{"id":11544,"name":"Ata'mal Armaments","level":25,"reqLevel":25,"side":3,"category":3520}
+{"id":11546,"name":"Open for Business","level":25,"reqLevel":25,"side":3,"category":4080}
+{"id":11554,"name":"A Friend in the Frontlines","level":25,"reqLevel":25,"side":3,"category":4080}
+{"id":11555,"name":"Honored by Your Allies","level":25,"reqLevel":25,"side":3,"category":4080}
+{"id":11556,"name":"Revered in the Field of Battle","level":25,"reqLevel":25,"side":3,"category":4080}
+{"id":11557,"name":"Exalted Among All Combatants","level":25,"reqLevel":25,"side":3,"category":4080}
+{"id":11580,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11581,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11583,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11584,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11657,"name":"Torch Catching","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11731,"name":"Torch Tossing","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11732,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11734,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11735,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11736,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11737,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11738,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11739,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11740,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11741,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11742,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11743,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11744,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11745,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11746,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11747,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11748,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11749,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11750,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11751,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11752,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11753,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11754,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11755,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11756,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11757,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11758,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11759,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11760,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11761,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11762,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11763,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11764,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11765,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11766,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11767,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11768,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11769,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11770,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11771,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11772,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11773,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11774,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11775,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11776,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11777,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11778,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11779,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11780,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11781,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11782,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11783,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11784,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11785,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11786,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11787,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
 {"id":11789,"name":"A Soldier in Need","level":10,"reqLevel":10,"side":1,"category":3537}
+{"id":11799,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11800,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11801,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11802,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11803,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11804,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11805,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11806,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11807,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11808,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11809,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11810,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11811,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11812,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11813,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11814,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11815,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11816,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11817,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11818,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11819,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11820,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11821,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11822,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11823,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11824,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11825,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11826,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11827,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11828,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11829,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11830,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11831,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11832,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11833,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11834,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11835,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11836,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11837,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11838,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11839,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11840,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11841,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11842,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11843,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11844,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11845,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11846,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11847,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11848,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11849,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11850,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11851,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11852,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11853,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11854,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11855,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11856,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11857,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11858,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11859,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11860,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11861,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11862,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11863,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":11875,"name":"Gaining the Advantage","level":25,"reqLevel":25,"side":3,"category":3703}
+{"id":11885,"name":"Adversarial Blood","level":15,"reqLevel":15,"side":3,"category":3519}
+{"id":11886,"name":"Unusual Activity","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11891,"name":"An Innocent Disguise","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11917,"name":"Striking Back","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11921,"name":"More Torch Tossing","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11922,"name":"Torch Tossing","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11923,"name":"Torch Catching","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11924,"name":"More Torch Catching","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11925,"name":"More Torch Catching","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11926,"name":"More Torch Tossing","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":11933,"name":"Stealing the Exodar's Flame","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":11935,"name":"Stealing Silvermoon's Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11947,"name":"Striking Back","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11948,"name":"Striking Back","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11952,"name":"Striking Back","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11953,"name":"Striking Back","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11954,"name":"Striking Back","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":11964,"name":"Incense for the Summer Scorchlings","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11966,"name":"Incense for the Festival Scorchlings","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11970,"name":"The Master of Summer Lore","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":11971,"name":"The Spinner of Summer Tales","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":11972,"name":"Shards of Ahune","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":12133,"name":"Smash the Pumpkin","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":12135,"name":"\"Let the Fires Come!\"","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":12139,"name":"\"Let the Fires Come!\"","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":12155,"name":"Smash the Pumpkin","level":10,"reqLevel":10,"side":2,"category":-1003}
 {"id":12622,"name":"The Leaders at Jin'Alai","level":20,"reqLevel":20,"side":3,"category":66}
 {"id":13012,"name":"Sardis the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":13013,"name":"Beldak the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
@@ -515,6 +976,40 @@
 {"id":13409,"name":"Hellfire Fortifications","level":10,"reqLevel":10,"side":2,"category":3483}
 {"id":13410,"name":"Hellfire Fortifications","level":10,"reqLevel":10,"side":1,"category":3483}
 {"id":13411,"name":"Hellfire Fortifications","level":10,"reqLevel":10,"side":2,"category":3483}
+{"id":13429,"name":"A Distraction for Akama","level":30,"reqLevel":30,"side":3,"category":3520}
+{"id":13430,"name":"Trial of the Naaru: Magtheridon","level":30,"reqLevel":30,"side":3,"category":3836}
+{"id":13440,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13441,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13442,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13443,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13444,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13445,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13446,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13447,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13449,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13450,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13451,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13453,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13454,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13455,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13457,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13458,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13485,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13486,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13487,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13488,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13489,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13490,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13491,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13492,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":13493,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13494,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13495,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13496,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13497,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13498,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13499,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":13500,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":13827,"name":"Treasure!","level":1,"reqLevel":1,"category":-101}
 {"id":14348,"name":"You Can't Take 'Em Alone","level":1,"reqLevel":1,"side":1,"category":4714}
 {"id":14395,"name":"Gasping for Breath","level":1,"reqLevel":1,"side":1,"category":4714}
@@ -553,6 +1048,8 @@
 {"id":26380,"name":"Bound for Kharanos","level":1,"reqLevel":1,"side":1,"category":1}
 {"id":26390,"name":"Ending the Invasion!","level":1,"reqLevel":1,"side":1,"category":6170}
 {"id":26391,"name":"Extinguishing Hope","level":1,"reqLevel":1,"side":1,"category":6170}
+{"id":26445,"name":"Never Again!","level":7,"reqLevel":7,"side":1,"category":331}
+{"id":26449,"name":"Never Again!","level":7,"reqLevel":7,"side":2,"category":331}
 {"id":26466,"name":"Ruuzel","level":7,"reqLevel":7,"side":1,"category":331}
 {"id":26468,"name":"The Branch of Cenarius","level":7,"reqLevel":7,"side":1,"category":331}
 {"id":26472,"name":"Insane Druids","level":7,"reqLevel":7,"side":1,"category":331}
@@ -578,11 +1075,29 @@
 {"id":27124,"name":"Unfinished Gordok Business","level":15,"reqLevel":15,"category":2557}
 {"id":27183,"name":"Marsh Frog Legs","level":15,"reqLevel":15,"side":3,"category":15}
 {"id":27186,"name":"Jarl Needs a Blade","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27190,"name":"Cleansing Witch Hill","level":15,"reqLevel":15,"side":3,"category":15}
 {"id":27191,"name":"Hungry as an Ogre!","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27213,"name":"The End of the Deserters","level":15,"reqLevel":15,"side":1,"category":15}
 {"id":27220,"name":"Nat's Bargain","level":15,"reqLevel":15,"side":1,"category":15}
+{"id":27222,"name":"Take Down Tethyr!","level":15,"reqLevel":15,"side":1,"category":15}
+{"id":27237,"name":"Recover the Cargo!","level":15,"reqLevel":15,"side":1,"category":15}
+{"id":27239,"name":"Survey Alcaz Island","level":15,"reqLevel":15,"side":1,"category":15}
+{"id":27243,"name":"Unleash the Raptors","level":15,"reqLevel":15,"side":1,"category":15}
 {"id":27261,"name":"Questioning Reethe","level":15,"reqLevel":15,"side":2,"category":15}
+{"id":27291,"name":"Peace at Last","level":15,"reqLevel":15,"side":1,"category":15}
+{"id":27292,"name":"Return to Krog","level":15,"reqLevel":15,"side":2,"category":15}
+{"id":27294,"name":"More than Coincidence","level":15,"reqLevel":15,"side":2,"category":15}
+{"id":27297,"name":"Justice Dispensed","level":15,"reqLevel":15,"side":2,"category":15}
+{"id":27339,"name":"The Reagent Thief","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27340,"name":"Direhorn Raiders","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27347,"name":"Corrosion Prevention","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27411,"name":"Challenge to the Black Flight","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27412,"name":"WANTED: Goreclaw the Ravenous","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27413,"name":"Catch a Dragon by the Tail","level":15,"reqLevel":15,"side":3,"category":15}
+{"id":27427,"name":"Arms of the Grimtotems","level":15,"reqLevel":15,"side":1,"category":15}
 {"id":28058,"name":"Look at the Size of It!","level":15,"reqLevel":15,"side":3,"category":51}
 {"id":28338,"name":"Deadwood of the North","level":15,"reqLevel":15,"side":3,"category":361}
+{"id":28472,"name":"Words of the High Chief","level":15,"reqLevel":15,"side":3,"category":618}
 {"id":28473,"name":"Weapons of Darkness","level":20,"reqLevel":20,"side":2,"category":1584}
 {"id":28522,"name":"Winterfall Activity","level":15,"reqLevel":15,"side":3,"category":618}
 {"id":28713,"name":"The Balance of Nature","level":1,"reqLevel":1,"side":1,"category":6450}
@@ -601,8 +1116,51 @@
 {"id":28797,"name":"They Sent Assassins","level":1,"reqLevel":1,"side":1,"category":6170}
 {"id":28879,"name":"Back To The Orphanage","level":10,"reqLevel":10,"side":3,"category":-1002}
 {"id":28880,"name":"Back To The Orphanage","level":10,"reqLevel":10,"side":3,"category":-1002}
+{"id":28910,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28911,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28912,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28913,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28914,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28915,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28916,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28917,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28918,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28919,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28920,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28921,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28922,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28923,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28924,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28925,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28926,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28927,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28928,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28929,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28930,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28931,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28932,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28933,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28943,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28944,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28945,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28946,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28947,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28948,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":28949,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":28950,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":29030,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":29031,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
 {"id":29034,"name":"They Grow Up So Fast","level":15,"reqLevel":15,"side":1,"category":618}
+{"id":29036,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":29054,"name":"Stink Bombs Away!","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":29075,"name":"A Time to Gain","level":10,"reqLevel":10,"side":1,"category":-1003}
 {"id":29081,"name":"They Sent Assassins","level":1,"reqLevel":1,"side":1,"category":6170}
+{"id":29144,"name":"Clean Up in Stormwind","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":29371,"name":"A Time to Lose","level":10,"reqLevel":10,"side":1,"category":-1003}
+{"id":29374,"name":"Stink Bombs Away!","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":29375,"name":"Clean Up in Undercity","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":29376,"name":"A Time to Build Up","level":10,"reqLevel":10,"side":2,"category":-1003}
+{"id":29377,"name":"A Time to Break Down","level":10,"reqLevel":10,"side":2,"category":-1003}
 {"id":29527,"name":"War on the Ramparts","level":10,"reqLevel":10,"side":2,"category":3562}
 {"id":29528,"name":"War on the Ramparts","level":10,"reqLevel":10,"side":1,"category":3562}
 {"id":29536,"name":"Heart of Rage","level":10,"reqLevel":10,"side":2,"category":3713}
@@ -610,10 +1168,15 @@
 {"id":29539,"name":"Heart of Rage","level":10,"reqLevel":10,"side":1,"category":3713}
 {"id":29540,"name":"The Breaker","level":10,"reqLevel":10,"side":1,"category":3713}
 {"id":29565,"name":"The Heart of the Matter","level":10,"reqLevel":10,"side":3,"category":3717}
+{"id":29567,"name":"Stalk the Stalker","level":10,"reqLevel":10,"side":3,"category":3716}
+{"id":29599,"name":"Escape from Durnholde","level":15,"reqLevel":15,"side":3,"category":2367}
+{"id":29641,"name":"The Soul Devices","level":20,"reqLevel":20,"side":3,"category":3789}
+{"id":29644,"name":"Into the Heart of the Labyrinth","level":20,"reqLevel":20,"side":3,"category":3789}
 {"id":29649,"name":"How to Save a Life","level":20,"reqLevel":20,"side":1,"category":3714}
 {"id":29650,"name":"Fel Ember","level":20,"reqLevel":20,"side":2,"category":3714}
 {"id":29653,"name":"The Will of the Warchief","level":20,"reqLevel":20,"side":2,"category":3714}
 {"id":29654,"name":"Turning the Tide","level":20,"reqLevel":20,"side":1,"category":3714}
+{"id":29681,"name":"Maximum Security Breakout","level":25,"reqLevel":25,"side":3,"category":3848}
 {"id":29734,"name":"Deepforge the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":29735,"name":"Stonebrand the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":29736,"name":"Darkfeather the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
@@ -624,6 +1187,18 @@
 {"id":29741,"name":"Sekhemi the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":29742,"name":"Menkhaf the Elder","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":31144,"name":"They Sent Assassins","level":1,"reqLevel":1,"side":1,"category":6170}
+{"id":32435,"name":"Second Place","level":1,"reqLevel":1,"side":3,"category":-101}
+{"id":32436,"name":"Third Place","level":1,"reqLevel":1,"side":3,"category":-101}
+{"id":32496,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":32497,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":32498,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":32499,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":32500,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":32501,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":32502,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":32503,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":32509,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":32510,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
 {"id":37112,"name":"Rest and Relaxation","level":1,"reqLevel":1,"side":1,"category":12}
 {"id":37175,"name":"Craig's Test Quest Again!","level":1,"reqLevel":1,"side":3,"category":22}
 {"id":37439,"name":"Thirst Unending","level":1,"reqLevel":1,"side":2,"category":6455}
@@ -631,9 +1206,38 @@
 {"id":37443,"name":"Solanian's Belongings","level":1,"reqLevel":1,"side":3,"category":6455}
 {"id":37444,"name":"Inoculation","level":1,"reqLevel":1,"side":1,"category":6456}
 {"id":37445,"name":"Spare Parts","level":1,"reqLevel":1,"side":1,"category":6456}
+{"id":44570,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44571,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44572,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44573,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44574,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44575,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44576,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44577,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":44578,"name":"Honor the Flame","level":1,"reqLevel":1,"category":-369}
+{"id":44579,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":44580,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":44582,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":44583,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":44613,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":44614,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":44624,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":44627,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
 {"id":44765,"name":"Stranglethorn Fishing Extravaganza","level":1,"reqLevel":1,"side":3,"category":-101}
 {"id":53865,"name":"Return to the Orphanage","level":10,"reqLevel":10,"side":1,"category":-1002}
 {"id":53971,"name":"Return to the Hall of Castes","level":10,"reqLevel":10,"side":2,"category":-1002}
+{"id":54736,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":54737,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":54739,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":54741,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":54742,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":54743,"name":"Honor the Flame","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":54744,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":54745,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":54746,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":54747,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":54749,"name":"Desecrate this Fire!","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":54750,"name":"Honor the Flame","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":55174,"name":"Cooking Meat","level":1,"reqLevel":1,"side":1,"category":10424}
 {"id":56842,"name":"Lunar Preservation","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":57638,"name":"Korrak the Bloodrager","level":10,"reqLevel":10,"side":1,"category":-575}
@@ -666,6 +1270,15 @@
 {"id":73861,"name":"Elder Razlok","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":75166,"name":"In Need of Many Primal Foci","level":10,"reqLevel":10,"side":3,"category":13862}
 {"id":75167,"name":"In Need of Many Concentrated Primal Foci","level":10,"reqLevel":10,"side":3,"category":13862}
+{"id":75398,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":75617,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":75640,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":75645,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":75647,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":75650,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":76072,"name":"Shades of Scarlet","level":10,"reqLevel":10,"side":3,"category":-1003}
+{"id":76073,"name":"No Laughing Matter","level":10,"reqLevel":10,"side":3,"category":-1003}
+{"id":76074,"name":"The Headless Horseman, Returned","level":10,"reqLevel":10,"side":3,"category":-1003}
 {"id":76257,"name":"Darkmaster's Scourgestone","level":1,"reqLevel":1,"side":3,"category":2057}
 {"id":76268,"name":"Corruptor's Scourgestones","level":1,"reqLevel":1,"side":3,"category":139}
 {"id":76270,"name":"Invader's Scourgestones","level":1,"reqLevel":1,"side":3,"category":139}
@@ -679,6 +1292,10 @@
 {"id":80188,"name":"Preserving in Arenas","level":80,"reqLevel":80,"side":3,"category":14771}
 {"id":80189,"name":"Preserving Teamwork","level":80,"reqLevel":80,"side":3,"category":14771}
 {"id":81638,"name":"Home Is Where the Hearthstone Is","level":10,"reqLevel":10,"side":3,"category":5785}
+{"id":82080,"name":"More Torch Tossing","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":82087,"name":"Torch Tossing","level":1,"reqLevel":1,"side":1,"category":-369}
+{"id":82105,"name":"Torch Tossing","level":1,"reqLevel":1,"side":2,"category":-369}
+{"id":82109,"name":"More Torch Tossing","level":1,"reqLevel":1,"side":2,"category":-369}
 {"id":83366,"name":"The World Awaits","level":80,"reqLevel":80,"side":3,"category":-409}
 {"id":83432,"name":"The Rookery","level":80,"reqLevel":80,"side":3,"category":-441}
 {"id":83436,"name":"Cinderbrew Meadery","level":80,"reqLevel":80,"side":3,"category":-441}
@@ -695,12 +1312,48 @@
 {"id":85936,"name":"Elder Ikk'xataz","level":1,"reqLevel":1,"side":3,"category":-366}
 {"id":86203,"name":"Operation: Floodgate","level":80,"reqLevel":80,"side":3,"category":-441}
 {"id":86651,"name":"[DNT] Test","level":1,"reqLevel":1,"category":0}
+{"id":87342,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":87355,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":87356,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":87357,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
 {"id":87547,"name":"What's Your Specialty?","level":7,"reqLevel":7,"side":1,"category":1519}
 {"id":90840,"name":"What's Your Specialty?","level":7,"reqLevel":7,"side":2,"category":1519}
 {"id":91442,"name":"Eco-Dome Al'dani","level":80,"reqLevel":80,"side":3,"category":-441}
+{"id":92104,"name":"Broomstick Express","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":92106,"name":"Ignite the Skies: Northern Kalimdor","side":3,"category":-369}
+{"id":92185,"name":"The Tale of the Frost Lord","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":92420,"name":"Ignite the Skies: Southern Kalimdor","side":3,"category":-369}
+{"id":92435,"name":"Ignite the Skies: Orgrimmar","side":2,"category":-369}
+{"id":92455,"name":"Specter Inspector","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":92503,"name":"Ignite the Skies: Northern Eastern Kingdoms","side":3,"category":-369}
+{"id":92504,"name":"Ignite the Skies: Southern Eastern Kingdoms","side":3,"category":-369}
+{"id":92535,"name":"Witchbane Truffles","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":92536,"name":"Bewitched Berry Bites","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":92537,"name":"Hexed Honeycombs","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":92555,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":92556,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":92557,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":92558,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":92559,"name":"Honor the Flame","level":1,"reqLevel":1,"side":3,"category":-369}
+{"id":92567,"name":"Drustvar Candy Exchange","level":10,"reqLevel":10,"category":-1003}
+{"id":92568,"name":"Drustvar Candy Exchange","level":10,"reqLevel":10,"category":-1003}
+{"id":92569,"name":"Felwood Candy Exchange","level":10,"reqLevel":10,"category":-1003}
+{"id":92570,"name":"Duskwood Candy Exchange","level":10,"reqLevel":10,"category":-1003}
+{"id":92634,"name":"Midsummer's Journey to Loch Modan","side":2,"category":-369}
+{"id":92635,"name":"Midsummer's Journey to the Barrens","side":1,"category":-369}
+{"id":92711,"name":"Ignite the Skies: Stormwind","side":1,"category":-369}
+{"id":92821,"name":"Ignite the Skies: Silvermoon","side":3,"category":-369}
+{"id":92836,"name":"Reignite the Skies: Stormwind","side":1,"category":-369}
+{"id":92839,"name":"Reignite the Skies: Orgrimmar","side":2,"category":-369}
+{"id":93401,"name":"Howling Honey Drops","level":1,"reqLevel":1,"side":3,"category":-1003}
 {"id":93506,"name":"Enshrouded in Battle","level":90,"reqLevel":90,"side":3,"category":15968}
 {"id":93753,"name":"Magisters' Terrace","level":90,"reqLevel":90,"side":3,"category":-441}
 {"id":93754,"name":"Maisara Caverns","level":90,"reqLevel":90,"side":3,"category":-441}
 {"id":93755,"name":"Den of Nalorakk","level":90,"reqLevel":90,"side":3,"category":-441}
 {"id":95416,"name":"Going Postal","level":90,"reqLevel":90,"side":3,"category":-655}
 {"id":95438,"name":"Lost Animals","level":90,"reqLevel":90,"side":3,"category":-655}
+{"id":95822,"name":"Twisted Vine Licorice","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":95825,"name":"Blighted Core Caramels","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":95827,"name":"Blighted Bloom Bites","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":95828,"name":"Felroot Crunch","level":1,"reqLevel":1,"side":3,"category":-1003}
+{"id":95829,"name":"Rotleaf Wafers","level":1,"reqLevel":1,"side":3,"category":-1003}
