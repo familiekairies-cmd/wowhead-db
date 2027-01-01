@@ -84,7 +84,8 @@
   "uiMapId": 32
  },
  "65": {
-  "name": "Dragonblight"
+  "name": "Dragonblight",
+  "uiMapId": 115
  },
  "66": {
   "name": "Zul'Drak",
@@ -291,7 +292,8 @@
   "name": "Molten Core"
  },
  "2817": {
-  "name": "Crystalsong Forest"
+  "name": "Crystalsong Forest",
+  "uiMapId": 127
  },
  "3277": {
   "name": "Warsong Gulch"
@@ -363,7 +365,8 @@
   "uiMapId": 106
  },
  "3537": {
-  "name": "Borean Tundra"
+  "name": "Borean Tundra",
+  "uiMapId": 114
  },
  "3557": {
   "name": "The Exodar",
@@ -443,7 +446,8 @@
   "name": "Sunwell Plateau"
  },
  "4080": {
-  "name": "Isle of Quel'Danas"
+  "name": "Isle of Quel'Danas",
+  "uiMapId": 122
  },
  "4100": {
   "name": "The Culling of Stratholme"

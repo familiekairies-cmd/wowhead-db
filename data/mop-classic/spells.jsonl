@@ -20,6 +20,7 @@
 {"id":2330,"name":"Minor Healing Potion","skill":[171],"learnedAt":1,"reagents":[[2447,1],[765,1],[3371,1]],"creates":[118,1,1]}
 {"id":2331,"name":"Minor Mana Potion","skill":[171],"learnedAt":25,"reagents":[[785,1],[765,1],[3371,1]],"creates":[2455,1,1]}
 {"id":2332,"name":"Minor Rejuvenation Potion","skill":[171],"learnedAt":40,"reagents":[[785,2],[2447,1],[3371,1]],"creates":[2456,1,1]}
+{"id":2333,"name":"Elixir of Lesser Agility","skill":[171],"learnedAt":140,"reagents":[[3355,1],[2452,1],[3371,1]],"creates":[3390,1,1]}
 {"id":2334,"name":"Elixir of Minor Fortitude","skill":[171],"learnedAt":50,"reagents":[[2449,2],[2447,1],[3371,1]],"creates":[2458,1,1]}
 {"id":2335,"name":"Swiftness Potion","skill":[171],"learnedAt":60,"reagents":[[2452,1],[2450,1],[3371,1]],"creates":[2459,1,1]}
 {"id":2337,"name":"Lesser Healing Potion","skill":[171],"learnedAt":55,"reagents":[[118,1],[2450,1]],"creates":[858,1,1]}
@@ -82,8 +83,13 @@
 {"id":3116,"name":"Coarse Weightstone","skill":[164],"learnedAt":65,"reagents":[[2836,1],[2592,1]],"creates":[3240,1,1]}
 {"id":3117,"name":"Heavy Weightstone","skill":[164],"learnedAt":125,"reagents":[[2838,1],[2592,1]],"creates":[3241,1,1]}
 {"id":3170,"name":"Weak Troll's Blood Elixir","skill":[171],"learnedAt":15,"reagents":[[2447,1],[2449,2],[3371,1]],"creates":[3382,1,1]}
+{"id":3171,"name":"Elixir of Wisdom","skill":[171],"learnedAt":90,"reagents":[[785,1],[2450,2],[3371,1]],"creates":[3383,1,1]}
 {"id":3173,"name":"Lesser Mana Potion","skill":[171],"learnedAt":120,"reagents":[[785,1],[3820,1],[3371,1]],"creates":[3385,1,1]}
+{"id":3174,"name":"Potion of Curing","skill":[171],"learnedAt":120,"reagents":[[1288,1],[2453,1],[3371,1]],"creates":[3386,1,1]}
 {"id":3175,"name":"Limited Invulnerability Potion","skill":[171],"learnedAt":250,"reagents":[[8839,2],[8845,1],[3371,1]],"creates":[3387,1,1]}
+{"id":3176,"name":"Strong Troll's Blood Elixir","skill":[171],"learnedAt":125,"reagents":[[2453,2],[2450,2],[3371,1]],"creates":[3388,1,1]}
+{"id":3177,"name":"Elixir of Defense","skill":[171],"learnedAt":130,"reagents":[[3355,1],[3820,1],[3371,1]],"creates":[3389,1,1]}
+{"id":3188,"name":"Elixir of Ogre's Strength","skill":[171],"learnedAt":150,"reagents":[[2449,1],[3356,1],[3371,1]],"creates":[3391,1,1]}
 {"id":3230,"name":"Elixir of Minor Agility","skill":[171],"learnedAt":50,"reagents":[[2452,1],[765,1],[3371,1]],"creates":[2457,1,1]}
 {"id":3275,"name":"Linen Bandage","skill":[129],"learnedAt":1,"reagents":[[2589,1]],"creates":[1251,1,1]}
 {"id":3276,"name":"Heavy Linen Bandage","skill":[129],"learnedAt":40,"reagents":[[2589,2]],"creates":[2581,1,1]}
@@ -183,6 +189,17 @@
 {"id":3817,"name":"Cured Medium Hide","skill":[165],"learnedAt":100,"reagents":[[4232,1],[4289,1]],"creates":[4233,1,1]}
 {"id":3818,"name":"Cured Heavy Hide","skill":[165],"learnedAt":150,"reagents":[[4235,1],[4289,3]],"creates":[4236,1,1]}
 {"id":3839,"name":"Bolt of Silk Cloth","skill":[197],"learnedAt":125,"reagents":[[4306,4]],"creates":[4305,1,1]}
+{"id":3840,"name":"Heavy Linen Gloves","skill":[197],"learnedAt":35,"reagents":[[2996,2],[2320,1]],"creates":[4307,1,1]}
+{"id":3841,"name":"Green Linen Bracers","skill":[197],"learnedAt":60,"reagents":[[2996,3],[2320,2],[2605,1]],"creates":[4308,1,1]}
+{"id":3842,"name":"Handstitched Linen Britches","skill":[197],"learnedAt":70,"reagents":[[2996,4],[2321,2]],"creates":[4309,1,1]}
+{"id":3843,"name":"Heavy Woolen Gloves","skill":[197],"learnedAt":85,"reagents":[[2997,3],[2321,1]],"creates":[4310,1,1]}
+{"id":3844,"name":"Heavy Woolen Cloak","skill":[197],"learnedAt":100,"reagents":[[2997,3],[2321,2],[5498,2]],"creates":[4311,1,1]}
+{"id":3845,"name":"Soft-soled Linen Boots","skill":[197],"learnedAt":80,"reagents":[[2996,5],[2318,2],[2321,1]],"creates":[4312,1,1]}
+{"id":3847,"name":"Red Woolen Boots","skill":[197],"learnedAt":95,"reagents":[[2997,4],[2318,2],[2321,1],[2604,2]],"creates":[4313,1,1]}
+{"id":3848,"name":"Double-stitched Woolen Shoulders","skill":[197],"learnedAt":110,"reagents":[[2997,3],[2321,2]],"creates":[4314,1,1]}
+{"id":3849,"name":"Reinforced Woolen Shoulders","skill":[197],"learnedAt":120,"reagents":[[2997,6],[2319,2],[2321,2]],"creates":[4315,1,1]}
+{"id":3850,"name":"Heavy Woolen Pants","skill":[197],"learnedAt":110,"reagents":[[2997,5],[2321,4]],"creates":[4316,1,1]}
+{"id":3851,"name":"Phoenix Pants","skill":[197],"learnedAt":125,"reagents":[[2997,6],[5500,1],[2321,3]],"creates":[4317,1,1]}
 {"id":3852,"name":"Gloves of Meditation","skill":[197],"learnedAt":130,"reagents":[[2997,4],[2321,3],[3383,1]],"creates":[4318,1,1]}
 {"id":3854,"name":"Azure Silk Gloves","skill":[197],"learnedAt":145,"reagents":[[4305,3],[4234,2],[6260,2],[2321,2]],"creates":[4319,1,1]}
 {"id":3855,"name":"Spidersilk Boots","skill":[197],"learnedAt":125,"reagents":[[4305,2],[2319,4],[3182,4],[5500,2]],"creates":[4320,1,1]}
@@ -271,6 +288,9 @@
 {"id":6418,"name":"Crispy Lizard Tail","skill":[185],"learnedAt":100,"reagents":[[5470,1]],"creates":[5479,2,2]}
 {"id":6419,"name":"Lean Venison","skill":[185],"learnedAt":110,"reagents":[[5471,1]],"creates":[5480,2,2]}
 {"id":6458,"name":"Ornate Spyglass","skill":[202],"learnedAt":135,"reagents":[[4371,2],[4375,2],[1206,1]],"creates":[5507,1,1]}
+{"id":6499,"name":"Boiled Clams","skill":[185],"learnedAt":50,"reagents":[[5503,1],[159,1]],"creates":[5525,1,1]}
+{"id":6500,"name":"Goblin Deviled Clams","skill":[185],"learnedAt":125,"reagents":[[5504,1]],"creates":[5527,1,1]}
+{"id":6501,"name":"Clam Chowder","skill":[185],"learnedAt":90,"reagents":[[5503,1],[1179,1]],"creates":[5526,1,1]}
 {"id":6517,"name":"Pearl-handled Dagger","skill":[164],"learnedAt":110,"reagents":[[2841,6],[3466,1],[5498,2],[3478,2]],"creates":[5540,1,1]}
 {"id":6518,"name":"Iridescent Hammer","skill":[164],"learnedAt":140,"reagents":[[2841,10],[3466,1],[5500,1],[3478,2],[2319,2]],"creates":[5541,1,1]}
 {"id":6521,"name":"Pearl-clasped Cloak","skill":[197],"learnedAt":90,"reagents":[[2997,3],[2321,2],[5498,1]],"creates":[5542,1,1]}
@@ -280,31 +300,202 @@
 {"id":6617,"name":"Rage Potion","skill":[171],"learnedAt":60,"reagents":[[5635,2],[3371,1]],"creates":[5631,1,1]}
 {"id":6618,"name":"Great Rage Potion","skill":[171],"learnedAt":175,"reagents":[[5637,1],[3356,1],[3371,1]],"creates":[5633,1,1]}
 {"id":6624,"name":"Free Action Potion","skill":[171],"learnedAt":150,"reagents":[[6370,2],[3820,1],[3371,1]],"creates":[5634,1,1]}
+{"id":6703,"name":"Murloc Scale Breastplate","skill":[165],"learnedAt":95,"reagents":[[5784,12],[4231,1],[2318,8],[2321,1]],"creates":[5781,1,1]}
+{"id":6704,"name":"Thick Murloc Armor","skill":[165],"learnedAt":170,"reagents":[[5785,12],[4236,1],[4234,10],[2321,3]],"creates":[5782,1,1]}
+{"id":6705,"name":"Murloc Scale Bracers","skill":[165],"learnedAt":190,"reagents":[[5785,16],[4236,1],[4234,14],[4291,1]],"creates":[5783,1,1]}
+{"id":6803,"name":"Filling","creates":[5868,0,0]}
+{"id":7126,"name":"Handstitched Leather Vest","skill":[165],"learnedAt":1,"reagents":[[2318,3],[2320,1]],"creates":[5957,1,1]}
+{"id":7133,"name":"Fine Leather Pants","skill":[165],"learnedAt":105,"reagents":[[2319,8],[2997,1],[2321,1]],"creates":[5958,1,1]}
+{"id":7135,"name":"Dark Leather Pants","skill":[165],"learnedAt":115,"reagents":[[2319,12],[4340,1],[2321,1]],"creates":[5961,1,1]}
+{"id":7147,"name":"Guardian Pants","skill":[165],"learnedAt":160,"reagents":[[4234,12],[4305,2],[2321,2]],"creates":[5962,1,1]}
+{"id":7149,"name":"Barbaric Leggings","skill":[165],"learnedAt":170,"reagents":[[4234,10],[2321,2],[1206,1]],"creates":[5963,1,1]}
+{"id":7151,"name":"Barbaric Shoulders","skill":[165],"learnedAt":175,"reagents":[[4234,8],[4236,1],[2321,2]],"creates":[5964,1,1]}
+{"id":7153,"name":"Guardian Cloak","skill":[165],"learnedAt":185,"reagents":[[4234,14],[4305,2],[4291,2]],"creates":[5965,1,1]}
+{"id":7156,"name":"Guardian Gloves","skill":[165],"learnedAt":190,"reagents":[[4234,4],[4236,1],[4291,1]],"creates":[5966,1,1]}
+{"id":7179,"name":"Elixir of Water Breathing","skill":[171],"learnedAt":90,"reagents":[[3820,1],[6370,2],[3371,1]],"creates":[5996,1,1]}
 {"id":7181,"name":"Greater Healing Potion","skill":[171],"learnedAt":155,"reagents":[[3357,1],[3356,1],[3371,1]],"creates":[1710,1,1]}
 {"id":7183,"name":"Elixir of Minor Defense","skill":[171],"learnedAt":1,"reagents":[[765,2],[3371,1]],"creates":[5997,1,1]}
+{"id":7213,"name":"Giant Clam Scorcho","skill":[185],"learnedAt":175,"reagents":[[4655,1]],"creates":[6038,1,1]}
+{"id":7221,"name":"Iron Shield Spike","skill":[164],"learnedAt":150,"reagents":[[3575,6],[3478,4]],"creates":[6042,1,1]}
+{"id":7222,"name":"Iron Counterweight","skill":[164],"learnedAt":165,"reagents":[[3575,4],[3478,2],[1705,1]],"creates":[6043,1,1]}
+{"id":7223,"name":"Golden Scale Bracers","skill":[164],"learnedAt":185,"reagents":[[3859,5],[3486,2]],"creates":[6040,1,1]}
+{"id":7224,"name":"Steel Weapon Chain","skill":[164],"learnedAt":190,"reagents":[[3859,8],[3486,2],[4234,4]],"creates":[6041,1,1]}
 {"id":7255,"name":"Holy Protection Potion","skill":[171],"learnedAt":100,"reagents":[[2453,1],[2452,1],[3371,1]],"creates":[6051,1,1]}
 {"id":7256,"name":"Shadow Protection Potion","skill":[171],"learnedAt":135,"reagents":[[3369,1],[3356,1],[3371,1]],"creates":[6048,1,1]}
 {"id":7257,"name":"Fire Protection Potion","skill":[171],"learnedAt":165,"reagents":[[4402,1],[6371,1],[3371,1]],"creates":[6049,1,1]}
 {"id":7258,"name":"Frost Protection Potion","skill":[171],"learnedAt":190,"reagents":[[3819,1],[3821,1],[3371,1]],"creates":[6050,1,1]}
 {"id":7259,"name":"Nature Protection Potion","skill":[171],"learnedAt":190,"reagents":[[3357,1],[3820,1],[3371,1]],"creates":[6052,1,1]}
+{"id":7364,"name":"Light Torch","creates":[6182,1,1]}
+{"id":7408,"name":"Heavy Copper Maul","skill":[164],"learnedAt":65,"reagents":[[2840,12],[2880,2],[2318,2]],"creates":[6214,1,1]}
+{"id":7421,"name":"Runed Copper Rod","skill":[333],"learnedAt":1,"reagents":[[6217,1],[10940,1],[10938,1]],"creates":[6218,1,1]}
+{"id":7430,"name":"Arclight Spanner","skill":[202],"learnedAt":50,"reagents":[[2840,6]],"creates":[6219,1,1]}
+{"id":7623,"name":"Brown Linen Robe","skill":[197],"learnedAt":30,"reagents":[[2996,3],[2320,1]],"creates":[6238,1,1]}
+{"id":7629,"name":"Red Linen Vest","skill":[197],"learnedAt":55,"reagents":[[2996,3],[2320,1],[2604,1]],"creates":[6239,1,1]}
+{"id":7633,"name":"Blue Linen Robe","skill":[197],"learnedAt":70,"reagents":[[2996,4],[2320,2],[6260,2]],"creates":[6242,1,1]}
 {"id":7751,"name":"Brilliant Smallfish","skill":[185],"learnedAt":1,"reagents":[[6291,1]],"creates":[6290,1,1]}
 {"id":7752,"name":"Slitherskin Mackerel","skill":[185],"learnedAt":1,"reagents":[[6303,1]],"creates":[787,1,1]}
 {"id":7753,"name":"Longjaw Mud Snapper","skill":[185],"learnedAt":50,"reagents":[[6289,1]],"creates":[4592,1,1]}
+{"id":7754,"name":"Loch Frenzy Delight","skill":[185],"learnedAt":50,"reagents":[[6317,1]],"creates":[6316,1,1]}
 {"id":7755,"name":"Bristle Whisker Catfish","skill":[185],"learnedAt":100,"reagents":[[6308,1]],"creates":[4593,1,1]}
+{"id":7817,"name":"Rough Bronze Boots","skill":[164],"learnedAt":95,"reagents":[[2841,6],[3470,6]],"creates":[6350,1,1]}
 {"id":7827,"name":"Rainbow Fin Albacore","skill":[185],"learnedAt":50,"reagents":[[6361,1]],"creates":[5095,1,1]}
 {"id":7828,"name":"Rockscale Cod","skill":[185],"learnedAt":175,"reagents":[[6362,1]],"creates":[4594,1,1]}
+{"id":7836,"name":"Blackmouth Oil","skill":[171],"learnedAt":80,"reagents":[[6358,2]],"creates":[6370,1,1]}
+{"id":7837,"name":"Fire Oil","skill":[171],"learnedAt":130,"reagents":[[6359,2]],"creates":[6371,1,1]}
 {"id":7841,"name":"Swim Speed Potion","skill":[171],"learnedAt":100,"reagents":[[2452,1],[6370,1],[3371,1]],"creates":[6372,1,1]}
+{"id":7845,"name":"Elixir of Firepower","skill":[171],"learnedAt":140,"reagents":[[6371,2],[3356,1],[3371,1]],"creates":[6373,1,1]}
+{"id":7892,"name":"Stylish Blue Shirt","skill":[197],"learnedAt":120,"reagents":[[2997,4],[6260,2],[4340,1],[2321,1]],"creates":[6384,1,1]}
+{"id":7893,"name":"Stylish Green Shirt","skill":[197],"learnedAt":120,"reagents":[[2997,4],[2605,2],[4340,1],[2321,1]],"creates":[6385,1,1]}
+{"id":7928,"name":"Silk Bandage","skill":[129],"learnedAt":150,"reagents":[[4306,1]],"creates":[6450,1,1]}
+{"id":7929,"name":"Heavy Silk Bandage","skill":[129],"learnedAt":180,"reagents":[[4306,2]],"creates":[6451,1,1]}
+{"id":7934,"name":"Anti-Venom","skill":[129],"learnedAt":80,"reagents":[[1475,1]],"creates":[6452,3,3]}
+{"id":7935,"name":"Strong Anti-Venom","skill":[129],"learnedAt":130,"reagents":[[1288,1]],"creates":[6453,3,3]}
+{"id":7953,"name":"Deviate Scale Cloak","skill":[165],"learnedAt":90,"reagents":[[6470,4],[4231,1],[2321,1]],"creates":[6466,1,1]}
+{"id":7954,"name":"Deviate Scale Gloves","skill":[165],"learnedAt":105,"reagents":[[6470,5],[2321,2]],"creates":[6467,1,1]}
+{"id":7955,"name":"Deviate Scale Belt","skill":[165],"learnedAt":115,"reagents":[[6471,6],[6470,4],[2321,2]],"creates":[6468,1,1]}
 {"id":7960,"name":"Scry on Azrethoc","creates":[5349,1,1]}
 {"id":8238,"name":"Savory Deviate Delight","skill":[185],"learnedAt":85,"reagents":[[6522,1]],"creates":[6657,1,1]}
+{"id":8240,"name":"Elixir of Giant Growth","skill":[171],"learnedAt":90,"reagents":[[6522,1],[2449,1],[3371,1]],"creates":[6662,1,1]}
 {"id":8243,"name":"Flash Bomb","skill":[202],"learnedAt":185,"reagents":[[4611,1],[4377,1],[4306,1]],"creates":[4852,1,1]}
+{"id":8322,"name":"Moonglow Vest","skill":[165],"learnedAt":90,"reagents":[[2318,6],[4231,1],[2320,4],[5498,1]],"creates":[6709,1,1]}
 {"id":8334,"name":"Clockwork Box","skill":[202],"learnedAt":100,"reagents":[[2841,3]],"creates":[6712,1,1]}
+{"id":8339,"name":"EZ-Thro Dynamite","skill":[202],"learnedAt":100,"reagents":[[4364,4],[2592,1]],"creates":[6714,1,3]}
+{"id":8366,"name":"Ironforge Chain","skill":[164],"reagents":[[2840,12],[774,2],[3470,2]],"creates":[6730,1,1]}
+{"id":8367,"name":"Ironforge Breastplate","skill":[164],"learnedAt":100,"reagents":[[2840,16],[818,2],[3470,3]],"creates":[6731,1,1]}
+{"id":8368,"name":"Ironforge Gauntlets","skill":[164],"reagents":[[2841,8],[1210,3],[3478,4]],"creates":[6733,1,1]}
+{"id":8465,"name":"Simple Dress","skill":[197],"learnedAt":40,"reagents":[[2996,2],[2320,1],[6260,1],[2324,1]],"creates":[6786,1,1]}
+{"id":8467,"name":"White Woolen Dress","skill":[197],"learnedAt":110,"reagents":[[2997,3],[2324,4],[2321,1]],"creates":[6787,1,1]}
+{"id":8483,"name":"White Swashbuckler's Shirt","skill":[197],"learnedAt":160,"reagents":[[4305,3],[2324,2],[4291,1]],"creates":[6795,1,1]}
+{"id":8489,"name":"Red Swashbuckler's Shirt","skill":[197],"learnedAt":175,"reagents":[[4305,3],[2604,2],[4291,1]],"creates":[6796,1,1]}
 {"id":8736,"name":"Conjure Food","creates":[5349,5,5]}
+{"id":8758,"name":"Azure Silk Pants","skill":[197],"learnedAt":140,"reagents":[[4305,4],[6260,2],[2321,3]],"creates":[7046,1,1]}
+{"id":8760,"name":"Azure Silk Hood","skill":[197],"learnedAt":145,"reagents":[[4305,2],[6260,2],[2321,1]],"creates":[7048,1,1]}
+{"id":8762,"name":"Silk Headband","skill":[197],"learnedAt":160,"reagents":[[4305,3],[2321,2]],"creates":[7050,1,1]}
+{"id":8764,"name":"Earthen Vest","skill":[197],"learnedAt":170,"reagents":[[4305,3],[7067,1],[2321,2]],"creates":[7051,1,1]}
+{"id":8766,"name":"Azure Silk Belt","skill":[197],"learnedAt":175,"reagents":[[4305,4],[7070,1],[6260,2],[2321,2],[7071,1]],"creates":[7052,1,1]}
+{"id":8768,"name":"Iron Buckle","skill":[164],"learnedAt":150,"reagents":[[3575,1]],"creates":[7071,2,2]}
+{"id":8770,"name":"Robe of Power","skill":[197],"learnedAt":190,"reagents":[[4339,2],[7067,2],[7070,2],[7068,2],[7069,2],[4291,2]],"creates":[7054,1,1]}
+{"id":8772,"name":"Crimson Silk Belt","skill":[197],"learnedAt":175,"reagents":[[4305,4],[7071,1],[2604,2],[4291,1]],"creates":[7055,1,1]}
+{"id":8774,"name":"Green Silken Shoulders","skill":[197],"learnedAt":180,"reagents":[[4305,5],[4291,2]],"creates":[7057,1,1]}
+{"id":8776,"name":"Linen Belt","skill":[197],"learnedAt":15,"reagents":[[2996,1],[2320,1]],"creates":[7026,1,1]}
+{"id":8778,"name":"Boots of Darkness","skill":[197],"reagents":[[4305,3],[2319,2],[6048,1],[2321,2]],"creates":[7027,1,1]}
+{"id":8780,"name":"Hands of Darkness","skill":[197],"learnedAt":145,"reagents":[[4305,3],[4234,2],[6048,2],[2321,2]],"creates":[7047,1,1]}
+{"id":8782,"name":"Truefaith Gloves","skill":[197],"learnedAt":150,"reagents":[[4305,3],[4234,2],[929,4],[2321,1]],"creates":[7049,1,1]}
+{"id":8784,"name":"Green Silk Armor","skill":[197],"learnedAt":165,"reagents":[[4305,5],[2605,2],[4291,1]],"creates":[7065,1,1]}
+{"id":8786,"name":"Azure Silk Cloak","skill":[197],"learnedAt":175,"reagents":[[4305,3],[6260,2],[2321,2]],"creates":[7053,1,1]}
+{"id":8789,"name":"Crimson Silk Cloak","skill":[197],"learnedAt":180,"reagents":[[4305,5],[2604,2],[6371,2],[4291,1]],"creates":[7056,1,1]}
+{"id":8791,"name":"Crimson Silk Vest","skill":[197],"learnedAt":185,"reagents":[[4305,4],[2604,2],[2321,2]],"creates":[7058,1,1]}
+{"id":8793,"name":"Crimson Silk Shoulders","skill":[197],"learnedAt":190,"reagents":[[4305,5],[6371,2],[2604,2],[4291,2]],"creates":[7059,1,1]}
+{"id":8795,"name":"Azure Shoulders","skill":[197],"learnedAt":190,"reagents":[[4305,6],[7072,2],[6260,2],[4291,2]],"creates":[7060,1,1]}
+{"id":8797,"name":"Earthen Silk Belt","skill":[197],"learnedAt":195,"reagents":[[4305,5],[7067,4],[4234,4],[7071,1],[4291,2]],"creates":[7061,1,1]}
+{"id":8799,"name":"Crimson Silk Pantaloons","skill":[197],"learnedAt":195,"reagents":[[4305,4],[2604,2],[4291,2]],"creates":[7062,1,1]}
+{"id":8802,"name":"Crimson Silk Robe","skill":[197],"learnedAt":205,"reagents":[[4305,8],[7068,4],[3827,2],[2604,4],[4291,1]],"creates":[7063,1,1]}
+{"id":8804,"name":"Crimson Silk Gloves","skill":[197],"learnedAt":210,"reagents":[[4305,6],[7068,2],[6371,2],[4304,2],[2604,4],[4291,2]],"creates":[7064,1,1]}
+{"id":8854,"name":"Bending Shinbone","creates":[7134,1,1]}
+{"id":8855,"name":"Bending Shinbone","creates":[7135,1,1]}
+{"id":8880,"name":"Copper Dagger","skill":[164],"learnedAt":30,"reagents":[[2840,6],[2880,1],[3470,1],[2318,1]],"creates":[7166,1,1]}
+{"id":8893,"name":"Rocket Boots Malfunction","creates":[7190,1,1]}
+{"id":8895,"name":"Goblin Rocket Boots","skill":[202],"learnedAt":225,"reagents":[[10026,1],[10559,2],[4234,4],[9061,2],[10560,1]],"creates":[7189,1,1]}
+{"id":8919,"name":"Fill Jennea's Flask","creates":[7206,0,0]}
+{"id":9052,"name":"Fill Deino's Flask","creates":[7268,0,0]}
+{"id":9058,"name":"Handstitched Leather Cloak","skill":[165],"learnedAt":1,"reagents":[[2318,2],[2320,1]],"creates":[7276,1,1]}
+{"id":9059,"name":"Handstitched Leather Bracers","skill":[165],"learnedAt":1,"reagents":[[2318,2],[2320,3]],"creates":[7277,1,1]}
+{"id":9145,"name":"Fletcher's Gloves","skill":[165],"learnedAt":125,"reagents":[[2319,8],[4233,4],[2321,2]],"creates":[7348,1,1]}
+{"id":9146,"name":"Herbalist's Gloves","skill":[165],"learnedAt":135,"reagents":[[2319,8],[3356,4],[2321,2]],"creates":[7349,1,1]}
+{"id":9147,"name":"Earthen Leather Shoulders","skill":[165],"learnedAt":135,"reagents":[[2319,6],[7067,1],[2321,2]],"creates":[7352,1,1]}
+{"id":9148,"name":"Pilferer's Gloves","skill":[165],"learnedAt":140,"reagents":[[2319,10],[5373,2],[2321,2]],"creates":[7358,1,1]}
+{"id":9149,"name":"Heavy Earthen Gloves","skill":[165],"learnedAt":145,"reagents":[[2319,12],[7067,2],[2997,2],[2321,2]],"creates":[7359,1,1]}
+{"id":9195,"name":"Dusky Leather Leggings","skill":[165],"learnedAt":165,"reagents":[[4234,10],[2325,1],[2321,2]],"creates":[7373,1,1]}
+{"id":9196,"name":"Dusky Leather Armor","skill":[165],"learnedAt":175,"reagents":[[4234,10],[3824,1],[2321,2]],"creates":[7374,1,1]}
+{"id":9197,"name":"Green Whelp Armor","skill":[165],"learnedAt":175,"reagents":[[7392,4],[4234,10],[2321,2]],"creates":[7375,1,1]}
+{"id":9198,"name":"Frost Leather Cloak","skill":[165],"learnedAt":180,"reagents":[[4234,6],[7067,2],[7070,2],[2321,2]],"creates":[7377,1,1]}
+{"id":9201,"name":"Dusky Bracers","skill":[165],"learnedAt":185,"reagents":[[4234,16],[2325,1],[4291,2]],"creates":[7378,1,1]}
+{"id":9202,"name":"Green Whelp Bracers","skill":[165],"learnedAt":190,"reagents":[[7392,6],[4234,8],[4291,2]],"creates":[7386,1,1]}
+{"id":9206,"name":"Dusky Belt","skill":[165],"learnedAt":195,"reagents":[[4234,10],[4305,2],[2325,2],[7071,1]],"creates":[7387,1,1]}
+{"id":9207,"name":"Dusky Boots","skill":[165],"learnedAt":200,"reagents":[[4234,8],[10285,2],[4291,2]],"creates":[7390,1,1]}
+{"id":9208,"name":"Swift Boots","skill":[165],"learnedAt":200,"reagents":[[4234,10],[2459,2],[4337,2],[4291,1]],"creates":[7391,1,1]}
+{"id":9269,"name":"Gnomish Universal Remote","skill":[202],"learnedAt":125,"reagents":[[2841,6],[4375,1],[814,2],[818,1],[774,1]],"creates":[7506,1,1]}
+{"id":9271,"name":"Aquadynamic Fish Attractor","skill":[202],"learnedAt":150,"reagents":[[2841,2],[6530,1],[4364,1]],"creates":[6533,3,3]}
+{"id":9273,"name":"Goblin Jumper Cables","skill":[202],"learnedAt":165,"reagents":[[3575,6],[4375,2],[814,2],[4306,2],[1210,2],[7191,1]],"creates":[7148,1,1]}
+{"id":9513,"name":"Thistle Tea","skill":[185],"learnedAt":60,"reagents":[[2452,1],[159,1]],"creates":[7676,1,1]}
 {"id":9582,"name":"Filling","creates":[5639,0,0]}
+{"id":9583,"name":"Water Sample","creates":[7771,0,0]}
+{"id":9584,"name":"Water Sample","creates":[7770,0,0]}
+{"id":9586,"name":"Water Sample","creates":[7769,0,0]}
+{"id":9594,"name":"Attach Medallion to Shaft","reagents":[[7741,1]],"creates":[7733,1,1]}
+{"id":9595,"name":"Attach Shaft to Medallion","reagents":[[7740,1]],"creates":[7733,1,1]}
+{"id":9811,"name":"Barbaric Iron Shoulders","skill":[164],"learnedAt":160,"reagents":[[3575,8],[5635,4],[3486,2]],"creates":[7913,1,1]}
+{"id":9813,"name":"Barbaric Iron Breastplate","skill":[164],"learnedAt":160,"reagents":[[3575,20],[3486,4]],"creates":[7914,1,1]}
+{"id":9814,"name":"Barbaric Iron Helm","skill":[164],"learnedAt":175,"reagents":[[3575,10],[5637,2],[5635,2]],"creates":[7915,1,1]}
+{"id":9818,"name":"Barbaric Iron Boots","skill":[164],"learnedAt":180,"reagents":[[3575,12],[5637,4],[3486,2]],"creates":[7916,1,1]}
+{"id":9820,"name":"Barbaric Iron Gloves","skill":[164],"learnedAt":185,"reagents":[[3575,14],[3486,3],[5637,2]],"creates":[7917,1,1]}
+{"id":9916,"name":"Steel Breastplate","skill":[164],"learnedAt":200,"reagents":[[3859,16],[3486,3]],"creates":[7963,1,1]}
+{"id":9918,"name":"Solid Sharpening Stone","skill":[164],"learnedAt":200,"reagents":[[7912,1]],"creates":[7964,1,1]}
+{"id":9920,"name":"Solid Grinding Stone","skill":[164],"learnedAt":200,"reagents":[[7912,4]],"creates":[7966,1,1]}
+{"id":9921,"name":"Solid Weightstone","skill":[164],"learnedAt":200,"reagents":[[7912,1],[4306,1]],"creates":[7965,1,1]}
+{"id":9926,"name":"Heavy Mithril Shoulder","skill":[164],"learnedAt":205,"reagents":[[3860,8],[4234,6]],"creates":[7918,1,1]}
+{"id":9928,"name":"Heavy Mithril Gauntlet","skill":[164],"learnedAt":205,"reagents":[[3860,6],[4338,4]],"creates":[7919,1,1]}
+{"id":9931,"name":"Mithril Scale Pants","skill":[164],"learnedAt":210,"reagents":[[3860,12]],"creates":[7920,1,1]}
+{"id":9933,"name":"Heavy Mithril Pants","skill":[164],"learnedAt":210,"reagents":[[3860,10]],"creates":[7921,1,1]}
+{"id":9935,"name":"Steel Plate Helm","skill":[164],"learnedAt":215,"reagents":[[3859,14],[3864,1],[7966,1]],"creates":[7922,1,1]}
+{"id":9937,"name":"Mithril Scale Bracers","skill":[164],"learnedAt":215,"reagents":[[3860,8]],"creates":[7924,1,1]}
+{"id":9939,"name":"Mithril Shield Spike","skill":[164],"learnedAt":215,"reagents":[[3860,4],[6037,2],[7966,4]],"creates":[7967,1,1]}
+{"id":9942,"name":"Mithril Scale Gloves","skill":[164],"reagents":[[3860,8],[4234,6],[4338,4]],"creates":[7925,1,1]}
+{"id":9945,"name":"Ornate Mithril Pants","skill":[164],"learnedAt":220,"reagents":[[3860,12],[6037,1],[7966,1]],"creates":[7926,1,1]}
 {"id":9949,"name":"Thieves' Tool Rack Conjure","creates":[5060,1,1]}
+{"id":9950,"name":"Ornate Mithril Gloves","skill":[164],"learnedAt":220,"reagents":[[3860,10],[4338,6],[6037,1],[7966,1]],"creates":[7927,1,1]}
+{"id":9952,"name":"Ornate Mithril Shoulder","skill":[164],"learnedAt":225,"reagents":[[3860,12],[6037,1],[4304,6]],"creates":[7928,1,1]}
+{"id":9964,"name":"Mithril Spurs","skill":[164],"learnedAt":235,"reagents":[[3860,4],[7966,3]],"creates":[7969,1,1]}
+{"id":9977,"name":"Conjure E.C.A.C","creates":[7970,1,1]}
+{"id":10007,"name":"Phantom Blade","skill":[164],"learnedAt":245,"reagents":[[3860,28],[7081,6],[6037,8],[3823,2],[7909,6],[7966,4],[4304,2]],"creates":[7961,1,1]}
+{"id":10011,"name":"Blight","skill":[164],"learnedAt":250,"reagents":[[3860,28],[7972,10],[6037,10],[7966,6],[4304,6]],"creates":[7959,1,1]}
+{"id":10015,"name":"Truesilver Champion","skill":[164],"learnedAt":260,"reagents":[[3860,30],[6037,16],[7910,6],[7081,4],[7966,8],[4304,6]],"creates":[7960,1,1]}
 {"id":10097,"name":"Smelt Mithril","skill":[186],"learnedAt":150,"reagents":[[3858,1]],"creates":[3860,1,1]}
 {"id":10098,"name":"Smelt Truesilver","skill":[186],"learnedAt":165,"reagents":[[7911,1]],"creates":[6037,1,1]}
+{"id":10482,"name":"Cured Thick Hide","skill":[165],"learnedAt":200,"reagents":[[8169,1],[8150,1]],"creates":[8172,1,1]}
 {"id":10487,"name":"Thick Armor Kit","skill":[165],"learnedAt":200,"reagents":[[4304,5],[4291,1]],"creates":[8173,1,1]}
+{"id":10490,"name":"Comfortable Leather Hat","skill":[165],"learnedAt":200,"reagents":[[4234,12],[4236,2],[4291,2]],"creates":[8174,1,1]}
+{"id":10499,"name":"Nightscape Tunic","skill":[165],"learnedAt":205,"reagents":[[4304,7],[4291,2]],"creates":[8175,1,1]}
+{"id":10507,"name":"Nightscape Headband","skill":[165],"learnedAt":205,"reagents":[[4304,5],[4291,2]],"creates":[8176,1,1]}
+{"id":10509,"name":"Turtle Scale Gloves","skill":[165],"learnedAt":205,"reagents":[[4304,6],[8167,8],[8343,1]],"creates":[8187,1,1]}
+{"id":10511,"name":"Turtle Scale Breastplate","skill":[165],"learnedAt":210,"reagents":[[4304,6],[8167,12],[8343,1]],"creates":[8189,1,1]}
+{"id":10516,"name":"Nightscape Shoulders","skill":[165],"learnedAt":210,"reagents":[[4304,8],[4338,6],[4291,3]],"creates":[8192,1,1]}
+{"id":10518,"name":"Turtle Scale Bracers","skill":[165],"learnedAt":210,"reagents":[[4304,8],[8167,12],[8343,1]],"creates":[8198,1,1]}
+{"id":10520,"name":"Big Voodoo Robe","skill":[165],"learnedAt":215,"reagents":[[4304,10],[8343,1]],"creates":[8200,1,1]}
+{"id":10525,"name":"Tough Scorpid Breastplate","skill":[165],"learnedAt":220,"reagents":[[4304,12],[8154,12],[4291,4]],"creates":[8203,1,1]}
+{"id":10529,"name":"Wild Leather Shoulders","skill":[165],"learnedAt":220,"reagents":[[4304,10],[8153,1],[8172,1]],"creates":[8210,1,1]}
+{"id":10531,"name":"Big Voodoo Mask","skill":[165],"learnedAt":220,"reagents":[[4304,8],[8343,1]],"creates":[8201,1,1]}
+{"id":10533,"name":"Tough Scorpid Bracers","skill":[165],"learnedAt":220,"reagents":[[4304,10],[8154,4],[4291,2]],"creates":[8205,1,1]}
+{"id":10542,"name":"Tough Scorpid Gloves","skill":[165],"learnedAt":225,"reagents":[[4304,6],[8154,8],[4291,2]],"creates":[8204,1,1]}
+{"id":10544,"name":"Wild Leather Vest","skill":[165],"learnedAt":225,"reagents":[[4304,12],[8153,2],[8172,1]],"creates":[8211,1,1]}
+{"id":10546,"name":"Wild Leather Helmet","skill":[165],"learnedAt":225,"reagents":[[4304,10],[8153,2],[8172,1]],"creates":[8214,1,1]}
+{"id":10548,"name":"Nightscape Pants","skill":[165],"learnedAt":230,"reagents":[[4304,14],[4291,4]],"creates":[8193,1,1]}
+{"id":10550,"name":"Nightscape Cloak","skill":[165],"reagents":[[4304,12],[4291,4]],"creates":[8195,1,1]}
+{"id":10552,"name":"Turtle Scale Helm","skill":[165],"learnedAt":230,"reagents":[[4304,14],[8167,24],[8343,1]],"creates":[8191,1,1]}
+{"id":10554,"name":"Tough Scorpid Boots","skill":[165],"learnedAt":235,"reagents":[[4304,12],[8154,12],[4291,6]],"creates":[8209,1,1]}
+{"id":10556,"name":"Turtle Scale Leggings","skill":[165],"learnedAt":235,"reagents":[[4304,14],[8167,28],[8343,1]],"creates":[8185,1,1]}
+{"id":10558,"name":"Nightscape Boots","skill":[165],"learnedAt":235,"reagents":[[4304,16],[8343,2]],"creates":[8197,1,1]}
+{"id":10560,"name":"Big Voodoo Pants","skill":[165],"learnedAt":240,"reagents":[[4304,14],[8343,2]],"creates":[8202,1,1]}
+{"id":10562,"name":"Big Voodoo Cloak","skill":[165],"learnedAt":240,"reagents":[[4304,14],[8343,2]],"creates":[8216,1,1]}
+{"id":10564,"name":"Tough Scorpid Shoulders","skill":[165],"learnedAt":240,"reagents":[[4304,12],[8154,16],[8343,2]],"creates":[8207,1,1]}
+{"id":10566,"name":"Wild Leather Boots","skill":[165],"learnedAt":245,"reagents":[[4304,14],[8153,4],[8172,2]],"creates":[8213,1,1]}
+{"id":10568,"name":"Tough Scorpid Leggings","skill":[165],"learnedAt":245,"reagents":[[4304,14],[8154,8],[8343,2]],"creates":[8206,1,1]}
+{"id":10570,"name":"Tough Scorpid Helm","skill":[165],"learnedAt":250,"reagents":[[4304,10],[8154,20],[8343,2]],"creates":[8208,1,1]}
+{"id":10572,"name":"Wild Leather Leggings","skill":[165],"learnedAt":250,"reagents":[[4304,16],[8153,6],[8172,2]],"creates":[8212,1,1]}
+{"id":10574,"name":"Wild Leather Cloak","skill":[165],"learnedAt":250,"reagents":[[4304,16],[8153,6],[8172,2]],"creates":[8215,1,1]}
+{"id":10619,"name":"Dragonscale Gauntlets","skill":[165],"learnedAt":225,"reagents":[[4304,24],[8165,12],[8343,4],[8172,2]],"creates":[8347,1,1]}
+{"id":10621,"name":"Wolfshead Helm","skill":[165],"learnedAt":225,"reagents":[[4304,18],[8153,12],[8172,4],[8343,1]],"creates":[8345,1,1]}
+{"id":10630,"name":"Gauntlets of the Sea","skill":[165],"learnedAt":230,"reagents":[[4304,20],[7079,4],[8172,1],[8343,4]],"creates":[8346,1,1]}
+{"id":10632,"name":"Helm of Fire","skill":[165],"learnedAt":250,"reagents":[[4304,30],[7077,8],[8172,2],[8343,4]],"creates":[8348,1,1]}
+{"id":10647,"name":"Feathered Breastplate","skill":[165],"learnedAt":250,"reagents":[[4304,25],[17056,20],[7971,2],[8172,4],[8343,4]],"creates":[8349,1,1]}
+{"id":10650,"name":"Dragonscale Breastplate","skill":[165],"learnedAt":255,"reagents":[[4304,40],[8165,30],[8343,4],[8172,4]],"creates":[8367,1,1]}
+{"id":10840,"name":"Mageweave Bandage","skill":[129],"learnedAt":210,"reagents":[[4338,1]],"creates":[8544,1,1]}
+{"id":10841,"name":"Heavy Mageweave Bandage","skill":[129],"learnedAt":240,"reagents":[[4338,2]],"creates":[8545,1,1]}
+{"id":11209,"name":"Summon Smithing Hammer","creates":[8708,1,1]}
+{"id":11435,"name":"Create Mallet of Zul'Farrak","creates":[9240,1,1]}
+{"id":11438,"name":"Join Map Fragments","reagents":[[9251,1],[9252,1],[9253,1]],"creates":[9254,1,1]}
 {"id":11448,"name":"Greater Mana Potion","skill":[171],"learnedAt":205,"reagents":[[3358,1],[3821,1],[3371,1]],"creates":[6149,1,1]}
+{"id":11449,"name":"Elixir of Agility","skill":[171],"learnedAt":185,"reagents":[[3820,1],[3821,1],[3371,1]],"creates":[8949,1,1]}
 {"id":11450,"name":"Elixir of Greater Defense","skill":[171],"learnedAt":195,"reagents":[[3355,1],[3821,1],[3371,1]],"creates":[8951,1,1]}
 {"id":11451,"name":"Oil of Immolation","skill":[171],"learnedAt":205,"reagents":[[4625,1],[3821,1],[3371,1]],"creates":[8956,1,1]}
 {"id":11452,"name":"Restorative Potion","skill":[171],"learnedAt":215,"reagents":[[7067,1],[3821,1],[3371,1]],"creates":[9030,1,1]}
@@ -312,40 +503,270 @@
 {"id":11456,"name":"Goblin Rocket Fuel","skill":[171],"learnedAt":210,"reagents":[[4625,1],[9260,1],[3371,1]],"creates":[9061,1,1]}
 {"id":11457,"name":"Superior Healing Potion","skill":[171],"learnedAt":215,"reagents":[[8838,1],[3358,1],[3371,1]],"creates":[3928,1,1]}
 {"id":11458,"name":"Wildvine Potion","skill":[171],"learnedAt":225,"reagents":[[8153,1],[8831,1],[3371,1]],"creates":[9144,1,1]}
+{"id":11459,"name":"Philosopher's Stone","skill":[171],"learnedAt":225,"reagents":[[3575,4],[9262,1],[8831,4],[4625,4]],"creates":[9149,1,1]}
 {"id":11460,"name":"Elixir of Detect Undead","skill":[171],"learnedAt":230,"reagents":[[8831,1],[3371,1]],"creates":[9154,1,1]}
 {"id":11461,"name":"Arcane Elixir","skill":[171],"learnedAt":235,"reagents":[[8839,1],[3821,1],[3371,1]],"creates":[9155,1,1]}
+{"id":11464,"name":"Invisibility Potion","skill":[171],"learnedAt":235,"reagents":[[8845,1],[8838,1],[3371,1]],"creates":[9172,1,1]}
 {"id":11465,"name":"Elixir of Greater Intellect","skill":[171],"learnedAt":235,"reagents":[[8839,1],[3358,1],[3371,1]],"creates":[9179,1,1]}
 {"id":11466,"name":"Gift of Arthas","skill":[171],"learnedAt":240,"reagents":[[8839,3],[3371,1]],"creates":[9088,1,1]}
 {"id":11467,"name":"Elixir of Greater Agility","skill":[171],"learnedAt":240,"reagents":[[8838,1],[3821,1],[3371,1]],"creates":[9187,1,1]}
 {"id":11468,"name":"Elixir of Dream Vision","skill":[171],"learnedAt":240,"reagents":[[8831,3],[3371,1]],"creates":[9197,1,1]}
 {"id":11472,"name":"Elixir of Giants","skill":[171],"learnedAt":245,"reagents":[[8838,1],[8846,1],[3371,1]],"creates":[9206,1,1]}
+{"id":11473,"name":"Ghost Dye","skill":[171],"learnedAt":245,"reagents":[[8845,2],[4342,1],[3371,1]],"creates":[9210,1,1]}
 {"id":11476,"name":"Elixir of Shadow Power","skill":[171],"learnedAt":250,"reagents":[[8845,3],[3371,1]],"creates":[9264,1,1]}
 {"id":11477,"name":"Elixir of Demonslaying","skill":[171],"learnedAt":250,"reagents":[[8846,1],[8845,1],[3371,1]],"creates":[9224,1,1]}
+{"id":11478,"name":"Elixir of Detect Demon","skill":[171],"learnedAt":250,"reagents":[[8846,2],[3371,1]],"creates":[9233,1,1]}
 {"id":11479,"name":"Transmute: Iron to Gold","skill":[171],"learnedAt":225,"reagents":[[3575,1]],"creates":[3577,1,1]}
 {"id":11480,"name":"Transmute: Mithril to Truesilver","skill":[171],"learnedAt":225,"reagents":[[3860,1]],"creates":[6037,1,1]}
+{"id":11512,"name":"Create Yellow Punch Card","reagents":[[9279,1]],"creates":[9280,1,1]}
+{"id":11513,"name":"Empty Phial","creates":[9284,1,1]}
+{"id":11525,"name":"Create Blue Punch Card","reagents":[[9280,1]],"creates":[9282,1,1]}
+{"id":11528,"name":"Create Red Punch Card","reagents":[[9282,1]],"creates":[9281,1,1]}
+{"id":11537,"name":"Charge Stave of Equinex","reagents":[[9258,1],[9256,1],[9255,1],[9257,1]],"creates":[9306,1,1]}
+{"id":11545,"name":"Create Prismatic Punch Card","reagents":[[9281,1]],"creates":[9316,1,1]}
+{"id":11758,"name":"Dowsing","creates":[8585,0,0]}
+{"id":11759,"name":"Basilisk Sample","creates":[9440,1,1]}
+{"id":11760,"name":"Hyena Sample","creates":[9441,1,1]}
+{"id":11884,"name":"Create Treant Muisak","creates":[9593,1,1]}
+{"id":11885,"name":"Capture Treant","creates":[9593,1,1]}
+{"id":11886,"name":"Capture Beast","creates":[9594,1,1]}
+{"id":11887,"name":"Capture Hippogryph","creates":[9595,1,1]}
+{"id":11888,"name":"Capture Faerie Dragon","creates":[9596,1,1]}
+{"id":11889,"name":"Capture Mountain Giant","creates":[9597,1,1]}
+{"id":11923,"name":"Repair the Blade of Heroes","reagents":[[9719,1],[3859,4],[3466,4],[7068,2],[3486,2]],"creates":[9718,1,1]}
+{"id":12044,"name":"Simple Linen Pants","skill":[197],"learnedAt":1,"reagents":[[2996,1],[2320,1]],"creates":[10045,1,1]}
+{"id":12045,"name":"Simple Linen Boots","skill":[197],"learnedAt":20,"reagents":[[2996,2],[2318,1],[2320,1]],"creates":[10046,1,1]}
+{"id":12046,"name":"Simple Kilt","skill":[197],"learnedAt":75,"reagents":[[2996,4],[2321,1]],"creates":[10047,1,1]}
+{"id":12047,"name":"Colorful Kilt","skill":[197],"learnedAt":120,"reagents":[[2997,5],[2604,3],[2321,1]],"creates":[10048,1,1]}
+{"id":12048,"name":"Black Mageweave Vest","skill":[197],"learnedAt":205,"reagents":[[4339,2],[4291,3]],"creates":[9998,1,1]}
+{"id":12049,"name":"Black Mageweave Leggings","skill":[197],"learnedAt":205,"reagents":[[4339,2],[4291,3]],"creates":[9999,1,1]}
+{"id":12050,"name":"Black Mageweave Robe","skill":[197],"learnedAt":210,"reagents":[[4339,3],[8343,1]],"creates":[10001,1,1]}
+{"id":12052,"name":"Shadoweave Pants","skill":[197],"learnedAt":210,"reagents":[[4339,3],[10285,2],[8343,1]],"creates":[10002,1,1]}
+{"id":12053,"name":"Black Mageweave Gloves","skill":[197],"learnedAt":215,"reagents":[[4339,2],[8343,2]],"creates":[10003,1,1]}
+{"id":12055,"name":"Shadoweave Robe","skill":[197],"learnedAt":215,"reagents":[[4339,3],[10285,2],[8343,1]],"creates":[10004,1,1]}
+{"id":12056,"name":"Red Mageweave Vest","skill":[197],"learnedAt":215,"reagents":[[4339,3],[2604,2],[8343,1]],"creates":[10007,1,1]}
+{"id":12059,"name":"White Bandit Mask","skill":[197],"learnedAt":215,"reagents":[[4339,1],[2324,1],[8343,1]],"creates":[10008,1,1]}
+{"id":12060,"name":"Red Mageweave Pants","skill":[197],"learnedAt":215,"reagents":[[4339,3],[2604,2],[8343,1]],"creates":[10009,1,1]}
+{"id":12061,"name":"Orange Mageweave Shirt","skill":[197],"learnedAt":215,"reagents":[[4339,1],[6261,1],[8343,1]],"creates":[10056,1,1]}
+{"id":12062,"name":"Stormcloth Pants","skill":[197],"reagents":[[4339,4],[7079,2],[8343,2]],"creates":[10010,1,1]}
+{"id":12063,"name":"Stormcloth Gloves","skill":[197],"reagents":[[4339,3],[7079,2],[8343,2]],"creates":[10011,1,1]}
+{"id":12064,"name":"Orange Martial Shirt","skill":[197],"learnedAt":220,"reagents":[[4339,2],[6261,2],[8343,1]],"creates":[10052,1,1]}
+{"id":12065,"name":"Mageweave Bag","skill":[197],"learnedAt":225,"reagents":[[4339,4],[4291,2]],"creates":[10050,1,1]}
+{"id":12066,"name":"Red Mageweave Gloves","skill":[197],"learnedAt":225,"reagents":[[4339,3],[2604,2],[8343,2]],"creates":[10018,1,1]}
+{"id":12067,"name":"Dreamweave Gloves","skill":[197],"learnedAt":225,"reagents":[[4339,4],[8153,4],[10286,2],[8343,2]],"creates":[10019,1,1]}
+{"id":12068,"name":"Stormcloth Vest","skill":[197],"reagents":[[4339,5],[7079,3],[8343,2]],"creates":[10020,1,1]}
+{"id":12069,"name":"Cindercloth Robe","skill":[197],"learnedAt":225,"reagents":[[4339,5],[7077,2],[8343,2]],"creates":[10042,1,1]}
+{"id":12070,"name":"Dreamweave Vest","skill":[197],"learnedAt":225,"reagents":[[4339,6],[8153,6],[10286,2],[8343,2]],"creates":[10021,1,1]}
+{"id":12071,"name":"Shadoweave Gloves","skill":[197],"learnedAt":225,"reagents":[[4339,5],[10285,5],[8343,2]],"creates":[10023,1,1]}
+{"id":12072,"name":"Black Mageweave Headband","skill":[197],"learnedAt":230,"reagents":[[4339,3],[8343,2]],"creates":[10024,1,1]}
 {"id":12073,"name":"Black Mageweave Boots","skill":[197],"learnedAt":230,"reagents":[[4339,3],[8343,2],[4304,2]],"creates":[10026,1,1]}
+{"id":12074,"name":"Black Mageweave Shoulders","skill":[197],"learnedAt":230,"reagents":[[4339,3],[8343,2]],"creates":[10027,1,1]}
+{"id":12075,"name":"Lavender Mageweave Shirt","skill":[197],"learnedAt":230,"reagents":[[4339,2],[4342,2],[8343,2]],"creates":[10054,1,1]}
+{"id":12076,"name":"Shadoweave Shoulders","skill":[197],"learnedAt":235,"reagents":[[4339,5],[10285,4],[8343,2]],"creates":[10028,1,1]}
+{"id":12077,"name":"Simple Black Dress","skill":[197],"learnedAt":235,"reagents":[[4339,3],[2325,1],[8343,1],[2324,1]],"creates":[10053,1,1]}
+{"id":12078,"name":"Red Mageweave Shoulders","skill":[197],"learnedAt":235,"reagents":[[4339,4],[2604,2],[8343,3]],"creates":[10029,1,1]}
+{"id":12079,"name":"Red Mageweave Bag","skill":[197],"learnedAt":235,"reagents":[[4339,4],[2604,2],[8343,2]],"creates":[10051,1,1]}
+{"id":12080,"name":"Pink Mageweave Shirt","skill":[197],"learnedAt":235,"reagents":[[4339,3],[10290,1],[8343,1]],"creates":[10055,1,1]}
+{"id":12081,"name":"Admiral's Hat","skill":[197],"learnedAt":240,"reagents":[[4339,5],[8343,2]],"creates":[10030,1,1]}
+{"id":12082,"name":"Shadoweave Boots","skill":[197],"learnedAt":240,"reagents":[[4339,6],[10285,6],[8343,3],[4304,2]],"creates":[10031,1,1]}
+{"id":12083,"name":"Stormcloth Headband","skill":[197],"reagents":[[4339,4],[7079,4],[8343,2]],"creates":[10032,1,1]}
+{"id":12084,"name":"Red Mageweave Headband","skill":[197],"learnedAt":240,"reagents":[[4339,4],[2604,2],[8343,2]],"creates":[10033,1,1]}
+{"id":12085,"name":"Tuxedo Shirt","skill":[197],"learnedAt":240,"reagents":[[4339,4],[8343,2]],"creates":[10034,1,1]}
+{"id":12086,"name":"Shadoweave Mask","skill":[197],"learnedAt":245,"reagents":[[4339,2],[10285,8],[8343,2]],"creates":[10025,1,1]}
+{"id":12087,"name":"Stormcloth Shoulders","skill":[197],"reagents":[[4339,5],[7079,6],[8343,3]],"creates":[10038,1,1]}
+{"id":12088,"name":"Cindercloth Boots","skill":[197],"learnedAt":245,"reagents":[[4339,5],[8343,3]],"creates":[10044,1,1]}
+{"id":12089,"name":"Tuxedo Pants","skill":[197],"learnedAt":245,"reagents":[[4339,4],[8343,3]],"creates":[10035,1,1]}
+{"id":12090,"name":"Stormcloth Boots","skill":[197],"reagents":[[4339,6],[7079,6],[8343,3],[4304,2]],"creates":[10039,1,1]}
+{"id":12091,"name":"White Wedding Dress","skill":[197],"learnedAt":250,"reagents":[[4339,5],[8343,3],[2324,1]],"creates":[10040,1,1]}
+{"id":12092,"name":"Dreamweave Circlet","skill":[197],"learnedAt":250,"reagents":[[4339,8],[8153,4],[10286,2],[8343,3],[6037,1],[1529,1]],"creates":[10041,1,1]}
+{"id":12093,"name":"Tuxedo Jacket","skill":[197],"learnedAt":250,"reagents":[[4339,5],[8343,3]],"creates":[10036,1,1]}
+{"id":12578,"name":"Create Oathstone of Ysera's Dragonflight","creates":[10589,1,1]}
 {"id":12584,"name":"Gold Power Core","skill":[202],"learnedAt":150,"reagents":[[3577,1]],"creates":[10558,3,3]}
 {"id":12585,"name":"Solid Blasting Powder","skill":[202],"learnedAt":175,"reagents":[[7912,2]],"creates":[10505,1,1]}
+{"id":12586,"name":"Solid Dynamite","skill":[202],"learnedAt":175,"reagents":[[10505,1],[4306,1]],"creates":[10507,2,2]}
+{"id":12587,"name":"Bright-Eye Goggles","skill":[202],"learnedAt":175,"reagents":[[4234,6],[3864,2]],"creates":[10499,1,1]}
 {"id":12589,"name":"Mithril Tube","skill":[202],"learnedAt":195,"reagents":[[3860,3]],"creates":[10559,1,1]}
+{"id":12590,"name":"Gyromatic Micro-Adjustor","skill":[202],"learnedAt":175,"reagents":[[3859,4]],"creates":[10498,1,1]}
 {"id":12591,"name":"Unstable Trigger","skill":[202],"learnedAt":200,"reagents":[[3860,1],[4338,1],[10505,1]],"creates":[10560,1,1]}
+{"id":12594,"name":"Fire Goggles","skill":[202],"learnedAt":205,"reagents":[[4385,1],[3864,2],[7068,2],[4234,4]],"creates":[10500,1,1]}
+{"id":12595,"name":"Mithril Blunderbuss","skill":[202],"learnedAt":205,"reagents":[[10559,1],[10560,1],[4400,1],[3860,4],[7068,2]],"creates":[10508,1,1]}
+{"id":12597,"name":"Deadly Scope","skill":[202],"learnedAt":210,"reagents":[[10559,1],[7909,2],[4304,2]],"creates":[10546,1,1]}
 {"id":12599,"name":"Mithril Casing","skill":[202],"learnedAt":215,"reagents":[[3860,3]],"creates":[10561,1,1]}
 {"id":12603,"name":"Mithril Frag Bomb","skill":[202],"learnedAt":215,"reagents":[[10561,1],[10560,1],[10505,1]],"creates":[10514,3,3]}
+{"id":12607,"name":"Catseye Ultra Goggles","skill":[202],"learnedAt":220,"reagents":[[4304,4],[7909,2],[10592,1]],"creates":[10501,1,1]}
 {"id":12609,"name":"Catseye Elixir","skill":[171],"learnedAt":200,"reagents":[[3821,1],[3818,1],[3371,1]],"creates":[10592,1,1]}
+{"id":12614,"name":"Mithril Heavy-bore Rifle","skill":[202],"learnedAt":220,"reagents":[[10559,2],[10560,1],[4400,1],[3860,6],[3864,2]],"creates":[10510,1,1]}
+{"id":12615,"name":"Spellpower Goggles Xtreme","skill":[202],"learnedAt":225,"reagents":[[4304,4],[7910,2]],"creates":[10502,1,1]}
+{"id":12616,"name":"Parachute Cloak","skill":[202],"learnedAt":225,"reagents":[[4339,4],[10285,2],[10560,1],[10505,4]],"creates":[10518,1,1]}
+{"id":12617,"name":"Deepdive Helmet","skill":[202],"learnedAt":230,"reagents":[[3860,8],[10561,1],[6037,1],[818,4],[774,4]],"creates":[10506,1,1]}
+{"id":12618,"name":"Rose Colored Goggles","skill":[202],"learnedAt":230,"reagents":[[4304,6],[7910,2]],"creates":[10503,1,1]}
 {"id":12619,"name":"Hi-Explosive Bomb","skill":[202],"learnedAt":235,"reagents":[[10561,2],[10560,1],[10505,2]],"creates":[10562,4,4]}
+{"id":12620,"name":"Sniper Scope","skill":[202],"learnedAt":240,"reagents":[[10559,1],[7910,1],[6037,2]],"creates":[10548,1,1]}
+{"id":12622,"name":"Green Lens","skill":[202],"learnedAt":245,"reagents":[[4304,8],[1529,3],[7909,3],[10286,2],[8153,2]],"creates":[10504,1,1]}
+{"id":12624,"name":"Mithril Mechanical Dragonling","skill":[202],"learnedAt":250,"reagents":[[3860,4],[7077,2],[6037,4],[7910,1]],"creates":[10576,1,1]}
+{"id":12715,"name":"Goblin Rocket Fuel Recipe","skill":[202],"learnedAt":205,"reagents":[[39354,1],[10647,1]],"creates":[10644,1,1]}
+{"id":12716,"name":"Goblin Mortar","skill":[202],"learnedAt":205,"reagents":[[10559,2],[3860,4],[10505,5],[10558,1],[7068,1]],"creates":[10577,1,1]}
+{"id":12717,"name":"Goblin Mining Helmet","skill":[202],"learnedAt":205,"reagents":[[3860,8],[3864,1],[7067,4]],"creates":[10542,1,1]}
+{"id":12718,"name":"Goblin Construction Helmet","skill":[202],"learnedAt":205,"reagents":[[3860,8],[3864,1],[7068,4]],"creates":[10543,1,1]}
+{"id":12722,"name":"Goblin Radio","skill":[202],"reagents":[[10561,1],[3860,2],[4389,1],[10560,1]],"creates":[10585,1,1]}
+{"id":12735,"name":"Fill the Egg of Hakkar","reagents":[[10465,1],[10663,1]],"creates":[10662,1,1]}
+{"id":12754,"name":"The Big One","skill":[202],"learnedAt":235,"reagents":[[10561,1],[9061,1],[10507,6],[10560,1]],"creates":[10586,2,2]}
+{"id":12755,"name":"Goblin Bomb Dispenser","skill":[202],"learnedAt":230,"reagents":[[10561,2],[10505,4],[6037,6],[10560,1],[4407,2]],"creates":[10587,1,1]}
+{"id":12758,"name":"Goblin Rocket Helmet","skill":[202],"learnedAt":245,"reagents":[[10543,1],[9061,4],[3860,4],[10560,1]],"creates":[10588,1,1]}
+{"id":12759,"name":"Gnomish Death Ray","skill":[202],"learnedAt":240,"reagents":[[10559,2],[10560,1],[12808,1],[7972,4],[9060,1]],"creates":[10645,1,1]}
+{"id":12760,"name":"Goblin Sapper Charge","skill":[202],"learnedAt":205,"reagents":[[4338,1],[10505,3],[10560,1]],"creates":[10646,1,1]}
+{"id":12802,"name":"Getting Tide Pool Sample #1","creates":[10691,0,0]}
+{"id":12805,"name":"Getting Tide Pool Sample #2","creates":[10692,0,0]}
+{"id":12806,"name":"Getting Tide Pool Sample #3","creates":[10693,0,0]}
+{"id":12808,"name":"Getting Tide Pool Sample #4","creates":[10694,0,0]}
+{"id":12895,"name":"Inlaid Mithril Cylinder Plans","skill":[202],"learnedAt":205,"reagents":[[39354,1],[10647,1]],"creates":[10713,1,1]}
+{"id":12897,"name":"Gnomish Goggles","skill":[202],"learnedAt":215,"reagents":[[10500,1],[10559,1],[10558,2],[4234,2]],"creates":[10545,1,1]}
+{"id":12899,"name":"Gnomish Shrink Ray","skill":[202],"learnedAt":205,"reagents":[[10559,1],[10560,1],[3860,4],[1529,2]],"creates":[10716,1,1]}
+{"id":12900,"name":"Mobile Alarm","skill":[202],"reagents":[[10559,1],[10560,1],[3860,4]],"creates":[10719,1,1]}
+{"id":12902,"name":"Gnomish Net-o-Matic Projector","skill":[202],"learnedAt":210,"reagents":[[10559,1],[10285,2],[4337,4],[10505,2],[3860,4]],"creates":[10720,1,1]}
+{"id":12903,"name":"Gnomish Harm Prevention Belt","skill":[202],"learnedAt":215,"reagents":[[7387,1],[3860,4],[6037,2],[10560,1],[7909,2]],"creates":[10721,1,1]}
+{"id":12904,"name":"Gnomish Ham Radio","skill":[202],"reagents":[[10561,1],[3860,2],[4389,1],[10560,1]],"creates":[10723,1,1]}
+{"id":12905,"name":"Gnomish Rocket Boots","skill":[202],"learnedAt":210,"reagents":[[10026,1],[10559,2],[4234,4],[10505,8],[4389,4]],"creates":[10724,1,1]}
+{"id":12906,"name":"Gnomish Battle Chicken","skill":[202],"learnedAt":230,"reagents":[[10561,1],[6037,6],[3860,6],[9060,2],[10558,1],[1529,2]],"creates":[10725,1,1]}
+{"id":12907,"name":"Gnomish Mind Control Cap","skill":[202],"learnedAt":235,"reagents":[[3860,10],[6037,4],[10558,1],[7910,2],[4338,4]],"creates":[10726,1,1]}
+{"id":12908,"name":"Goblin Dragon Gun","skill":[202],"learnedAt":240,"reagents":[[10559,2],[9061,4],[3860,6],[6037,6],[10560,1]],"creates":[10727,1,1]}
+{"id":12998,"name":"Create Yeh'kinya's Scroll","creates":[10818,1,1]}
+{"id":13028,"name":"Goldthorn Tea","skill":[185],"learnedAt":175,"reagents":[[3821,1],[159,1]],"creates":[10841,4,4]}
+{"id":13240,"name":"The Mortar: Reloaded","skill":[202],"learnedAt":205,"reagents":[[10577,1],[3860,1],[10505,3]],"creates":[10577,1,1]}
+{"id":13325,"name":"Transponder Summon","creates":[9173,1,1]}
 {"id":13361,"name":"Greater Magic Essence","reagents":[[10938,3]],"creates":[10939,1,1]}
+{"id":13362,"name":"Lesser Magic Essence","creates":[10938,3,3]}
+{"id":13399,"name":"Cultivate Packet of Seeds","reagents":[[11018,2],[11022,1]],"creates":[11024,1,1]}
+{"id":13497,"name":"Greater Astral Essence","reagents":[[10998,3]],"creates":[11082,1,1]}
 {"id":13498,"name":"Lesser Astral Essence","creates":[10998,3,3]}
+{"id":13630,"name":"Scraping","creates":[11131,0,0]}
 {"id":13632,"name":"Greater Mystic Essence","reagents":[[11134,2]],"creates":[11135,1,1]}
 {"id":13633,"name":"Lesser Mystic Essence","creates":[11134,3,3]}
+{"id":13714,"name":"Create Samophlange Manual","reagents":[[11148,5]],"creates":[11149,1,1]}
 {"id":13739,"name":"Greater Nether Essence","reagents":[[11174,3]],"creates":[11175,1,1]}
 {"id":13740,"name":"Lesser Nether Essence","creates":[11174,3,3]}
+{"id":13982,"name":"Bael'Gar's Fiery Essence","creates":[11230,1,1]}
+{"id":14199,"name":"Create Samophlange Manual","reagents":[[11147,1],[11148,4]],"creates":[11149,1,1]}
+{"id":14209,"name":"Signing","creates":[11270,1,1]}
+{"id":14210,"name":"Signing","creates":[11282,1,1]}
+{"id":14227,"name":"Signing","creates":[11283,1,1]}
+{"id":14293,"name":"Lesser Magic Wand","skill":[333],"learnedAt":10,"reagents":[[4470,1],[10938,1]],"creates":[11287,1,1]}
+{"id":14807,"name":"Greater Magic Wand","skill":[333],"learnedAt":70,"reagents":[[4470,1],[10939,1]],"creates":[11288,1,1]}
+{"id":14809,"name":"Lesser Mystic Wand","skill":[333],"learnedAt":155,"reagents":[[11291,1],[11134,1],[11083,1]],"creates":[11289,1,1]}
+{"id":14810,"name":"Greater Mystic Wand","skill":[333],"learnedAt":175,"reagents":[[11291,1],[11135,1],[11137,1]],"creates":[11290,1,1]}
+{"id":14891,"name":"Smelt Dark Iron","skill":[186],"learnedAt":300,"reagents":[[11370,8]],"creates":[11371,1,1]}
+{"id":14929,"name":"Fill Nagmara's Vial","creates":[11413,1,1]}
+{"id":15065,"name":"Create Tablet Transcript","creates":[11470,1,1]}
+{"id":15120,"name":"Cenarion Beacon","creates":[11511,1,1]}
+{"id":15187,"name":"Create Sparkling Stone","creates":[9307,1,1]}
+{"id":15211,"name":"Create Pylon User's Manual","creates":[11482,1,1]}
+{"id":15247,"name":"Conjure Fel Salve","creates":[11582,1,1]}
+{"id":15255,"name":"Mechanical Repair Kit","skill":[202],"learnedAt":200,"reagents":[[3860,1],[4338,1],[10505,1]],"creates":[11590,1,1]}
+{"id":15292,"name":"Dark Iron Pulverizer","skill":[164],"learnedAt":265,"reagents":[[11371,18],[7077,4]],"creates":[11608,1,1]}
+{"id":15293,"name":"Dark Iron Mail","skill":[164],"learnedAt":270,"reagents":[[11371,10],[7077,2]],"creates":[11606,1,1]}
+{"id":15294,"name":"Dark Iron Sunderer","skill":[164],"learnedAt":275,"reagents":[[11371,26],[7077,4]],"creates":[11607,1,1]}
+{"id":15295,"name":"Dark Iron Shoulders","skill":[164],"learnedAt":280,"reagents":[[11371,6],[7077,1]],"creates":[11605,1,1]}
+{"id":15296,"name":"Dark Iron Plate","skill":[164],"learnedAt":285,"reagents":[[11371,20],[7077,8]],"creates":[11604,1,1]}
+{"id":15303,"name":"DEBUG Create Samophlange Manual","reagents":[[11616,5],[11613,1]],"creates":[11149,1,1]}
+{"id":15304,"name":"DEBUG Create Samophlange Manual","reagents":[[11613,1],[11616,5]],"creates":[11149,1,1]}
+{"id":15342,"name":"Create Windblossom Berries","creates":[11950,8,12]}
+{"id":15343,"name":"Create Whipper Root Tubers","creates":[11951,3,7]}
+{"id":15344,"name":"Create Night Dragon's Breath","creates":[11952,3,7]}
 {"id":15491,"name":"Collect Blessed Water","creates":[5646,0,0]}
+{"id":15596,"name":"Smoking Heart of the Mountain","skill":[333],"learnedAt":265,"reagents":[[7078,3],[14343,3]],"creates":[11811,1,1]}
 {"id":15628,"name":"Pet Bombling","skill":[202],"learnedAt":205,"reagents":[[4394,1],[7077,1],[7191,1],[3860,6]],"creates":[11825,1,1]}
+{"id":15633,"name":"Lil' Smoky","skill":[202],"learnedAt":205,"reagents":[[7075,1],[4389,2],[7191,1],[3860,2],[6037,1]],"creates":[11826,1,1]}
+{"id":15649,"name":"Collect Corrupted Water","creates":[12567,0,0]}
+{"id":15698,"name":"Filling Empty Jar","creates":[11947,1,1]}
+{"id":15699,"name":"Filling Empty Jar","creates":[11949,1,1]}
+{"id":15702,"name":"Filling Empty Jar","creates":[11954,1,1]}
 {"id":15833,"name":"Dreamless Sleep Potion","skill":[171],"learnedAt":230,"reagents":[[8831,3],[3371,1]],"creates":[12190,1,1]}
+{"id":15853,"name":"Lean Wolf Steak","skill":[185],"learnedAt":125,"reagents":[[1015,1]],"creates":[12209,1,1]}
+{"id":15855,"name":"Roast Raptor","skill":[185],"learnedAt":175,"reagents":[[12184,1]],"creates":[12210,1,1]}
+{"id":15856,"name":"Hot Wolf Ribs","skill":[185],"learnedAt":175,"reagents":[[12203,1]],"creates":[13851,1,1]}
+{"id":15861,"name":"Jungle Stew","skill":[185],"learnedAt":175,"reagents":[[12202,1],[159,1]],"creates":[12212,2,2]}
+{"id":15863,"name":"Carrion Surprise","skill":[185],"learnedAt":175,"reagents":[[12037,1]],"creates":[12213,1,1]}
+{"id":15865,"name":"Mystery Stew","skill":[185],"learnedAt":175,"reagents":[[12037,1],[2596,1]],"creates":[12214,1,1]}
+{"id":15906,"name":"Dragonbreath Chili","skill":[185],"learnedAt":200,"reagents":[[12037,1],[4402,1]],"creates":[12217,1,1]}
+{"id":15910,"name":"Heavy Kodo Stew","skill":[185],"learnedAt":200,"reagents":[[12204,2]],"creates":[12215,2,2]}
+{"id":15915,"name":"Spiced Chili Crab","skill":[185],"learnedAt":225,"reagents":[[12206,1]],"creates":[12216,1,1]}
+{"id":15933,"name":"Monster Omelet","skill":[185],"learnedAt":225,"reagents":[[12207,1]],"creates":[12218,1,1]}
+{"id":15935,"name":"Crispy Bat Wing","skill":[185],"learnedAt":1,"reagents":[[12223,1]],"creates":[12224,1,1]}
+{"id":15958,"name":"Collect Rookery Egg","creates":[12241,1,1]}
+{"id":15972,"name":"Glinting Steel Dagger","skill":[164],"learnedAt":180,"reagents":[[3859,10],[3466,2],[1206,1],[7067,1],[4234,1]],"creates":[12259,1,1]}
+{"id":15973,"name":"Searing Golden Blade","skill":[164],"learnedAt":190,"reagents":[[3859,10],[3577,4],[7068,2],[4234,2]],"creates":[12260,1,1]}
+{"id":15998,"name":"Capture Worg Pup","creates":[12263,1,1]}
+{"id":16073,"name":"Filling","creates":[12347,0,0]}
+{"id":16077,"name":"Filling","creates":[12349,0,0]}
+{"id":16153,"name":"Smelt Thorium","skill":[186],"learnedAt":200,"reagents":[[10620,1]],"creates":[12359,1,1]}
+{"id":16195,"name":"Create Knucklebone Pouch","reagents":[[12442,1],[12440,6]],"creates":[12443,1,1]}
+{"id":16197,"name":"Empty Charm Pouch","creates":[12442,1,1]}
+{"id":16351,"name":"Create Cache of Mau'ari","creates":[12384,1,1]}
+{"id":16639,"name":"Dense Grinding Stone","skill":[164],"learnedAt":250,"reagents":[[12365,4]],"creates":[12644,1,1]}
+{"id":16640,"name":"Dense Weightstone","skill":[164],"learnedAt":250,"reagents":[[12365,1],[14047,1]],"creates":[12643,1,1]}
 {"id":16641,"name":"Dense Sharpening Stone","skill":[164],"learnedAt":250,"reagents":[[12365,1]],"creates":[12404,1,1]}
+{"id":16642,"name":"Thorium Armor","skill":[164],"learnedAt":250,"reagents":[[12359,16],[12361,1]],"creates":[12405,1,1]}
+{"id":16643,"name":"Thorium Belt","skill":[164],"learnedAt":250,"reagents":[[12359,8]],"creates":[12406,1,1]}
+{"id":16644,"name":"Thorium Bracers","skill":[164],"learnedAt":255,"reagents":[[12359,8]],"creates":[12408,1,1]}
+{"id":16645,"name":"Radiant Belt","skill":[164],"learnedAt":260,"reagents":[[12359,10],[7077,2]],"creates":[12416,1,1]}
+{"id":16646,"name":"Imperial Plate Shoulders","skill":[164],"learnedAt":265,"reagents":[[12359,12],[8170,6]],"creates":[12428,1,1]}
+{"id":16647,"name":"Imperial Plate Belt","skill":[164],"learnedAt":265,"reagents":[[12359,10],[8170,6]],"creates":[12424,1,1]}
+{"id":16648,"name":"Radiant Breastplate","skill":[164],"learnedAt":270,"reagents":[[12359,18],[7077,2],[7910,1]],"creates":[12415,1,1]}
+{"id":16649,"name":"Imperial Plate Bracers","skill":[164],"learnedAt":270,"reagents":[[12359,12]],"creates":[12425,1,1]}
+{"id":16650,"name":"Wildthorn Mail","skill":[164],"learnedAt":270,"reagents":[[12359,40],[12655,2],[12803,4],[8153,4],[12364,1]],"creates":[12624,1,1]}
+{"id":16651,"name":"Thorium Shield Spike","skill":[164],"learnedAt":275,"reagents":[[12359,4],[12644,4],[7076,2]],"creates":[12645,1,1]}
+{"id":16652,"name":"Thorium Boots","skill":[164],"learnedAt":280,"reagents":[[12359,12],[8170,8]],"creates":[12409,1,1]}
+{"id":16653,"name":"Thorium Helm","skill":[164],"learnedAt":280,"reagents":[[12359,12],[7910,1]],"creates":[12410,1,1]}
+{"id":16654,"name":"Radiant Gloves","skill":[164],"learnedAt":285,"reagents":[[12359,18],[7077,4]],"creates":[12418,1,1]}
+{"id":16655,"name":"Fiery Plate Gauntlets","skill":[164],"learnedAt":290,"reagents":[[12359,20],[12655,6],[7078,2],[7910,4]],"creates":[12631,1,1]}
+{"id":16656,"name":"Radiant Boots","skill":[164],"learnedAt":290,"reagents":[[12359,14],[7077,4]],"creates":[12419,1,1]}
+{"id":16657,"name":"Imperial Plate Boots","skill":[164],"learnedAt":295,"reagents":[[12359,18]],"creates":[12426,1,1]}
+{"id":16658,"name":"Imperial Plate Helm","skill":[164],"learnedAt":295,"reagents":[[12359,18],[7910,1]],"creates":[12427,1,1]}
+{"id":16659,"name":"Radiant Circlet","skill":[164],"learnedAt":295,"reagents":[[12359,18],[7077,4]],"creates":[12417,1,1]}
+{"id":16660,"name":"Dawnbringer Shoulders","skill":[164],"learnedAt":290,"reagents":[[12359,20],[12360,4],[12364,2],[7080,2]],"creates":[12625,1,1]}
+{"id":16661,"name":"Storm Gauntlets","skill":[164],"learnedAt":295,"reagents":[[12359,20],[12655,4],[7080,4],[12361,4]],"creates":[12632,1,1]}
+{"id":16662,"name":"Thorium Leggings","skill":[164],"learnedAt":300,"reagents":[[12359,12]],"creates":[12414,1,1]}
+{"id":16663,"name":"Imperial Plate Chest","skill":[164],"learnedAt":300,"reagents":[[12359,20]],"creates":[12422,1,1]}
+{"id":16664,"name":"Runic Plate Shoulders","skill":[164],"learnedAt":300,"reagents":[[12359,20],[12360,2],[3577,6]],"creates":[12610,1,1]}
+{"id":16665,"name":"Runic Plate Boots","skill":[164],"learnedAt":300,"reagents":[[12359,20],[12360,2],[2842,10]],"creates":[12611,1,1]}
+{"id":16667,"name":"Demon Forged Breastplate","skill":[164],"learnedAt":285,"reagents":[[12359,40],[12662,10],[12361,4],[7910,4]],"creates":[12628,1,1]}
+{"id":16724,"name":"Whitesoul Helm","skill":[164],"learnedAt":300,"reagents":[[12359,20],[12655,4],[6037,6],[3577,6],[12800,2]],"creates":[12633,1,1]}
+{"id":16725,"name":"Radiant Leggings","skill":[164],"learnedAt":300,"reagents":[[12359,20],[7077,4]],"creates":[12420,1,1]}
+{"id":16726,"name":"Runic Plate Helm","skill":[164],"learnedAt":300,"reagents":[[12359,30],[12360,2],[6037,2],[12364,1]],"creates":[12612,1,1]}
+{"id":16728,"name":"Helm of the Great Chief","skill":[164],"learnedAt":300,"reagents":[[12359,40],[12655,4],[12799,6],[12364,2]],"creates":[12636,1,1]}
+{"id":16729,"name":"Lionheart Helm","skill":[164],"learnedAt":300,"reagents":[[12359,80],[12360,12],[12361,10],[12800,4]],"creates":[12640,1,1]}
+{"id":16730,"name":"Imperial Plate Leggings","skill":[164],"learnedAt":300,"reagents":[[12359,24]],"creates":[12429,1,1]}
+{"id":16731,"name":"Runic Breastplate","skill":[164],"learnedAt":300,"reagents":[[12359,40],[12360,2],[7910,1]],"creates":[12613,1,1]}
+{"id":16732,"name":"Runic Plate Leggings","skill":[164],"learnedAt":300,"reagents":[[12359,40],[12360,2],[7910,1]],"creates":[12614,1,1]}
+{"id":16741,"name":"Stronghold Gauntlets","skill":[164],"learnedAt":300,"reagents":[[12360,15],[12655,20],[7076,10],[12361,4],[12799,4]],"creates":[12639,1,1]}
+{"id":16742,"name":"Enchanted Thorium Helm","skill":[164],"learnedAt":300,"reagents":[[12360,6],[12655,16],[7076,6],[12799,2],[12800,1]],"creates":[12620,1,1]}
+{"id":16744,"name":"Enchanted Thorium Leggings","skill":[164],"learnedAt":300,"reagents":[[12360,10],[12655,20],[7080,6],[12361,2],[12364,1]],"creates":[12619,1,1]}
+{"id":16745,"name":"Enchanted Thorium Breastplate","skill":[164],"learnedAt":300,"reagents":[[12360,8],[12655,24],[7076,4],[7080,4],[12364,2],[12800,2]],"creates":[12618,1,1]}
+{"id":16746,"name":"Invulnerable Mail","skill":[164],"learnedAt":300,"reagents":[[12360,30],[12655,30],[12364,6],[12800,6]],"creates":[12641,1,1]}
+{"id":16781,"name":"Combining Charms","reagents":[[12721,1]],"creates":[12723,1,1]}
+{"id":16986,"name":"Blood Talon","skill":[164],"reagents":[[12655,10],[12360,10],[12662,8],[7910,10],[12644,2]],"creates":[12795,1,1]}
+{"id":16987,"name":"Darkspear","skill":[164],"reagents":[[12655,20],[12804,20],[12364,2],[12800,2],[12644,2]],"creates":[12802,1,1]}
+{"id":16988,"name":"Hammer of the Titans","skill":[164],"learnedAt":300,"reagents":[[12359,50],[12360,15],[12809,4],[12810,6],[7076,10]],"creates":[12796,1,1]}
+{"id":16991,"name":"Annihilator","skill":[164],"learnedAt":300,"reagents":[[12359,40],[12360,12],[12808,10],[12364,8],[12644,2],[12810,4]],"creates":[12798,1,1]}
+{"id":16992,"name":"Frostguard","skill":[164],"learnedAt":300,"reagents":[[12360,18],[12361,8],[12800,8],[7080,4],[12644,2],[12810,4]],"creates":[12797,1,1]}
+{"id":16993,"name":"Masterwork Stormhammer","skill":[164],"learnedAt":300,"reagents":[[12655,20],[12364,8],[12799,8],[7076,6],[12810,4]],"creates":[12794,1,1]}
+{"id":17048,"name":"Soul Claim","creates":[12847,1,1]}
+{"id":17133,"name":"Create Pamela's Doll","reagents":[[12886,1],[12887,1],[12888,1]],"creates":[12885,1,1]}
+{"id":17161,"name":"Taking Moonwell Sample","creates":[12907,0,0]}
+{"id":17180,"name":"Enchanted Thorium Bar","skill":[333],"learnedAt":250,"reagents":[[12359,1],[11176,3]],"creates":[12655,1,1]}
+{"id":17181,"name":"Enchanted Leather","skill":[333],"learnedAt":250,"reagents":[[8170,1],[16202,1]],"creates":[12810,1,1]}
+{"id":17187,"name":"Transmute: Arcanite","skill":[171],"learnedAt":275,"reagents":[[12359,1],[12363,1]],"creates":[12360,1,1]}
+{"id":17269,"name":"Create Resonating Skull","reagents":[[13157,1]],"creates":[13155,1,1]}
+{"id":17270,"name":"Create Bone Dust","reagents":[[13157,1]],"creates":[13159,1,1]}
 {"id":17527,"name":"Mighty Rage Potion","reagents":[[5637,1],[3356,1],[3371,1]],"creates":[5633,1,1]}
+{"id":17529,"name":"Vitreous Focuser","creates":[13370,1,1]}
+{"id":17551,"name":"Stonescale Oil","skill":[171],"learnedAt":250,"reagents":[[13422,1]],"creates":[13423,1,1]}
+{"id":17552,"name":"Mighty Rage Potion","skill":[171],"learnedAt":255,"reagents":[[8846,3],[3371,1]],"creates":[13442,1,1]}
 {"id":17553,"name":"Superior Mana Potion","skill":[171],"learnedAt":260,"reagents":[[8838,2],[8839,2],[3371,1]],"creates":[13443,1,1]}
+{"id":17554,"name":"Elixir of Superior Defense","skill":[171],"learnedAt":265,"reagents":[[13423,2],[8838,1],[3371,1]],"creates":[13445,1,1]}
 {"id":17555,"name":"Elixir of the Sages","skill":[171],"learnedAt":270,"reagents":[[13463,1],[13466,2],[3371,1]],"creates":[13447,1,1]}
 {"id":17556,"name":"Major Healing Potion","skill":[171],"learnedAt":275,"reagents":[[13464,2],[13465,1],[3371,1]],"creates":[13446,1,1]}
+{"id":17557,"name":"Elixir of Brute Force","skill":[171],"learnedAt":275,"reagents":[[8846,2],[13466,2],[3371,1]],"creates":[13453,1,1]}
 {"id":17559,"name":"Transmute: Air to Fire","skill":[171],"learnedAt":275,"reagents":[[7082,1]],"creates":[7078,1,1]}
 {"id":17560,"name":"Transmute: Fire to Earth","skill":[171],"learnedAt":275,"reagents":[[7078,1]],"creates":[7076,1,1]}
 {"id":17561,"name":"Transmute: Earth to Water","skill":[171],"learnedAt":275,"reagents":[[7076,1]],"creates":[7080,1,1]}
@@ -354,6 +775,7 @@
 {"id":17564,"name":"Transmute: Water to Undeath","skill":[171],"learnedAt":275,"reagents":[[7080,1]],"creates":[12808,1,1]}
 {"id":17565,"name":"Transmute: Life to Earth","skill":[171],"learnedAt":275,"reagents":[[12803,1]],"creates":[7076,1,1]}
 {"id":17566,"name":"Transmute: Earth to Life","skill":[171],"learnedAt":275,"reagents":[[7076,1]],"creates":[12803,1,1]}
+{"id":17570,"name":"Greater Stoneshield Potion","skill":[171],"learnedAt":280,"reagents":[[13423,2],[10620,1],[3371,1]],"creates":[13455,1,1]}
 {"id":17571,"name":"Elixir of the Mongoose","skill":[171],"learnedAt":280,"reagents":[[13465,2],[13466,2],[3371,1]],"creates":[13452,1,1]}
 {"id":17572,"name":"Purification Potion","skill":[171],"learnedAt":285,"reagents":[[13467,2],[13466,2],[3371,1]],"creates":[13462,1,1]}
 {"id":17573,"name":"Greater Arcane Elixir","skill":[171],"learnedAt":285,"reagents":[[13463,3],[13465,1],[3371,1]],"creates":[13454,1,1]}
@@ -364,27 +786,581 @@
 {"id":17578,"name":"Greater Shadow Protection Potion","skill":[171],"learnedAt":290,"reagents":[[3824,1],[13463,1],[3371,1]],"creates":[13459,1,1]}
 {"id":17579,"name":"Greater Holy Protection Potion","skill":[171],"reagents":[[7069,1],[13463,1],[3371,1]],"creates":[13460,1,1]}
 {"id":17580,"name":"Major Mana Potion","skill":[171],"learnedAt":295,"reagents":[[13463,3],[13467,2],[3371,1]],"creates":[13444,1,1]}
+{"id":17632,"name":"Alchemist Stone","skill":[171],"learnedAt":300,"reagents":[[9149,1],[25867,1],[25868,1],[22794,2],[23571,5]],"creates":[13503,1,1]}
+{"id":17634,"name":"Potion of Petrification","skill":[171],"learnedAt":300,"reagents":[[13423,7],[3371,1]],"creates":[13506,2,2]}
+{"id":17635,"name":"Flask of the Titans","skill":[171],"learnedAt":300,"reagents":[[8846,7],[13423,3],[13468,1],[3371,1]],"creates":[13510,2,2]}
+{"id":17636,"name":"Flask of Distilled Wisdom","skill":[171],"learnedAt":300,"reagents":[[13463,7],[13467,3],[13468,1],[3371,1]],"creates":[13511,2,2]}
 {"id":17637,"name":"Flask of Supreme Power","skill":[171],"learnedAt":300,"reagents":[[13463,7],[13465,3],[13468,1],[3371,1]],"creates":[13512,2,2]}
+{"id":17672,"name":"Summon Spectral Essence","creates":[13544,1,1]}
+{"id":17777,"name":"Create Commission","creates":[12846,1,1]}
 {"id":18238,"name":"Spotted Yellowtail","skill":[185],"learnedAt":225,"reagents":[[4603,1]],"creates":[6887,1,1]}
+{"id":18239,"name":"Cooked Glossy Mightfish","skill":[185],"learnedAt":225,"reagents":[[13754,1]],"creates":[13927,1,1]}
+{"id":18240,"name":"Grilled Squid","skill":[185],"learnedAt":240,"reagents":[[13755,1]],"creates":[13928,1,1]}
+{"id":18241,"name":"Filet of Redgill","skill":[185],"learnedAt":225,"reagents":[[13758,1]],"creates":[13930,1,1]}
+{"id":18242,"name":"Hot Smoked Bass","skill":[185],"learnedAt":240,"reagents":[[13756,1]],"creates":[13929,1,1]}
+{"id":18243,"name":"Nightfin Soup","skill":[185],"learnedAt":250,"reagents":[[13759,1],[159,1]],"creates":[13931,1,1]}
+{"id":18244,"name":"Poached Sunscale Salmon","skill":[185],"learnedAt":250,"reagents":[[13760,1]],"creates":[13932,1,1]}
+{"id":18245,"name":"Lobster Stew","skill":[185],"learnedAt":275,"reagents":[[13888,1],[159,1]],"creates":[13933,1,1]}
+{"id":18246,"name":"Mightfish Steak","skill":[185],"learnedAt":275,"reagents":[[13893,1]],"creates":[13934,1,1]}
+{"id":18247,"name":"Baked Salmon","skill":[185],"learnedAt":275,"reagents":[[13889,1]],"creates":[13935,1,1]}
+{"id":18367,"name":"Create Dawn's Gambit","creates":[12368,1,1]}
 {"id":18401,"name":"Bolt of Runecloth","skill":[197],"learnedAt":250,"reagents":[[14047,4]],"creates":[14048,1,1]}
+{"id":18402,"name":"Runecloth Belt","skill":[197],"learnedAt":255,"reagents":[[14048,3],[14341,1]],"creates":[13856,1,1]}
+{"id":18403,"name":"Frostweave Tunic","skill":[197],"learnedAt":255,"reagents":[[14048,5],[6260,2],[14341,1]],"creates":[13869,1,1]}
+{"id":18404,"name":"Frostweave Robe","skill":[197],"learnedAt":255,"reagents":[[14048,5],[7079,2],[14341,1]],"creates":[13868,1,1]}
+{"id":18405,"name":"Runecloth Bag","skill":[197],"learnedAt":260,"reagents":[[14048,5],[8170,2],[14341,1]],"creates":[14046,1,1]}
+{"id":18406,"name":"Runecloth Robe","skill":[197],"learnedAt":260,"reagents":[[14048,5],[14227,1],[14341,1]],"creates":[13858,1,1]}
+{"id":18407,"name":"Runecloth Tunic","skill":[197],"learnedAt":260,"reagents":[[14048,5],[14227,1],[14341,1]],"creates":[13857,1,1]}
+{"id":18408,"name":"Cindercloth Vest","skill":[197],"learnedAt":260,"reagents":[[14048,5],[7077,2],[14341,1]],"creates":[14042,1,1]}
+{"id":18409,"name":"Runecloth Cloak","skill":[197],"learnedAt":265,"reagents":[[14048,4],[14227,1]],"creates":[13860,1,1]}
+{"id":18411,"name":"Frostweave Gloves","skill":[197],"learnedAt":265,"reagents":[[14048,5],[6260,2],[14341,1]],"creates":[13870,1,1]}
+{"id":18412,"name":"Cindercloth Gloves","skill":[197],"learnedAt":270,"reagents":[[14048,4],[7077,2],[14341,1]],"creates":[14043,1,1]}
+{"id":18414,"name":"Brightcloth Robe","skill":[197],"learnedAt":270,"reagents":[[14048,4],[3577,2]],"creates":[14100,1,1]}
+{"id":18415,"name":"Brightcloth Gloves","skill":[197],"learnedAt":270,"reagents":[[14048,4],[3577,2]],"creates":[14101,1,1]}
+{"id":18417,"name":"Runecloth Gloves","skill":[197],"learnedAt":275,"reagents":[[14048,5],[14341,2]],"creates":[13863,1,1]}
+{"id":18418,"name":"Cindercloth Cloak","skill":[197],"learnedAt":275,"reagents":[[14048,5],[7078,1],[14341,1]],"creates":[14044,1,1]}
+{"id":18420,"name":"Brightcloth Cloak","skill":[197],"learnedAt":275,"reagents":[[14048,4],[3577,2]],"creates":[14103,1,1]}
+{"id":18423,"name":"Runecloth Boots","skill":[197],"learnedAt":280,"reagents":[[14048,4],[8170,2],[14341,1]],"creates":[13864,1,1]}
+{"id":18424,"name":"Frostweave Pants","skill":[197],"learnedAt":280,"reagents":[[14048,6],[6260,2],[14341,1]],"creates":[13871,1,1]}
+{"id":18434,"name":"Cindercloth Pants","skill":[197],"learnedAt":280,"reagents":[[14048,6],[7078,1],[14341,1]],"creates":[14045,1,1]}
+{"id":18437,"name":"Felcloth Boots","skill":[197],"learnedAt":285,"reagents":[[14048,2],[14256,2],[8170,2],[14341,1]],"creates":[14108,1,1]}
+{"id":18438,"name":"Runecloth Pants","skill":[197],"learnedAt":285,"reagents":[[14048,5],[14227,2],[14341,1]],"creates":[13865,1,1]}
+{"id":18439,"name":"Brightcloth Pants","skill":[197],"learnedAt":290,"reagents":[[14048,6],[3577,4]],"creates":[14104,1,1]}
+{"id":18444,"name":"Runecloth Headband","skill":[197],"learnedAt":295,"reagents":[[14048,6],[14341,2]],"creates":[13866,1,1]}
+{"id":18449,"name":"Runecloth Shoulders","skill":[197],"learnedAt":300,"reagents":[[14048,7],[14227,2],[8170,4],[14341,1]],"creates":[13867,1,1]}
+{"id":18451,"name":"Felcloth Robe","skill":[197],"learnedAt":300,"reagents":[[14048,8],[14256,3],[12662,2],[14341,2]],"creates":[14106,1,1]}
+{"id":18629,"name":"Runecloth Bandage","skill":[129],"learnedAt":260,"reagents":[[14047,1]],"creates":[14529,1,1]}
+{"id":18630,"name":"Heavy Runecloth Bandage","skill":[129],"learnedAt":290,"reagents":[[14047,2]],"creates":[14530,1,1]}
+{"id":18711,"name":"Forging","reagents":[[12359,2]],"creates":[14645,0,0]}
+{"id":18831,"name":"Conjure Lily Root","creates":[14894,1,1]}
+{"id":18887,"name":"Create Nimboya's Laden Pike","reagents":[[9320,20]],"creates":[9319,1,1]}
+{"id":18988,"name":"Create Relic Bundle","creates":[15209,1,1]}
+{"id":19029,"name":"Create Coagulated Rot","reagents":[[15447,7]],"creates":[15448,1,1]}
+{"id":19047,"name":"Cured Rugged Hide","skill":[165],"learnedAt":250,"reagents":[[8171,1],[15409,1]],"creates":[15407,1,1]}
+{"id":19048,"name":"Heavy Scorpid Bracers","skill":[165],"learnedAt":255,"reagents":[[8170,4],[15408,4],[14341,1]],"creates":[15077,1,1]}
+{"id":19049,"name":"Wicked Leather Gauntlets","skill":[165],"learnedAt":260,"reagents":[[8170,8],[2325,1],[14341,1]],"creates":[15083,1,1]}
+{"id":19050,"name":"Green Dragonscale Breastplate","skill":[165],"learnedAt":260,"reagents":[[8170,20],[15412,25],[14341,2]],"creates":[15045,1,1]}
+{"id":19051,"name":"Heavy Scorpid Vest","skill":[165],"learnedAt":265,"reagents":[[8170,6],[15408,6],[14341,1]],"creates":[15076,1,1]}
+{"id":19052,"name":"Wicked Leather Bracers","skill":[165],"learnedAt":265,"reagents":[[8170,8],[2325,1],[14341,1]],"creates":[15084,1,1]}
+{"id":19053,"name":"Chimeric Gloves","skill":[165],"learnedAt":265,"reagents":[[8170,6],[12803,1],[14341,1]],"creates":[15074,1,1]}
+{"id":19054,"name":"Red Dragonscale Breastplate","skill":[165],"learnedAt":300,"reagents":[[8170,40],[15414,30],[14341,1]],"creates":[15047,1,1]}
+{"id":19055,"name":"Runic Leather Gauntlets","skill":[165],"learnedAt":270,"reagents":[[8170,10],[14047,6],[14341,1]],"creates":[15091,1,1]}
 {"id":19058,"name":"Rugged Armor Kit","skill":[165],"learnedAt":250,"reagents":[[8170,5]],"creates":[15564,1,1]}
+{"id":19059,"name":"Volcanic Leggings","skill":[165],"learnedAt":270,"reagents":[[8170,6],[7078,1],[7075,1],[14341,1]],"creates":[15054,1,1]}
+{"id":19060,"name":"Green Dragonscale Leggings","skill":[165],"learnedAt":270,"reagents":[[8170,20],[15412,25],[14341,1]],"creates":[15046,1,1]}
+{"id":19061,"name":"Living Shoulders","skill":[165],"learnedAt":270,"reagents":[[8170,12],[12803,4],[14341,1]],"creates":[15061,1,1]}
+{"id":19062,"name":"Ironfeather Shoulders","skill":[165],"learnedAt":270,"reagents":[[8170,24],[17056,40],[1529,2],[14341,1]],"creates":[15067,1,1]}
+{"id":19063,"name":"Chimeric Boots","skill":[165],"learnedAt":275,"reagents":[[8170,4],[12803,1],[14341,1]],"creates":[15073,1,1]}
+{"id":19064,"name":"Heavy Scorpid Gauntlets","skill":[165],"learnedAt":275,"reagents":[[8170,6],[15408,8],[14341,1]],"creates":[15078,1,1]}
+{"id":19065,"name":"Runic Leather Bracers","skill":[165],"learnedAt":275,"reagents":[[8170,6],[7971,1],[14341,1]],"creates":[15092,1,1]}
+{"id":19066,"name":"Frostsaber Boots","skill":[165],"learnedAt":275,"reagents":[[8170,4],[7080,1],[14341,1]],"creates":[15071,1,1]}
+{"id":19067,"name":"Stormshroud Pants","skill":[165],"learnedAt":275,"reagents":[[8170,16],[7082,2],[14341,1]],"creates":[15057,1,1]}
+{"id":19068,"name":"Warbear Harness","skill":[165],"learnedAt":275,"reagents":[[8170,28],[15419,12],[14341,1]],"creates":[15064,1,1]}
+{"id":19070,"name":"Heavy Scorpid Belt","skill":[165],"learnedAt":280,"reagents":[[8170,6],[15408,8],[14341,1]],"creates":[15082,1,1]}
+{"id":19071,"name":"Wicked Leather Headband","skill":[165],"learnedAt":280,"reagents":[[8170,12],[2325,1],[14341,1]],"creates":[15086,1,1]}
+{"id":19072,"name":"Runic Leather Belt","skill":[165],"learnedAt":280,"reagents":[[8170,10],[14047,10],[14341,1]],"creates":[15093,1,1]}
+{"id":19073,"name":"Chimeric Leggings","skill":[165],"learnedAt":280,"reagents":[[8170,8],[12803,1],[14341,1]],"creates":[15072,1,1]}
+{"id":19074,"name":"Frostsaber Leggings","skill":[165],"learnedAt":285,"reagents":[[8170,6],[7080,1],[14341,1]],"creates":[15069,1,1]}
+{"id":19075,"name":"Heavy Scorpid Leggings","skill":[165],"learnedAt":285,"reagents":[[8170,8],[15408,12],[14341,1]],"creates":[15079,1,1]}
+{"id":19076,"name":"Volcanic Breastplate","skill":[165],"learnedAt":285,"reagents":[[8170,8],[7078,1],[7076,1],[14341,1]],"creates":[15053,1,1]}
+{"id":19077,"name":"Blue Dragonscale Breastplate","skill":[165],"learnedAt":285,"reagents":[[8170,28],[15415,30],[15407,1],[14341,1]],"creates":[15048,1,1]}
+{"id":19078,"name":"Living Leggings","skill":[165],"learnedAt":285,"reagents":[[8170,16],[12803,6],[15407,1],[14341,1]],"creates":[15060,1,1]}
+{"id":19079,"name":"Stormshroud Armor","skill":[165],"learnedAt":285,"reagents":[[8170,16],[7082,3],[15407,1],[14341,1]],"creates":[15056,1,1]}
+{"id":19080,"name":"Warbear Woolies","skill":[165],"learnedAt":285,"reagents":[[8170,24],[15419,14],[14341,1]],"creates":[15065,1,1]}
+{"id":19081,"name":"Chimeric Vest","skill":[165],"learnedAt":290,"reagents":[[8170,10],[12803,1],[14341,1]],"creates":[15075,1,1]}
+{"id":19082,"name":"Runic Leather Headband","skill":[165],"learnedAt":290,"reagents":[[8170,14],[14047,10],[14341,1]],"creates":[15094,1,1]}
+{"id":19083,"name":"Wicked Leather Pants","skill":[165],"learnedAt":290,"reagents":[[8170,12],[15407,1],[2325,3],[14341,1]],"creates":[15087,1,1]}
+{"id":19084,"name":"Devilsaur Gauntlets","skill":[165],"learnedAt":290,"reagents":[[15417,8],[14341,1]],"creates":[15063,1,1]}
+{"id":19085,"name":"Black Dragonscale Breastplate","skill":[165],"learnedAt":290,"reagents":[[8170,25],[15416,25],[15407,1],[14341,2]],"creates":[15050,1,1]}
+{"id":19086,"name":"Ironfeather Breastplate","skill":[165],"learnedAt":290,"reagents":[[8170,35],[17056,40],[1529,1],[15407,1],[14341,1]],"creates":[15066,1,1]}
+{"id":19087,"name":"Frostsaber Gloves","skill":[165],"learnedAt":295,"reagents":[[8170,6],[7080,1],[14341,1]],"creates":[15070,1,1]}
+{"id":19088,"name":"Heavy Scorpid Helm","skill":[165],"learnedAt":295,"reagents":[[8170,8],[15408,12],[15407,1],[14341,1]],"creates":[15080,1,1]}
+{"id":19089,"name":"Blue Dragonscale Shoulders","skill":[165],"learnedAt":295,"reagents":[[8170,28],[15415,30],[12810,2],[15407,1],[14341,1]],"creates":[15049,1,1]}
+{"id":19090,"name":"Stormshroud Shoulders","skill":[165],"learnedAt":295,"reagents":[[8170,12],[7082,3],[14227,2]],"creates":[15058,1,1]}
+{"id":19091,"name":"Runic Leather Pants","skill":[165],"learnedAt":300,"reagents":[[8170,18],[14047,12],[12810,2],[14341,1]],"creates":[15095,1,1]}
+{"id":19092,"name":"Wicked Leather Belt","skill":[165],"learnedAt":300,"reagents":[[8170,14],[2325,2],[14341,2]],"creates":[15088,1,1]}
+{"id":19093,"name":"Onyxia Scale Cloak","skill":[165],"learnedAt":300,"reagents":[[15410,1],[14044,1],[14341,1]],"creates":[15138,1,1]}
+{"id":19094,"name":"Black Dragonscale Shoulders","skill":[165],"learnedAt":300,"reagents":[[8170,20],[15416,15],[15407,1],[14341,1]],"creates":[15051,1,1]}
+{"id":19095,"name":"Living Breastplate","skill":[165],"learnedAt":300,"reagents":[[8170,16],[12803,8],[14342,2],[15407,1],[14341,2]],"creates":[15059,1,1]}
+{"id":19097,"name":"Devilsaur Leggings","skill":[165],"learnedAt":300,"reagents":[[15417,12],[15407,1],[14341,1]],"creates":[15062,1,1]}
+{"id":19098,"name":"Wicked Leather Armor","skill":[165],"learnedAt":300,"reagents":[[8170,20],[15407,2],[14256,2],[2325,4],[14341,2]],"creates":[15085,1,1]}
+{"id":19100,"name":"Heavy Scorpid Shoulders","skill":[165],"learnedAt":300,"reagents":[[8170,14],[15408,14],[15407,1],[14341,2]],"creates":[15081,1,1]}
+{"id":19101,"name":"Volcanic Shoulders","skill":[165],"learnedAt":300,"reagents":[[8170,10],[7078,1],[7076,1],[14341,2]],"creates":[15055,1,1]}
+{"id":19102,"name":"Runic Leather Armor","skill":[165],"learnedAt":300,"reagents":[[8170,22],[12810,4],[14047,16],[15407,1],[14341,2]],"creates":[15090,1,1]}
+{"id":19103,"name":"Runic Leather Shoulders","skill":[165],"learnedAt":300,"reagents":[[8170,16],[12810,4],[14047,18],[15407,1],[14341,2]],"creates":[15096,1,1]}
+{"id":19104,"name":"Frostsaber Tunic","skill":[165],"learnedAt":300,"reagents":[[8170,12],[7080,1],[15407,1],[14341,2]],"creates":[15068,1,1]}
+{"id":19106,"name":"Onyxia Scale Breastplate","skill":[165],"reagents":[[8170,40],[15410,12],[15416,60],[14341,2]],"creates":[15141,1,1]}
+{"id":19107,"name":"Black Dragonscale Leggings","skill":[165],"learnedAt":300,"reagents":[[8170,25],[15416,25],[15407,1],[14341,2]],"creates":[15052,1,1]}
+{"id":19435,"name":"Mooncloth Boots","skill":[197],"learnedAt":290,"reagents":[[14048,6],[14342,4],[7971,2],[14341,1]],"creates":[15802,1,1]}
+{"id":19564,"name":"Draw Water Sample","creates":[15845,1,1]}
+{"id":19565,"name":"Draw Water Sample","creates":[15843,1,1]}
+{"id":19566,"name":"Salt Shaker","reagents":[[8150,1]],"creates":[15409,0,0]}
+{"id":19567,"name":"Salt Shaker","skill":[202],"learnedAt":250,"reagents":[[10561,1],[12359,6],[10558,3]],"creates":[15846,1,1]}
+{"id":19666,"name":"Silver Skeleton Key","skill":[164],"learnedAt":100,"reagents":[[2842,1],[3470,1]],"creates":[15869,2,2]}
+{"id":19667,"name":"Golden Skeleton Key","skill":[164],"learnedAt":150,"reagents":[[3577,1],[3486,1]],"creates":[15870,2,2]}
+{"id":19668,"name":"Truesilver Skeleton Key","skill":[164],"learnedAt":200,"reagents":[[6037,1],[7966,1]],"creates":[15871,2,2]}
+{"id":19669,"name":"Arcanite Skeleton Key","skill":[164],"learnedAt":275,"reagents":[[12360,1],[12644,1]],"creates":[15872,2,2]}
+{"id":19720,"name":"Combine Pendants","reagents":[[15882,1]],"creates":[15885,1,1]}
+{"id":19788,"name":"Dense Blasting Powder","skill":[202],"learnedAt":250,"reagents":[[12365,2]],"creates":[15992,1,1]}
+{"id":19790,"name":"Thorium Grenade","skill":[202],"learnedAt":260,"reagents":[[15994,1],[12359,3],[15992,3],[14047,3]],"creates":[15993,3,3]}
+{"id":19791,"name":"Thorium Widget","skill":[202],"learnedAt":260,"reagents":[[12359,3],[14047,1]],"creates":[15994,1,1]}
+{"id":19792,"name":"Thorium Rifle","skill":[202],"learnedAt":260,"reagents":[[10559,2],[10561,2],[15994,2],[12359,4],[10546,1]],"creates":[15995,1,1]}
+{"id":19793,"name":"Lifelike Mechanical Toad","skill":[202],"learnedAt":265,"reagents":[[12803,1],[15994,4],[10558,1],[8170,1]],"creates":[15996,1,1]}
+{"id":19794,"name":"Spellpower Goggles Xtreme Plus","skill":[202],"learnedAt":270,"reagents":[[10502,1],[7910,4],[12810,2],[14047,8]],"creates":[15999,1,1]}
+{"id":19795,"name":"Thorium Tube","skill":[202],"learnedAt":275,"reagents":[[12359,6]],"creates":[16000,1,1]}
+{"id":19796,"name":"Dark Iron Rifle","skill":[202],"learnedAt":275,"reagents":[[16000,2],[11371,6],[10546,2],[12361,2],[12799,2],[8170,4]],"creates":[16004,1,1]}
+{"id":19797,"name":"Conjure Torch of Retribution","creates":[10515,0,0]}
+{"id":19799,"name":"Dark Iron Bomb","skill":[202],"learnedAt":285,"reagents":[[15994,2],[11371,1],[15992,3],[14047,3]],"creates":[16005,3,3]}
+{"id":19814,"name":"Masterwork Target Dummy","skill":[202],"learnedAt":275,"reagents":[[10561,1],[16000,1],[15994,2],[6037,1],[8170,2],[14047,4]],"creates":[16023,1,1]}
+{"id":19815,"name":"Delicate Arcanite Converter","skill":[202],"learnedAt":285,"reagents":[[12360,1],[14227,1]],"creates":[16006,1,1]}
+{"id":19819,"name":"Voice Amplification Modulator","skill":[202],"learnedAt":290,"reagents":[[16006,2],[10558,1],[15994,1],[12799,1]],"creates":[16009,1,1]}
+{"id":19825,"name":"Master Engineer's Goggles","skill":[202],"learnedAt":290,"reagents":[[10500,1],[12364,2],[12810,4]],"creates":[16008,1,1]}
+{"id":19830,"name":"Arcanite Dragonling","skill":[202],"learnedAt":300,"reagents":[[10576,1],[16006,4]],"creates":[16022,1,1]}
+{"id":19831,"name":"Arcane Bomb","skill":[202],"learnedAt":300,"reagents":[[16006,1],[12359,3],[14047,1]],"creates":[16040,3,3]}
+{"id":19833,"name":"Flawless Arcanite Rifle","skill":[202],"learnedAt":300,"reagents":[[12360,10],[16000,2],[7078,2],[7076,2],[12800,2],[12810,2]],"creates":[16007,1,1]}
 {"id":20039,"name":"Greater Eternal Essence","reagents":[[16202,2]],"creates":[16203,1,1]}
 {"id":20040,"name":"Lesser Eternal Essence","creates":[16202,3,3]}
+{"id":20626,"name":"Undermine Clam Chowder","skill":[185],"learnedAt":225,"reagents":[[7974,2]],"creates":[16766,2,2]}
 {"id":20648,"name":"Medium Leather","skill":[165],"learnedAt":100,"reagents":[[2318,4]],"creates":[2319,1,1]}
 {"id":20649,"name":"Heavy Leather","skill":[165],"learnedAt":150,"reagents":[[2319,5]],"creates":[4234,1,1]}
 {"id":20650,"name":"Thick Leather","skill":[165],"learnedAt":200,"reagents":[[4234,6]],"creates":[4304,1,1]}
+{"id":20814,"name":"Collect Dire Water","creates":[16973,0,0]}
+{"id":20848,"name":"Flarecore Mantle","skill":[197],"learnedAt":300,"reagents":[[14048,12],[17010,4],[17011,4],[12810,6],[14341,2]],"creates":[16980,1,1]}
+{"id":20849,"name":"Flarecore Gloves","skill":[197],"learnedAt":300,"reagents":[[14048,8],[17010,6],[7078,4],[12810,2],[14341,2]],"creates":[16979,1,1]}
+{"id":20853,"name":"Corehound Boots","skill":[165],"learnedAt":295,"reagents":[[17012,20],[17010,6],[17011,2],[14341,2]],"creates":[16982,1,1]}
+{"id":20854,"name":"Molten Helm","skill":[165],"learnedAt":300,"reagents":[[17012,12],[17010,3],[17011,3],[14341,2]],"creates":[16983,1,1]}
+{"id":20855,"name":"Black Dragonscale Boots","skill":[165],"learnedAt":300,"reagents":[[15416,18],[17010,3],[17011,3],[14341,2]],"creates":[16984,1,1]}
+{"id":20872,"name":"Fiery Chain Girdle","skill":[164],"learnedAt":295,"reagents":[[11371,6],[17010,3],[17011,3]],"creates":[16989,1,1]}
+{"id":20873,"name":"Fiery Chain Shoulders","skill":[164],"learnedAt":300,"reagents":[[11371,16],[17010,4],[17011,5]],"creates":[16988,1,1]}
+{"id":20874,"name":"Dark Iron Bracers","skill":[164],"learnedAt":295,"reagents":[[11371,4],[17010,2],[17011,2]],"creates":[17014,1,1]}
+{"id":20876,"name":"Dark Iron Leggings","skill":[164],"learnedAt":300,"reagents":[[11371,16],[17010,4],[17011,6]],"creates":[17013,1,1]}
+{"id":20890,"name":"Dark Iron Reaver","skill":[164],"learnedAt":300,"reagents":[[11371,16],[17010,12],[11382,2],[12810,2]],"creates":[17015,1,1]}
+{"id":20897,"name":"Dark Iron Destroyer","skill":[164],"learnedAt":300,"reagents":[[11371,18],[17011,12],[11382,2],[12810,2]],"creates":[17016,1,1]}
 {"id":20916,"name":"Mithril Head Trout","skill":[185],"learnedAt":175,"reagents":[[8365,1]],"creates":[8364,1,1]}
+{"id":21029,"name":"Thaumaturgy Channel","reagents":[[7866,1]],"creates":[7867,1,1]}
+{"id":21100,"name":"Conjure Elegant Letter","creates":[17126,0,0]}
+{"id":21143,"name":"Gingerbread Cookie","skill":[185],"learnedAt":1,"reagents":[[6889,1],[17194,1]],"creates":[17197,1,1]}
+{"id":21144,"name":"Winter Veil Egg Nog","skill":[185],"learnedAt":35,"reagents":[[6889,1],[1179,1],[17196,1],[17194,1]],"creates":[17198,1,1]}
+{"id":21160,"name":"Eye of Sulfuras","reagents":[[17193,1],[17204,1]],"creates":[17182,1,1]}
+{"id":21161,"name":"Sulfuron Hammer","skill":[164],"learnedAt":300,"reagents":[[17203,8],[11371,20],[12360,50],[7078,25],[11382,10],[17011,10],[17010,10]],"creates":[17193,1,1]}
+{"id":21175,"name":"Spider Sausage","skill":[185],"learnedAt":200,"reagents":[[12205,2]],"creates":[17222,1,1]}
+{"id":21180,"name":"Summon Thunderstrike","creates":[17223,0,0]}
 {"id":21181,"name":"Summon Shadowstrike","creates":[17074,0,0]}
+{"id":21356,"name":"Conjure Guse's Beacon DND","creates":[17324,0,0]}
+{"id":21357,"name":"Create Aqual Quintessence","reagents":[[9282,1]],"creates":[17333,1,1]}
+{"id":21368,"name":"Conjure Jeztor's Beacon DND","creates":[17325,0,0]}
+{"id":21372,"name":"Conjure Mulverick's Beacon DND","creates":[17323,0,0]}
+{"id":21398,"name":"Create Stormpike Assault Order (DND)","reagents":[[9282,1]],"creates":[17353,1,1]}
+{"id":21464,"name":"Conjure Ryson's Beacon (Horde) DND","creates":[17362,0,0]}
+{"id":21465,"name":"Conjure Ryson's Beacon (Alliance) DND","creates":[17363,0,0]}
+{"id":21541,"name":"Conjure Scrying Scope (Horde) DND","creates":[17224,0,0]}
+{"id":21542,"name":"Conjure Scrying Scope (Alliance) DND","creates":[17364,0,0]}
+{"id":21654,"name":"Create Frostwolf Assault Order (DND)","reagents":[[9282,1]],"creates":[17442,1,1]}
+{"id":21731,"name":"Conjure Ichman's Beacon DND","creates":[17505,0,0]}
+{"id":21732,"name":"Conjure Slidore's Beacon DND","creates":[17507,0,0]}
+{"id":21734,"name":"Conjure Vipore's Beacon DND","creates":[17506,0,0]}
+{"id":21735,"name":"Conjure Vipore's Beacon DND","creates":[17506,0,0]}
+{"id":21884,"name":"Collect Orange Crystal Liquid","creates":[17696,0,0]}
+{"id":21913,"name":"Edge of Winter","skill":[164],"learnedAt":190,"reagents":[[3859,10],[3829,1],[7070,2],[7069,2],[4234,2]],"creates":[17704,1,1]}
+{"id":21923,"name":"Elixir of Frost Power","skill":[171],"learnedAt":190,"reagents":[[3819,2],[3358,1],[3371,1]],"creates":[17708,1,1]}
 {"id":21935,"name":"Snowmaster 9000","reagents":[[159,1]],"creates":[17202,0,0]}
+{"id":21939,"name":"Create Scepter of Celebras","creates":[17191,1,1]}
+{"id":21940,"name":"Snowmaster 9000","skill":[202],"learnedAt":190,"reagents":[[3860,8],[4389,4],[17202,4],[3829,1]],"creates":[17716,1,1]}
+{"id":21943,"name":"Gloves of the Greatfather","skill":[165],"learnedAt":190,"reagents":[[4234,8],[7067,4],[4291,1]],"creates":[17721,1,1]}
+{"id":21945,"name":"Green Holiday Shirt","skill":[197],"learnedAt":190,"reagents":[[4305,5],[2605,4],[4291,1]],"creates":[17723,1,1]}
+{"id":21953,"name":"The Feast of Winter Veil","creates":[17735,1,1]}
+{"id":21957,"name":"Create Amulet of Union","reagents":[[17761,1],[17762,1],[17763,1],[17764,1],[17765,1],[17757,1]],"creates":[17758,1,1]}
+{"id":21979,"name":"Create The Pariah's Instructions","creates":[17781,1,1]}
+{"id":22108,"name":"Conjure Frostwolf Rank 1 Insignia DND","creates":[17690,0,0]}
+{"id":22109,"name":"Conjure Frostwolf Rank 2 Insignia DND","creates":[17905,0,0]}
+{"id":22110,"name":"Conjure Frostwolf Rank 3 Insignia DND","creates":[17906,0,0]}
+{"id":22111,"name":"Conjure Frostwolf Rank 4 Insignia DND","creates":[17907,0,0]}
+{"id":22112,"name":"Conjure Frostwolf Rank 5 Insignia DND","creates":[17908,0,0]}
+{"id":22113,"name":"Conjure Frostwolf Rank 6 Insignia DND","creates":[17909,0,0]}
+{"id":22114,"name":"Conjure Stormpike Rank 1 Insignia DND","creates":[17691,0,0]}
+{"id":22115,"name":"Conjure Stormpike Rank 2 Insignia DND","creates":[17900,0,0]}
+{"id":22116,"name":"Conjure Stormpike Rank 3 Insignia DND","creates":[17901,0,0]}
+{"id":22117,"name":"Conjure Stormpike Rank 4 Insignia DND","creates":[17902,0,0]}
+{"id":22118,"name":"Conjure Stormpike Rank 5 Insignia DND","creates":[17903,0,0]}
+{"id":22119,"name":"Conjure Stormpike Rank 6 Insignia DND","creates":[17904,0,0]}
 {"id":22227,"name":"Create Dartol's Rod","creates":[5462,1,1]}
 {"id":22331,"name":"Rugged Leather","skill":[165],"learnedAt":250,"reagents":[[4304,6]],"creates":[8170,1,1]}
+{"id":22480,"name":"Tender Wolf Steak","skill":[185],"learnedAt":225,"reagents":[[12208,1]],"creates":[18045,1,1]}
+{"id":22562,"name":"Fill Amethyst Phial","creates":[18151,0,0]}
+{"id":22565,"name":"Create Bloodpetal Zapper","creates":[11320,1,1]}
+{"id":22704,"name":"Field Repair Bot 74A","skill":[202],"learnedAt":300,"reagents":[[12359,16],[7191,2]],"creates":[18232,1,1]}
+{"id":22711,"name":"Shadowskin Gloves","skill":[165],"learnedAt":200,"reagents":[[4304,6],[10285,8],[4236,4],[8343,1]],"creates":[18238,1,1]}
+{"id":22727,"name":"Core Armor Kit","skill":[165],"learnedAt":300,"reagents":[[17012,3],[14341,2]],"creates":[18251,1,1]}
+{"id":22732,"name":"Major Rejuvenation Potion","skill":[171],"learnedAt":300,"reagents":[[10286,1],[13464,4],[13463,4],[3371,1]],"creates":[18253,1,1]}
+{"id":22757,"name":"Elemental Sharpening Stone","skill":[164],"learnedAt":300,"reagents":[[7067,2],[12365,3]],"creates":[18262,1,1]}
+{"id":22759,"name":"Flarecore Wraps","skill":[197],"learnedAt":300,"reagents":[[14342,6],[17010,8],[7078,2],[12810,6],[14341,4]],"creates":[18263,1,1]}
+{"id":22761,"name":"Runn Tum Tuber Surprise","skill":[185],"learnedAt":275,"reagents":[[18255,1]],"creates":[18254,1,1]}
+{"id":22793,"name":"Biznicks 247x128 Accurascope","skill":[202],"learnedAt":300,"reagents":[[17011,2],[7076,2],[16006,4],[11371,6],[16000,1]],"creates":[18283,1,1]}
+{"id":22795,"name":"Core Marksman Rifle","skill":[202],"learnedAt":300,"reagents":[[17010,4],[17011,2],[12360,6],[16006,2],[16000,2]],"creates":[18282,1,1]}
+{"id":22797,"name":"Force Reactive Disk","skill":[202],"learnedAt":300,"reagents":[[12360,6],[16006,2],[7082,8],[12803,12],[7076,8]],"creates":[18168,1,1]}
+{"id":22808,"name":"Elixir of Greater Water Breathing","skill":[171],"learnedAt":215,"reagents":[[7972,1],[8831,2],[3371,1]],"creates":[18294,1,1]}
+{"id":22813,"name":"Gordok Ogre Suit","skill":[197],"learnedAt":285,"reagents":[[14048,2],[8170,4],[18240,1],[14341,1]],"creates":[18258,1,1]}
+{"id":22815,"name":"Gordok Ogre Suit","skill":[165],"learnedAt":285,"reagents":[[8170,4],[14048,2],[18240,1],[14341,1]],"creates":[18258,1,1]}
+{"id":22866,"name":"Belt of the Archmage","skill":[197],"learnedAt":300,"reagents":[[14048,16],[9210,10],[14342,10],[7080,12],[7078,12],[14344,6],[14341,6]],"creates":[18405,1,1]}
+{"id":22867,"name":"Felcloth Gloves","skill":[197],"learnedAt":300,"reagents":[[14048,12],[14256,20],[12662,6],[12808,8],[14341,2]],"creates":[18407,1,1]}
+{"id":22868,"name":"Inferno Gloves","skill":[197],"learnedAt":300,"reagents":[[14048,12],[7078,10],[7910,2],[14341,2]],"creates":[18408,1,1]}
+{"id":22869,"name":"Mooncloth Gloves","skill":[197],"learnedAt":300,"reagents":[[14048,12],[14342,6],[13926,2],[14341,2]],"creates":[18409,1,1]}
+{"id":22902,"name":"Mooncloth Robe","skill":[197],"learnedAt":300,"reagents":[[14048,6],[14342,4],[13926,2],[14341,2]],"creates":[18486,1,1]}
+{"id":22906,"name":"Plunging Blade into Onyxia","creates":[18492,1,1]}
+{"id":22921,"name":"Girdle of Insight","skill":[165],"learnedAt":300,"reagents":[[8170,12],[12804,12],[15407,2],[14341,4]],"creates":[18504,1,1]}
+{"id":22922,"name":"Mongoose Boots","skill":[165],"learnedAt":300,"reagents":[[8170,12],[7082,6],[11754,4],[15407,2],[14341,4]],"creates":[18506,1,1]}
+{"id":22923,"name":"Swift Flight Bracers","skill":[165],"learnedAt":300,"reagents":[[8170,24],[15407,6],[14341,4]],"creates":[18508,1,1]}
+{"id":22926,"name":"Chromatic Cloak","skill":[165],"learnedAt":300,"reagents":[[8170,25],[12607,4],[15416,12],[15414,12],[14341,2]],"creates":[18509,1,1]}
+{"id":22927,"name":"Hide of the Wild","skill":[165],"learnedAt":300,"reagents":[[8170,30],[8153,8],[15407,2],[14341,2]],"creates":[18510,1,1]}
+{"id":22928,"name":"Shifting Cloak","skill":[165],"learnedAt":300,"reagents":[[12810,10],[14341,1]],"creates":[18511,1,1]}
+{"id":22949,"name":"Seal Felvine Shard","reagents":[[18501,1]],"creates":[18540,1,1]}
+{"id":22967,"name":"Smelt Enchanted Elementium","skill":[186],"learnedAt":300,"reagents":[[18562,1],[12360,10],[17010,1],[18567,3]],"creates":[17771,1,1]}
+{"id":22989,"name":"The Breaking","reagents":[[18582,1]],"creates":[18583,0,0]}
+{"id":22990,"name":"The Forming","reagents":[[18584,1],[18583,1]],"creates":[18582,0,0]}
+{"id":22991,"name":"The Breaking Left Blade DND","reagents":[[18582,1]],"creates":[18584,0,0]}
+{"id":23041,"name":"Call Anathema","creates":[18609,0,0]}
+{"id":23042,"name":"Call Benediction","creates":[18608,0,0]}
+{"id":23059,"name":"Create Thorium Brotherhood Contract DND","creates":[18628,0,0]}
+{"id":23065,"name":"Throw Rock","creates":[18640,1,1]}
+{"id":23066,"name":"Red Firework","skill":[202],"learnedAt":150,"reagents":[[4377,1],[4234,1]],"creates":[9318,3,3]}
+{"id":23067,"name":"Blue Firework","skill":[202],"learnedAt":150,"reagents":[[4377,1],[4234,1]],"creates":[9312,3,3]}
+{"id":23068,"name":"Green Firework","skill":[202],"learnedAt":150,"reagents":[[4377,1],[4234,1]],"creates":[9313,3,3]}
 {"id":23069,"name":"EZ-Thro Dynamite II","skill":[202],"learnedAt":200,"reagents":[[10505,1],[4338,2]],"creates":[18588,1,1]}
+{"id":23070,"name":"Dense Dynamite","skill":[202],"learnedAt":250,"reagents":[[15992,2],[14047,3]],"creates":[18641,2,2]}
+{"id":23071,"name":"Truesilver Transformer","skill":[202],"learnedAt":260,"reagents":[[6037,2],[7067,2],[7069,1]],"creates":[18631,1,1]}
+{"id":23077,"name":"Gyrofreeze Ice Reflector","skill":[202],"learnedAt":260,"reagents":[[15994,6],[18631,2],[12361,2],[7078,4],[3829,2],[13467,4]],"creates":[18634,1,1]}
+{"id":23078,"name":"Goblin Jumper Cables XL","skill":[202],"learnedAt":265,"reagents":[[15994,2],[18631,2],[7191,2],[14227,2],[7910,2]],"creates":[18587,1,1]}
+{"id":23079,"name":"Major Recombobulator","skill":[202],"learnedAt":275,"reagents":[[16000,2],[18631,1],[14047,2]],"creates":[18637,1,1]}
+{"id":23080,"name":"Powerful Seaforium Charge","skill":[202],"learnedAt":275,"reagents":[[15994,2],[15992,3],[8170,2],[159,1]],"creates":[18594,1,1]}
+{"id":23081,"name":"Hyper-Radiant Flame Reflector","skill":[202],"learnedAt":290,"reagents":[[11371,4],[18631,3],[7080,6],[7910,4],[12800,2]],"creates":[18638,1,1]}
+{"id":23082,"name":"Ultra-Flash Shadow Reflector","skill":[202],"learnedAt":300,"reagents":[[11371,8],[18631,4],[12803,6],[12808,4],[12800,2],[12799,2]],"creates":[18639,1,1]}
+{"id":23096,"name":"Gnomish Alarm-o-Bot","skill":[202],"learnedAt":265,"reagents":[[12359,4],[7191,1]],"creates":[18645,2,2]}
+{"id":23122,"name":"Jaina's Autograph","creates":[18642,1,1]}
+{"id":23123,"name":"Cairne's Hoofprint","creates":[18643,1,1]}
+{"id":23124,"name":"Human Orphan Whistle","creates":[18598,1,1]}
+{"id":23125,"name":"Orcish Orphan Whistle","creates":[18597,1,1]}
+{"id":23129,"name":"World Enlarger","skill":[202],"learnedAt":260,"reagents":[[10561,1],[15994,2],[10558,1],[10560,1],[3864,1]],"creates":[18660,1,1]}
+{"id":23135,"name":"Heavy Leather Ball","creates":[18662,1,1]}
+{"id":23151,"name":"Balance of Light and Shadow","reagents":[[18659,1],[18646,1],[18665,1]],"creates":[18608,0,0]}
+{"id":23190,"name":"Heavy Leather Ball","skill":[165],"learnedAt":150,"reagents":[[4234,2],[2321,1]],"creates":[18662,1,1]}
+{"id":23192,"name":"Forming Rhok'delar","reagents":[[18707,1],[18724,1]],"creates":[18713,0,0]}
+{"id":23193,"name":"Forming Lok'delar","reagents":[[18713,1]],"creates":[20487,1,1]}
+{"id":23194,"name":"Forming Rhok'delar","reagents":[[18715,1]],"creates":[20488,1,1]}
+{"id":23231,"name":"Binding Volume I","reagents":[[18779,1],[18780,1]],"creates":[18769,0,0]}
+{"id":23232,"name":"Binding Volume II","reagents":[[18781,1],[18782,1]],"creates":[18770,0,0]}
+{"id":23233,"name":"Binding Volume III","reagents":[[18783,1],[18784,1]],"creates":[18771,0,0]}
+{"id":23254,"name":"Redeeming the Soul","creates":[18799,0,0]}
+{"id":23304,"name":"Manna-Enriched Horse Feed","creates":[18775,1,1]}
+{"id":23399,"name":"Barbaric Bracers","skill":[165],"learnedAt":155,"reagents":[[4234,8],[4236,2],[5498,4],[4461,1],[5637,4]],"creates":[18948,1,1]}
+{"id":23507,"name":"Snake Burst Firework","skill":[202],"learnedAt":250,"reagents":[[15992,2],[14047,2],[8150,1]],"creates":[19026,4,4]}
+{"id":23517,"name":"Create Healthstone","creates":[5512,1,1]}
+{"id":23628,"name":"Heavy Timbermaw Belt","skill":[164],"learnedAt":290,"reagents":[[12359,12],[7076,3],[12803,3]],"creates":[19043,1,1]}
+{"id":23629,"name":"Heavy Timbermaw Boots","skill":[164],"learnedAt":300,"reagents":[[12360,4],[7076,6],[12803,6]],"creates":[19048,1,1]}
+{"id":23632,"name":"Girdle of the Dawn","skill":[164],"learnedAt":290,"reagents":[[12359,8],[6037,6],[12811,1]],"creates":[19051,1,1]}
+{"id":23633,"name":"Gloves of the Dawn","skill":[164],"learnedAt":300,"reagents":[[12360,2],[6037,10],[12811,1]],"creates":[19057,1,1]}
+{"id":23636,"name":"Dark Iron Helm","skill":[164],"learnedAt":300,"reagents":[[17011,4],[17010,2],[11371,4]],"creates":[19148,1,1]}
+{"id":23637,"name":"Dark Iron Gauntlets","skill":[164],"learnedAt":300,"reagents":[[17011,3],[17010,5],[17012,4],[11371,4],[11382,2]],"creates":[19164,1,1]}
+{"id":23638,"name":"Black Amnesty","skill":[164],"learnedAt":300,"reagents":[[17011,3],[17010,6],[12360,12],[11382,1],[11371,4]],"creates":[19166,1,1]}
+{"id":23639,"name":"Blackfury","skill":[164],"learnedAt":300,"reagents":[[17011,5],[17010,2],[12360,16],[11371,6]],"creates":[19167,1,1]}
+{"id":23650,"name":"Ebon Hand","skill":[164],"learnedAt":300,"reagents":[[17011,4],[17010,7],[12360,12],[11371,8],[12800,4]],"creates":[19170,1,1]}
+{"id":23652,"name":"Blackguard","skill":[164],"learnedAt":300,"reagents":[[17011,6],[17010,6],[12360,10],[11371,6],[12809,12]],"creates":[19168,1,1]}
+{"id":23653,"name":"Nightfall","skill":[164],"learnedAt":300,"reagents":[[17011,8],[17010,5],[12360,10],[11371,12],[12364,4]],"creates":[19169,1,1]}
+{"id":23661,"name":"Create Silverwing Talisman of Merit","creates":[19213,0,0]}
+{"id":23662,"name":"Wisdom of the Timbermaw","skill":[197],"learnedAt":290,"reagents":[[14048,8],[7076,3],[12803,3],[14227,2]],"creates":[19047,1,1]}
+{"id":23663,"name":"Mantle of the Timbermaw","skill":[197],"learnedAt":300,"reagents":[[14342,5],[7076,5],[12803,5],[14227,2]],"creates":[19050,1,1]}
+{"id":23664,"name":"Argent Boots","skill":[197],"learnedAt":290,"reagents":[[14048,6],[12810,4],[13926,2],[12809,2],[14227,2]],"creates":[19056,1,1]}
+{"id":23665,"name":"Argent Shoulders","skill":[197],"learnedAt":300,"reagents":[[14342,5],[12809,2],[14227,2]],"creates":[19059,1,1]}
+{"id":23666,"name":"Flarecore Robe","skill":[197],"learnedAt":300,"reagents":[[14342,10],[17010,2],[17011,3],[7078,6],[14227,4]],"creates":[19156,1,1]}
+{"id":23667,"name":"Flarecore Leggings","skill":[197],"learnedAt":300,"reagents":[[14342,8],[17010,5],[17011,3],[7078,10],[14227,4]],"creates":[19165,1,1]}
+{"id":23677,"name":"Beasts Deck","reagents":[[19230,1],[19231,1],[19232,1],[19233,1],[19234,1],[19235,1],[19236,1]],"creates":[19228,0,0]}
+{"id":23678,"name":"Warlord Deck","reagents":[[19259,1],[19260,1],[19261,1],[19262,1],[19263,1],[19264,1],[19265,1]],"creates":[19257,0,0]}
+{"id":23679,"name":"Elementals Deck","reagents":[[19269,1],[19270,1],[19271,1],[19272,1],[19273,1],[19274,1],[19275,1]],"creates":[19267,0,0]}
+{"id":23680,"name":"Portals Deck","reagents":[[19278,1],[19279,1],[19280,1],[19281,1],[19282,1],[19283,1],[19284,1]],"creates":[19277,0,0]}
+{"id":23703,"name":"Might of the Timbermaw","skill":[165],"learnedAt":290,"reagents":[[8170,30],[12803,4],[15407,2],[14341,2]],"creates":[19044,1,1]}
+{"id":23704,"name":"Timbermaw Brawlers","skill":[165],"learnedAt":300,"reagents":[[12810,8],[12804,6],[12803,6],[15407,2],[14227,2]],"creates":[19049,1,1]}
+{"id":23705,"name":"Dawn Treaders","skill":[165],"learnedAt":290,"reagents":[[8170,30],[12809,2],[7080,4],[15407,2],[14341,2]],"creates":[19052,1,1]}
+{"id":23706,"name":"Golden Mantle of the Dawn","skill":[165],"learnedAt":300,"reagents":[[12810,8],[12803,4],[12809,4],[15407,2],[14341,2]],"creates":[19058,1,1]}
+{"id":23707,"name":"Lava Belt","skill":[165],"learnedAt":300,"reagents":[[17011,2],[17012,2],[14227,4]],"creates":[19149,1,1]}
+{"id":23708,"name":"Chromatic Gauntlets","skill":[165],"learnedAt":300,"reagents":[[17010,3],[17011,2],[17012,8],[14227,4]],"creates":[19157,1,1]}
+{"id":23709,"name":"Corehound Belt","skill":[165],"learnedAt":300,"reagents":[[17010,4],[17012,12],[8170,12],[14227,4]],"creates":[19162,1,1]}
+{"id":23710,"name":"Molten Belt","skill":[165],"learnedAt":300,"reagents":[[17010,2],[17011,2],[17012,2],[14227,4]],"creates":[19163,1,1]}
+{"id":23765,"name":"Darkmoon Faire Fortune","creates":[19422,1,1]}
+{"id":23787,"name":"Powerful Anti-Venom","skill":[129],"learnedAt":300,"reagents":[[19441,1]],"creates":[19440,1,1]}
+{"id":23851,"name":"Hatch Egg","creates":[19450,1,1]}
+{"id":24006,"name":"Bounty of the Harvest","creates":[19696,4,4]}
+{"id":24017,"name":"Create Arathi Resource Crate","creates":[19725,0,0]}
+{"id":24091,"name":"Bloodvine Vest","skill":[197],"learnedAt":300,"reagents":[[14342,3],[12804,3],[14227,2]],"creates":[19682,1,1]}
+{"id":24092,"name":"Bloodvine Leggings","skill":[197],"learnedAt":300,"reagents":[[14342,4],[12804,4],[14227,2]],"creates":[19683,1,1]}
+{"id":24093,"name":"Bloodvine Boots","skill":[197],"learnedAt":300,"reagents":[[14342,4],[14227,2]],"creates":[19684,1,1]}
+{"id":24121,"name":"Primal Batskin Jerkin","skill":[165],"learnedAt":300,"reagents":[[19767,14],[15407,5],[12803,4],[14341,4]],"creates":[19685,1,1]}
+{"id":24122,"name":"Primal Batskin Gloves","skill":[165],"learnedAt":300,"reagents":[[19767,10],[15407,4],[12803,4],[14341,3]],"creates":[19686,1,1]}
+{"id":24123,"name":"Primal Batskin Bracers","skill":[165],"learnedAt":300,"reagents":[[19767,8],[15407,3],[12803,4],[14341,3]],"creates":[19687,1,1]}
+{"id":24124,"name":"Blood Tiger Breastplate","skill":[165],"learnedAt":300,"reagents":[[19768,25],[15407,3],[14341,3]],"creates":[19688,1,1]}
+{"id":24125,"name":"Blood Tiger Shoulders","skill":[165],"learnedAt":300,"reagents":[[19768,25],[15407,3],[14341,3]],"creates":[19689,1,1]}
+{"id":24136,"name":"Bloodsoul Breastplate","skill":[164],"learnedAt":300,"reagents":[[12359,20],[7910,2]],"creates":[19690,1,1]}
+{"id":24137,"name":"Bloodsoul Shoulders","skill":[164],"learnedAt":300,"reagents":[[12359,16],[7910,1]],"creates":[19691,1,1]}
+{"id":24138,"name":"Bloodsoul Gauntlets","skill":[164],"learnedAt":300,"reagents":[[12359,12],[12810,4]],"creates":[19692,1,1]}
+{"id":24139,"name":"Darksoul Breastplate","skill":[164],"learnedAt":300,"reagents":[[12359,20],[12799,2]],"creates":[19693,1,1]}
+{"id":24140,"name":"Darksoul Leggings","skill":[164],"learnedAt":300,"reagents":[[12359,18],[12799,2]],"creates":[19694,1,1]}
+{"id":24141,"name":"Darksoul Shoulders","skill":[164],"learnedAt":300,"reagents":[[12359,16],[12799,2]],"creates":[19695,1,1]}
+{"id":24179,"name":"Create Seal of the Dawn","creates":[13209,1,1]}
+{"id":24201,"name":"Create Rune of the Dawn","creates":[19812,1,1]}
+{"id":24245,"name":"String Together Heads","reagents":[[19881,5]],"creates":[19880,0,0]}
+{"id":24266,"name":"Gurubashi Mojo Madness","skill":[171],"learnedAt":315,"reagents":[[12938,1],[19943,1],[12804,6],[13468,1]],"creates":[19931,3,3]}
+{"id":24279,"name":"Punctured Voodoo Doll DRU DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19955,0,0]}
+{"id":24280,"name":"Punctured Voodoo Doll HUN DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19953,0,0]}
+{"id":24281,"name":"Punctured Voodoo Doll ROG DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19954,0,0]}
+{"id":24282,"name":"Punctured Voodoo Doll MAG DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19959,0,0]}
+{"id":24284,"name":"Punctured Voodoo Doll PRT DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19958,0,0]}
+{"id":24285,"name":"Punctured Voodoo Doll PAL DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19952,0,0]}
+{"id":24288,"name":"Punctured Voodoo Doll SHM DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19956,0,0]}
+{"id":24289,"name":"Punctured Voodoo Doll WAR DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19951,0,0]}
+{"id":24290,"name":"Punctured Voodoo Doll WLK DND","reagents":[[19939,1],[19940,1],[19941,1],[19942,1]],"creates":[19957,0,0]}
+{"id":24356,"name":"Bloodvine Goggles","skill":[202],"learnedAt":300,"reagents":[[7910,2],[12804,6],[12810,6]],"creates":[19999,1,1]}
+{"id":24357,"name":"Bloodvine Lens","skill":[202],"learnedAt":300,"reagents":[[12655,4],[12800,1],[12804,6]],"creates":[19998,1,1]}
+{"id":24365,"name":"Mageblood Elixir","skill":[171],"learnedAt":275,"reagents":[[13463,1],[13466,2],[3371,1]],"creates":[20007,1,1]}
 {"id":24366,"name":"Greater Dreamless Sleep Potion","skill":[171],"learnedAt":275,"reagents":[[13463,2],[13464,1],[3371,1]],"creates":[20002,1,1]}
+{"id":24367,"name":"Living Action Potion","skill":[171],"learnedAt":285,"reagents":[[13467,2],[13465,1],[3371,1]],"creates":[20008,1,1]}
+{"id":24368,"name":"Mighty Troll's Blood Elixir","skill":[171],"learnedAt":290,"reagents":[[8846,1],[13466,2],[3371,1]],"creates":[20004,1,1]}
+{"id":24377,"name":"Destroy Bijou","creates":[19858,1,1]}
+{"id":24399,"name":"Dark Iron Boots","skill":[164],"learnedAt":300,"reagents":[[17011,3],[17010,3],[17012,4],[11371,6]],"creates":[20039,1,1]}
+{"id":24637,"name":"Create Warsong Gulch Consolation Ribbon","creates":[20256,0,0]}
+{"id":24654,"name":"Blue Dragonscale Leggings","skill":[165],"learnedAt":300,"reagents":[[8170,28],[15415,36],[15407,2],[14341,2]],"creates":[20295,1,1]}
+{"id":24655,"name":"Green Dragonscale Gauntlets","skill":[165],"learnedAt":280,"reagents":[[8170,20],[15412,30],[15407,1],[14341,2]],"creates":[20296,1,1]}
+{"id":24703,"name":"Dreamscale Breastplate","skill":[165],"learnedAt":300,"reagents":[[8170,20],[20381,3],[12803,3],[14341,2]],"creates":[20380,1,1]}
+{"id":24715,"name":"Treat","creates":[20393,0,0]}
+{"id":24726,"name":"Deputize Agent of Nozdormu","creates":[20402,0,0]}
+{"id":24727,"name":"Lost Badge Agent of Nozdormu DND","creates":[20402,0,0]}
+{"id":24801,"name":"Smoked Desert Dumplings","skill":[185],"learnedAt":285,"reagents":[[20424,1]],"creates":[20452,1,1]}
+{"id":24846,"name":"Spitfire Bracers","skill":[165],"learnedAt":300,"reagents":[[15407,1],[8170,20],[7078,2]],"creates":[20481,1,1]}
+{"id":24847,"name":"Spitfire Gauntlets","skill":[165],"learnedAt":300,"reagents":[[8170,30],[7078,2],[15407,1]],"creates":[20480,1,1]}
+{"id":24848,"name":"Spitfire Breastplate","skill":[165],"learnedAt":300,"reagents":[[8170,40],[7078,2],[15407,3]],"creates":[20479,1,1]}
+{"id":24849,"name":"Sandstalker Bracers","skill":[165],"learnedAt":300,"reagents":[[8170,20],[15407,4]],"creates":[20476,1,1]}
+{"id":24850,"name":"Sandstalker Gauntlets","skill":[165],"learnedAt":300,"reagents":[[8170,35],[15407,4]],"creates":[20477,1,1]}
+{"id":24851,"name":"Sandstalker Breastplate","skill":[165],"learnedAt":300,"reagents":[[8170,40],[15407,4]],"creates":[20478,1,1]}
+{"id":24872,"name":"Create Hunter Epic Staff DND","creates":[18715,0,0]}
+{"id":24873,"name":"Create Hunter Epic Bow DND","creates":[18713,0,0]}
+{"id":24874,"name":"Create Crest of Beckoning: Fire","reagents":[[8170,1],[4625,1]],"creates":[20416,1,1]}
+{"id":24885,"name":"Create Crest of Beckoning: Air","reagents":[[8170,1],[7069,1]],"creates":[20418,1,1]}
+{"id":24887,"name":"Create Crest of Beckoning: Earth","reagents":[[8170,1],[12365,1]],"creates":[20419,1,1]}
+{"id":24888,"name":"Create Crest of Beckoning: Water","reagents":[[8170,1],[4791,1]],"creates":[20420,1,1]}
+{"id":24889,"name":"Create Signet of Beckoning: Fire","reagents":[[20520,1],[4625,5]],"creates":[20432,1,1]}
+{"id":24890,"name":"Create Signet of Beckoning: Air","reagents":[[20520,1],[7069,5]],"creates":[20433,1,1]}
+{"id":24891,"name":"Create Signet of Beckoning: Earth","reagents":[[20520,1],[12365,5]],"creates":[20435,1,1]}
+{"id":24892,"name":"Create Signet of Beckoning: Water","reagents":[[20520,1],[4791,5]],"creates":[20436,1,1]}
+{"id":24895,"name":"Create Scepter of Beckoning: Fire","reagents":[[11144,1],[4625,20]],"creates":[20447,1,1]}
+{"id":24896,"name":"Create Scepter of Beckoning: Air","reagents":[[11144,1],[7069,20]],"creates":[20448,1,1]}
+{"id":24897,"name":"Create Scepter of Beckoning: Earth","reagents":[[11144,1],[12365,20]],"creates":[20449,1,1]}
+{"id":24898,"name":"Create Scepter of Beckoning: Water","reagents":[[11144,1],[4791,20]],"creates":[20450,1,1]}
+{"id":24901,"name":"Runed Stygian Leggings","skill":[197],"learnedAt":300,"reagents":[[14048,6],[20520,8],[14256,6],[14227,2]],"creates":[20538,1,1]}
+{"id":24902,"name":"Runed Stygian Belt","skill":[197],"learnedAt":300,"reagents":[[14048,2],[20520,6],[14256,2],[12810,2],[14227,2]],"creates":[20539,1,1]}
+{"id":24903,"name":"Runed Stygian Boots","skill":[197],"learnedAt":300,"reagents":[[14048,4],[20520,6],[14256,4],[12810,2],[14227,2]],"creates":[20537,1,1]}
+{"id":24912,"name":"Darkrune Gauntlets","skill":[164],"learnedAt":300,"reagents":[[12359,12],[20520,6],[6037,6],[12810,2]],"creates":[20549,1,1]}
+{"id":24913,"name":"Darkrune Helm","skill":[164],"learnedAt":300,"reagents":[[12359,16],[20520,8],[6037,8],[11754,1]],"creates":[20551,1,1]}
+{"id":24914,"name":"Darkrune Breastplate","skill":[164],"learnedAt":300,"reagents":[[12359,20],[20520,10],[6037,10]],"creates":[20550,1,1]}
+{"id":24940,"name":"Black Whelp Tunic","skill":[165],"learnedAt":100,"reagents":[[2319,8],[7286,8],[4231,1],[2321,2]],"creates":[20575,1,1]}
 {"id":25146,"name":"Transmute: Elemental Fire","skill":[171],"learnedAt":300,"reagents":[[7077,1]],"creates":[7068,3,3]}
+{"id":25255,"name":"Delicate Copper Wire","skill":[755],"learnedAt":20,"reagents":[[2840,2]],"creates":[20816,1,1]}
+{"id":25278,"name":"Bronze Setting","skill":[755],"learnedAt":50,"reagents":[[2841,2]],"creates":[20817,1,1]}
+{"id":25280,"name":"Elegant Silver Ring","skill":[755],"learnedAt":50,"reagents":[[2842,1]],"creates":[20818,1,1]}
+{"id":25283,"name":"Inlaid Malachite Ring","skill":[755],"learnedAt":30,"reagents":[[774,2],[2840,2]],"creates":[20821,1,1]}
+{"id":25284,"name":"Simple Pearl Ring","skill":[755],"learnedAt":60,"reagents":[[5498,1],[20817,1],[2840,2]],"creates":[20820,1,1]}
+{"id":25287,"name":"Gloom Band","skill":[755],"learnedAt":70,"reagents":[[1210,2],[20817,1],[20816,2]],"creates":[20823,1,1]}
+{"id":25305,"name":"Heavy Silver Ring","skill":[755],"learnedAt":90,"reagents":[[2842,2],[20817,1],[1206,1],[1705,1]],"creates":[20826,1,1]}
+{"id":25317,"name":"Ring of Silver Might","skill":[755],"learnedAt":80,"reagents":[[2842,2]],"creates":[20827,1,1]}
+{"id":25318,"name":"Ring of Twilight Shadows","skill":[755],"learnedAt":100,"reagents":[[1210,2],[2841,2]],"creates":[20828,1,1]}
+{"id":25320,"name":"Heavy Golden Necklace of Battle","skill":[755],"learnedAt":150,"reagents":[[3577,1],[1206,2],[3391,1]],"creates":[20831,1,1]}
+{"id":25321,"name":"Moonsoul Crown","skill":[755],"learnedAt":120,"reagents":[[1705,3],[5498,3],[11083,4],[2842,4],[3827,2]],"creates":[20832,1,1]}
+{"id":25323,"name":"Wicked Moonstone Ring","skill":[755],"learnedAt":125,"reagents":[[1705,1],[3824,1],[3575,4]],"creates":[20833,1,1]}
+{"id":25339,"name":"Amulet of the Moon","skill":[755],"learnedAt":110,"reagents":[[1705,2],[20817,1]],"creates":[20830,1,1]}
+{"id":25490,"name":"Solid Bronze Ring","skill":[755],"learnedAt":50,"reagents":[[2841,4]],"creates":[20907,1,1]}
+{"id":25493,"name":"Braided Copper Ring","skill":[755],"learnedAt":30,"reagents":[[20816,2]],"creates":[20906,1,1]}
+{"id":25498,"name":"Barbaric Iron Collar","skill":[755],"learnedAt":110,"reagents":[[3575,8],[5637,2],[20817,2]],"creates":[20909,1,1]}
+{"id":25610,"name":"Pendant of the Agate Shield","skill":[755],"learnedAt":120,"reagents":[[1206,1],[20817,1]],"creates":[20950,1,1]}
+{"id":25612,"name":"Heavy Iron Knuckles","skill":[755],"learnedAt":125,"reagents":[[3575,8],[3391,2]],"creates":[20954,1,1]}
+{"id":25613,"name":"Golden Dragon Ring","skill":[755],"learnedAt":135,"reagents":[[1529,1],[3577,2],[20816,2]],"creates":[20955,1,1]}
+{"id":25614,"name":"Silver Rose Pendant","skill":[755],"reagents":[[1206,1],[1529,1],[2842,2],[20817,2]],"creates":[20956,1,1]}
+{"id":25615,"name":"Mithril Filigree","skill":[755],"learnedAt":150,"reagents":[[3860,2]],"creates":[20963,1,1]}
+{"id":25617,"name":"Blazing Citrine Ring","skill":[755],"learnedAt":150,"reagents":[[3864,1],[20963,1]],"creates":[20958,1,1]}
+{"id":25618,"name":"Jade Pendant of Blasting","skill":[755],"learnedAt":160,"reagents":[[1529,1],[20963,2]],"creates":[20966,1,1]}
+{"id":25619,"name":"The Jade Eye","skill":[755],"learnedAt":170,"reagents":[[1529,1],[7067,2]],"creates":[20959,1,1]}
+{"id":25620,"name":"Engraved Truesilver Ring","skill":[755],"learnedAt":170,"reagents":[[6037,1],[20963,2]],"creates":[20960,1,1]}
+{"id":25621,"name":"Citrine Ring of Rapid Healing","skill":[755],"learnedAt":180,"reagents":[[3864,1],[3860,2]],"creates":[20961,1,1]}
+{"id":25622,"name":"Citrine Pendant of Golden Healing","skill":[755],"learnedAt":190,"reagents":[[3864,1],[7070,2],[3577,2],[20817,1]],"creates":[20967,1,1]}
+{"id":25659,"name":"Dirge's Kickin' Chimaerok Chops","skill":[185],"learnedAt":300,"reagents":[[9061,1],[8150,1],[21024,1]],"creates":[21023,5,5]}
+{"id":25704,"name":"Smoked Sagefish","skill":[185],"learnedAt":80,"reagents":[[21071,1]],"creates":[21072,1,1]}
+{"id":25843,"name":"Create Hive'Zora Scout Report","creates":[21158,1,1]}
+{"id":25845,"name":"Create Hive'Ashi Scout Report","creates":[21161,1,1]}
+{"id":25847,"name":"Create Hive'Regal Scout Report","creates":[21160,1,1]}
+{"id":25850,"name":"Drain Festive Mug","reagents":[[21171,1]],"creates":[21174,1,1]}
+{"id":25851,"name":"Lightheaded","creates":[21174,1,1]}
+{"id":25854,"name":"Create Filled Festive Mug","creates":[21171,1,1]}
+{"id":25855,"name":"Filling","creates":[21171,1,1]}
+{"id":25856,"name":"Create Filled Festive Mug","creates":[21171,1,1]}
+{"id":25861,"name":"Call Scepter DND","creates":[21175,0,0]}
+{"id":25954,"name":"Sagefish Delight","skill":[185],"learnedAt":175,"reagents":[[21153,1]],"creates":[21217,1,1]}
+{"id":26011,"name":"Tranquil Mechanical Yeti","skill":[202],"learnedAt":250,"reagents":[[15407,1],[15994,4],[7079,2],[18631,2],[10558,1]],"creates":[21277,1,1]}
+{"id":26085,"name":"Soul Pouch","skill":[197],"learnedAt":260,"reagents":[[14048,6],[8170,4],[7972,2],[14341,1]],"creates":[21340,1,1]}
+{"id":26086,"name":"Felcloth Bag","skill":[197],"learnedAt":285,"reagents":[[14256,12],[12810,6],[20520,2],[14227,4]],"creates":[21341,1,1]}
+{"id":26087,"name":"Core Felcloth Bag","skill":[197],"learnedAt":300,"reagents":[[14256,20],[17012,16],[7078,4],[14227,4]],"creates":[21342,1,1]}
+{"id":26206,"name":"Create Mistletoe","creates":[21519,5,5]}
+{"id":26207,"name":"Create Fresh Holly","creates":[21212,5,5]}
+{"id":26279,"name":"Stormshroud Gloves","skill":[165],"learnedAt":300,"reagents":[[12810,6],[7082,4],[14227,2]],"creates":[21278,1,1]}
+{"id":26375,"name":"Create Lunar Festival Invitation","creates":[21711,1,1]}
+{"id":26403,"name":"Festival Dress","skill":[197],"learnedAt":250,"reagents":[[14048,4],[4625,2],[2604,2],[14341,1]],"creates":[21154,1,1]}
+{"id":26416,"name":"Small Blue Rocket","skill":[202],"learnedAt":125,"reagents":[[4364,1],[2319,1]],"creates":[21558,3,3]}
+{"id":26417,"name":"Small Green Rocket","skill":[202],"learnedAt":125,"reagents":[[4364,1],[2319,1]],"creates":[21559,3,3]}
+{"id":26420,"name":"Large Blue Rocket","skill":[202],"learnedAt":175,"reagents":[[4377,1],[4234,1]],"creates":[21589,3,3]}
+{"id":26421,"name":"Large Green Rocket","skill":[202],"learnedAt":175,"reagents":[[4377,1],[4234,1]],"creates":[21590,3,3]}
+{"id":26422,"name":"Large Red Rocket","skill":[202],"learnedAt":175,"reagents":[[4377,1],[4234,1]],"creates":[21592,3,3]}
+{"id":26423,"name":"Blue Rocket Cluster","skill":[202],"learnedAt":225,"reagents":[[10505,1],[4304,1]],"creates":[21571,3,3]}
+{"id":26424,"name":"Green Rocket Cluster","skill":[202],"learnedAt":225,"reagents":[[10505,1],[4304,1]],"creates":[21574,3,3]}
+{"id":26425,"name":"Red Rocket Cluster","skill":[202],"learnedAt":225,"reagents":[[10505,1],[4304,1]],"creates":[21576,3,3]}
+{"id":26426,"name":"Large Blue Rocket Cluster","skill":[202],"learnedAt":275,"reagents":[[15992,1],[8170,1]],"creates":[21714,3,3]}
+{"id":26427,"name":"Large Green Rocket Cluster","skill":[202],"learnedAt":275,"reagents":[[15992,1],[8170,1]],"creates":[21716,3,3]}
+{"id":26428,"name":"Large Red Rocket Cluster","skill":[202],"learnedAt":275,"reagents":[[15992,1],[8170,1]],"creates":[21718,3,3]}
+{"id":26442,"name":"Firework Launcher","skill":[202],"learnedAt":225,"reagents":[[9060,1],[9061,1],[10560,1],[10561,1]],"creates":[21569,1,1]}
+{"id":26443,"name":"Cluster Launcher","skill":[202],"learnedAt":275,"reagents":[[10561,1],[9061,1]],"creates":[21570,2,2]}
 {"id":26745,"name":"Bolt of Netherweave","skill":[197],"learnedAt":300,"reagents":[[21877,5]],"creates":[21840,1,1]}
+{"id":26746,"name":"Netherweave Bag","skill":[197],"learnedAt":315,"reagents":[[21840,4],[14341,1]],"creates":[21841,1,1]}
+{"id":26747,"name":"Bolt of Imbued Netherweave","skill":[197],"learnedAt":325,"reagents":[[21840,3],[22445,2]],"creates":[21842,1,1]}
+{"id":26749,"name":"Imbued Netherweave Bag","skill":[197],"learnedAt":340,"reagents":[[21842,4],[21881,2],[22446,1]],"creates":[21843,1,1]}
+{"id":26750,"name":"Bolt of Soulcloth","skill":[197],"learnedAt":345,"reagents":[[21840,1],[21882,8]],"creates":[21844,1,1]}
+{"id":26751,"name":"Primal Mooncloth","skill":[197],"learnedAt":350,"reagents":[[21842,1],[21886,1],[21885,1]],"creates":[21845,1,1]}
+{"id":26752,"name":"Spellfire Belt","skill":[197],"learnedAt":355,"reagents":[[24271,4],[21884,10],[21881,2]],"creates":[21846,1,1]}
+{"id":26753,"name":"Spellfire Gloves","skill":[197],"learnedAt":365,"reagents":[[24271,8],[21884,12],[21881,4]],"creates":[21847,1,1]}
+{"id":26754,"name":"Spellfire Robe","skill":[197],"learnedAt":375,"reagents":[[24271,14],[21884,16],[21881,4]],"creates":[21848,1,1]}
+{"id":26755,"name":"Spellfire Bag","skill":[197],"learnedAt":375,"reagents":[[24271,6],[22446,4],[21881,4]],"creates":[21858,1,1]}
+{"id":26756,"name":"Frozen Shadoweave Shoulders","skill":[197],"learnedAt":355,"reagents":[[24272,4],[21885,10],[21881,2]],"creates":[21869,1,1]}
+{"id":26757,"name":"Frozen Shadoweave Boots","skill":[197],"learnedAt":365,"reagents":[[24272,8],[21885,12],[21881,2]],"creates":[21870,1,1]}
+{"id":26758,"name":"Frozen Shadoweave Robe","skill":[197],"learnedAt":375,"reagents":[[24272,14],[21885,16],[21881,4]],"creates":[21871,1,1]}
+{"id":26759,"name":"Ebon Shadowbag","skill":[197],"learnedAt":375,"reagents":[[24272,6],[21881,4]],"creates":[21872,1,1]}
+{"id":26760,"name":"Primal Mooncloth Belt","skill":[197],"learnedAt":355,"reagents":[[21845,4],[21881,2],[21886,8]],"creates":[21873,1,1]}
+{"id":26761,"name":"Primal Mooncloth Shoulders","skill":[197],"learnedAt":365,"reagents":[[21845,8],[21881,2],[21886,8]],"creates":[21874,1,1]}
+{"id":26762,"name":"Primal Mooncloth Robe","skill":[197],"learnedAt":375,"reagents":[[21845,14],[22457,12],[21881,4]],"creates":[21875,1,1]}
+{"id":26763,"name":"Primal Mooncloth Bag","skill":[197],"learnedAt":375,"reagents":[[21845,8],[21881,4]],"creates":[21876,1,1]}
+{"id":26764,"name":"Netherweave Bracers","skill":[197],"learnedAt":310,"reagents":[[21840,3],[14341,1]],"creates":[21849,1,1]}
+{"id":26765,"name":"Netherweave Belt","skill":[197],"learnedAt":310,"reagents":[[21840,3],[14341,1]],"creates":[21850,1,1]}
+{"id":26770,"name":"Netherweave Gloves","skill":[197],"learnedAt":320,"reagents":[[21840,4],[21887,2],[14341,1]],"creates":[21851,1,1]}
+{"id":26771,"name":"Netherweave Pants","skill":[197],"learnedAt":325,"reagents":[[21840,6],[14341,1]],"creates":[21852,1,1]}
+{"id":26772,"name":"Netherweave Boots","skill":[197],"learnedAt":335,"reagents":[[21840,6],[21887,2],[14341,1]],"creates":[21853,1,1]}
+{"id":26773,"name":"Netherweave Robe","skill":[197],"learnedAt":340,"reagents":[[21840,8],[14341,2]],"creates":[21854,1,1]}
+{"id":26774,"name":"Netherweave Tunic","skill":[197],"learnedAt":345,"reagents":[[21840,8],[14341,2]],"creates":[21855,1,1]}
+{"id":26775,"name":"Imbued Netherweave Pants","skill":[197],"learnedAt":340,"reagents":[[21842,5],[21881,2],[14341,1]],"creates":[21859,1,1]}
+{"id":26776,"name":"Imbued Netherweave Boots","skill":[197],"learnedAt":350,"reagents":[[21842,4],[21887,6],[21881,2],[14341,1]],"creates":[21860,1,1]}
+{"id":26777,"name":"Imbued Netherweave Robe","skill":[197],"learnedAt":360,"reagents":[[21842,6],[21881,2],[14341,1]],"creates":[21861,1,1]}
+{"id":26778,"name":"Imbued Netherweave Tunic","skill":[197],"learnedAt":360,"reagents":[[21842,6],[21881,2],[14341,1]],"creates":[21862,1,1]}
+{"id":26779,"name":"Soulcloth Gloves","skill":[197],"learnedAt":355,"reagents":[[21844,5],[21887,6],[14341,4]],"creates":[21863,1,1]}
+{"id":26780,"name":"Soulcloth Shoulders","skill":[197],"learnedAt":365,"reagents":[[21844,6],[14341,4]],"creates":[21864,1,1]}
+{"id":26781,"name":"Soulcloth Vest","skill":[197],"learnedAt":375,"reagents":[[21844,8],[14341,4]],"creates":[21865,1,1]}
+{"id":26782,"name":"Arcanoweave Bracers","skill":[197],"learnedAt":350,"reagents":[[21840,6],[22445,12],[14341,2]],"creates":[21866,1,1]}
+{"id":26783,"name":"Arcanoweave Boots","skill":[197],"learnedAt":360,"reagents":[[21840,8],[22445,16],[14341,2]],"creates":[21867,1,1]}
+{"id":26784,"name":"Arcanoweave Robe","skill":[197],"learnedAt":370,"reagents":[[21840,12],[22445,20],[14341,2]],"creates":[21868,1,1]}
+{"id":26872,"name":"Figurine - Jade Owl","skill":[755],"learnedAt":200,"reagents":[[1529,4],[6037,2],[11137,4],[20963,4]],"creates":[21748,1,1]}
+{"id":26873,"name":"Figurine - Golden Hare","skill":[755],"learnedAt":200,"reagents":[[3577,6],[3864,2]],"creates":[21756,1,1]}
+{"id":26874,"name":"Aquamarine Signet","skill":[755],"learnedAt":210,"reagents":[[7909,3],[52188,1]],"creates":[20964,1,1]}
+{"id":26875,"name":"Figurine - Black Pearl Panther","skill":[755],"learnedAt":215,"reagents":[[7971,4]],"creates":[21758,1,1]}
+{"id":26876,"name":"Aquamarine Pendant of the Warrior","skill":[755],"learnedAt":220,"reagents":[[7909,1],[20963,3]],"creates":[21755,1,1]}
+{"id":26878,"name":"Ruby Crown of Restoration","skill":[755],"learnedAt":225,"reagents":[[7910,2],[7971,2],[6037,4],[21752,4],[6149,4]],"creates":[20969,1,1]}
+{"id":26880,"name":"Thorium Setting","skill":[755],"learnedAt":225,"reagents":[[12359,1]],"creates":[21752,1,1]}
+{"id":26881,"name":"Figurine - Truesilver Crab","skill":[755],"learnedAt":225,"reagents":[[7909,2],[6037,4],[7075,2],[7079,2]],"creates":[21760,1,1]}
+{"id":26882,"name":"Figurine - Truesilver Boar","skill":[755],"learnedAt":235,"reagents":[[7910,2],[6037,4],[7077,2],[7081,2]],"creates":[21763,1,1]}
+{"id":26883,"name":"Ruby Pendant of Fire","skill":[755],"learnedAt":235,"reagents":[[7910,1],[21752,1]],"creates":[21764,1,1]}
+{"id":26885,"name":"Truesilver Healing Ring","skill":[755],"learnedAt":240,"reagents":[[6037,2],[10286,2]],"creates":[21765,1,1]}
+{"id":26887,"name":"The Aquamarine Ward","skill":[755],"learnedAt":245,"reagents":[[7909,1],[21752,1]],"creates":[21754,1,1]}
+{"id":26896,"name":"Gem Studded Band","skill":[755],"learnedAt":250,"reagents":[[7909,2],[3864,2],[21752,4],[6037,2]],"creates":[21753,1,1]}
+{"id":26897,"name":"Opal Necklace of Impact","skill":[755],"learnedAt":250,"reagents":[[12799,2],[21752,2],[6037,4],[11178,2],[20963,2]],"creates":[21766,1,1]}
+{"id":26900,"name":"Figurine - Ruby Serpent","skill":[755],"learnedAt":260,"reagents":[[7910,2],[7078,2],[6037,2]],"creates":[21769,1,1]}
+{"id":26901,"name":"Receive Reward AND Quest Object, Common, Darnassus","reagents":[[21815,1]],"creates":[21979,0,0]}
+{"id":26902,"name":"Simple Opal Ring","skill":[755],"learnedAt":260,"reagents":[[12799,1],[21752,1]],"creates":[21767,1,1]}
+{"id":26903,"name":"Sapphire Signet","skill":[755],"learnedAt":275,"reagents":[[12361,4],[6037,2],[21752,1]],"creates":[21768,1,1]}
+{"id":26904,"name":"Cut Emerald","reagents":[[12364,1]],"creates":[21785,1,1]}
+{"id":26905,"name":"Cut Azerothian Diamond","reagents":[[12800,1]],"creates":[21786,1,1]}
+{"id":26906,"name":"Emerald Crown of Destruction","skill":[755],"learnedAt":275,"reagents":[[12364,2],[12799,2],[12361,2],[12360,2],[12359,2]],"creates":[21774,1,1]}
+{"id":26907,"name":"Onslaught Ring","skill":[755],"learnedAt":280,"reagents":[[21752,1],[12804,1],[7076,1]],"creates":[21775,1,1]}
+{"id":26908,"name":"Sapphire Pendant of Winter Night","skill":[755],"learnedAt":280,"reagents":[[12361,1],[12808,1],[21752,1]],"creates":[21790,1,1]}
+{"id":26909,"name":"Figurine - Emerald Owl","skill":[755],"learnedAt":285,"reagents":[[12364,2],[12360,2],[12359,2],[12804,4]],"creates":[21777,1,1]}
+{"id":26910,"name":"Ring of Bitter Shadows","skill":[755],"learnedAt":285,"reagents":[[12363,1],[12808,2],[12662,1]],"creates":[21778,1,1]}
+{"id":26911,"name":"Living Emerald Pendant","skill":[755],"learnedAt":290,"reagents":[[12364,2],[12803,4],[12804,4]],"creates":[21791,1,1]}
+{"id":26912,"name":"Figurine - Black Diamond Crab","skill":[755],"learnedAt":300,"reagents":[[18335,4],[11754,4],[12800,2],[12360,2],[12359,4]],"creates":[21784,1,1]}
+{"id":26914,"name":"Figurine - Dark Iron Scorpid","skill":[755],"learnedAt":300,"reagents":[[11371,4],[12360,2],[7910,2]],"creates":[21789,1,1]}
+{"id":26915,"name":"Necklace of the Diamond Tower","skill":[755],"learnedAt":305,"reagents":[[12800,2],[21752,2],[12360,2]],"creates":[21792,1,1]}
+{"id":26916,"name":"Band of Natural Fire","skill":[755],"learnedAt":310,"reagents":[[21929,1],[7078,4],[12803,4]],"creates":[21779,1,1]}
+{"id":26918,"name":"Arcanite Sword Pendant","skill":[755],"learnedAt":315,"reagents":[[12360,4],[7076,4],[7082,4]],"creates":[21793,1,1]}
+{"id":26920,"name":"Blood Crown","skill":[755],"learnedAt":325,"reagents":[[12359,8],[11382,2],[7910,4],[12938,2]],"creates":[21780,1,1]}
+{"id":26921,"name":"Cancel Heartbroken, Create Bracelet","creates":[22260,0,0]}
+{"id":26925,"name":"Woven Copper Ring","skill":[755],"learnedAt":30,"reagents":[[20816,2],[2840,1]],"creates":[21931,1,1]}
+{"id":26926,"name":"Heavy Copper Ring","skill":[755],"learnedAt":5,"reagents":[[2840,4],[20816,2]],"creates":[21932,1,1]}
+{"id":26927,"name":"Thick Bronze Necklace","skill":[755],"learnedAt":50,"reagents":[[2841,2],[1210,1],[20816,1]],"creates":[21933,1,1]}
+{"id":26928,"name":"Ornate Tigerseye Necklace","skill":[755],"learnedAt":30,"reagents":[[818,2],[2840,2],[20816,1]],"creates":[21934,1,1]}
 {"id":27057,"name":"Test Black Diamond","reagents":[[18335,2]],"creates":[2581,1,1]}
 {"id":27058,"name":"Test Black Diamond AGAIN","reagents":[[18335,2]],"creates":[2581,1,1]}
 {"id":27059,"name":"Test Black Diamond Debug","reagents":[[18335,2]],"creates":[2581,1,1]}
+{"id":27146,"name":"Left Piece of Lord Valthalak's Amulet","reagents":[[22047,1],[22046,1]],"creates":[22048,0,0]}
+{"id":27242,"name":"Receive Reward AND Quest Object, Stormwind Guard","reagents":[[21815,1]],"creates":[22178,0,0]}
+{"id":27244,"name":"Receive Reward AND Quest Object, Ironforge Guard","reagents":[[21815,1]],"creates":[22160,0,0]}
+{"id":27245,"name":"Receive Reward AND Quest Object, Darnassus Guard","reagents":[[21815,1]],"creates":[22159,0,0]}
+{"id":27246,"name":"Receive Reward AND Quest Object, Undercity Guard","reagents":[[21815,1]],"creates":[22163,0,0]}
+{"id":27247,"name":"Receive Reward AND Quest Object, Orgrimmar Guard","reagents":[[21815,1]],"creates":[22161,0,0]}
+{"id":27248,"name":"Receive Reward AND Quest Object, Thunder Bluff Guard","reagents":[[21815,1]],"creates":[22162,0,0]}
+{"id":27504,"name":"Receive Quest Object, Darnassus Guard","reagents":[[21815,1]],"creates":[22155,0,0]}
+{"id":27505,"name":"Receive Reward AND Quest Object, Common, Orgrimmar","reagents":[[21815,1]],"creates":[22164,0,0]}
+{"id":27506,"name":"Receive Quest Object, Ironforge Guard","reagents":[[21815,1]],"creates":[22154,0,0]}
+{"id":27507,"name":"Receive Quest Object, Orgrimmar Guard","reagents":[[21815,1]],"creates":[22156,0,0]}
+{"id":27511,"name":"Receive Reward AND Quest Object, Common, Thunder Bluff","reagents":[[21815,1]],"creates":[22165,0,0]}
+{"id":27512,"name":"Receive Reward AND Quest Object, Common, Undercity","reagents":[[21815,1]],"creates":[22166,0,0]}
+{"id":27513,"name":"Receive Quest Object, Thunder Bluff Guard","reagents":[[21815,1]],"creates":[22158,0,0]}
+{"id":27515,"name":"Receive Quest Object, Undercity Guard","reagents":[[21815,1]],"creates":[22157,0,0]}
+{"id":27519,"name":"Receive Quest Object, Common, Darnassus","reagents":[[21815,1]],"creates":[22167,0,0]}
+{"id":27520,"name":"Receive Quest Object, Common, Ironforge","reagents":[[21815,1]],"creates":[22168,0,0]}
+{"id":27523,"name":"Receive Quest Object, Common, Orgrimmar","reagents":[[21815,1]],"creates":[22169,0,0]}
+{"id":27524,"name":"Receive Quest Object, Common, Thunder Bluff","reagents":[[21815,1]],"creates":[22171,0,0]}
+{"id":27525,"name":"Receive Quest Object, Common, Stormwind","reagents":[[21815,1]],"creates":[22170,0,0]}
+{"id":27529,"name":"Receive Quest Object, Common, Undercity","reagents":[[21815,1]],"creates":[22172,0,0]}
+{"id":27585,"name":"Heavy Obsidian Belt","skill":[164],"learnedAt":300,"reagents":[[22202,14],[12655,4],[7076,2]],"creates":[22197,1,1]}
+{"id":27586,"name":"Jagged Obsidian Shield","skill":[164],"learnedAt":300,"reagents":[[22203,8],[22202,24],[12655,8],[7076,4]],"creates":[22198,1,1]}
+{"id":27587,"name":"Thick Obsidian Breastplate","skill":[164],"learnedAt":300,"reagents":[[22203,18],[22202,40],[12655,12],[7076,10],[12364,4]],"creates":[22196,1,1]}
+{"id":27588,"name":"Light Obsidian Belt","skill":[164],"learnedAt":300,"reagents":[[22202,14],[12810,4]],"creates":[22195,1,1]}
+{"id":27589,"name":"Black Grasp of the Destroyer","skill":[164],"learnedAt":300,"reagents":[[22203,8],[22202,24],[12810,8],[13512,1]],"creates":[22194,1,1]}
+{"id":27590,"name":"Obsidian Mail Tunic","skill":[164],"learnedAt":300,"reagents":[[22203,15],[22202,36],[12810,12],[12809,10],[12800,4]],"creates":[22191,1,1]}
+{"id":27658,"name":"Enchanted Mageweave Pouch","skill":[197],"learnedAt":225,"reagents":[[4339,4],[11137,4],[8343,2]],"creates":[22246,1,1]}
+{"id":27659,"name":"Enchanted Runecloth Bag","skill":[197],"learnedAt":275,"reagents":[[14048,5],[16203,2],[14341,2]],"creates":[22248,1,1]}
+{"id":27660,"name":"Big Bag of Enchantment","skill":[197],"learnedAt":300,"reagents":[[14048,6],[14344,4],[12810,4],[14227,4]],"creates":[22249,1,1]}
+{"id":27664,"name":"Stormwind Gift of Friendship","reagents":[[22284,1],[22283,1],[22285,1]],"creates":[22131,0,0]}
+{"id":27665,"name":"Ironforge Gift of Friendship","reagents":[[22288,1],[22286,1],[22287,1]],"creates":[22132,0,0]}
+{"id":27666,"name":"Darnassus Gift of Friendship","reagents":[[22291,1],[22290,1],[22289,1]],"creates":[22133,0,0]}
+{"id":27667,"name":"Create Alliance Gift Collection","reagents":[[22133,1],[22132,1],[22131,1]],"creates":[22262,0,0]}
+{"id":27668,"name":"Create Horde Gift Collection","reagents":[[22136,1],[22135,1],[22134,1]],"creates":[22263,0,0]}
+{"id":27669,"name":"Orgrimmar Gift of Friendship","reagents":[[22292,1],[22294,1],[22293,1]],"creates":[22136,0,0]}
+{"id":27670,"name":"Thunder Bluff Gift of Friendship","reagents":[[22296,1],[22295,1],[22297,1]],"creates":[22135,0,0]}
+{"id":27671,"name":"Undercity Gift of Friendship","reagents":[[22298,1],[22299,1],[22300,1]],"creates":[22134,0,0]}
+{"id":27700,"name":"Create Stormwind Sack of Homemade Bread","reagents":[[22176,4]],"creates":[22283,0,0]}
+{"id":27701,"name":"Create Stormwind Bundle of Cards","reagents":[[22143,4]],"creates":[22284,0,0]}
+{"id":27702,"name":"Create Stormwind Pledges of Loyalty","reagents":[[22117,4]],"creates":[22285,0,0]}
+{"id":27703,"name":"Create Ironforge Parcel of Cards","reagents":[[22141,4]],"creates":[22287,0,0]}
+{"id":27704,"name":"Create Ironforge Pledges of Loyalty","reagents":[[22119,4]],"creates":[22286,0,0]}
+{"id":27706,"name":"Create Ironforge Case of Homebrew","reagents":[[22173,4]],"creates":[22288,0,0]}
+{"id":27708,"name":"Create Darnassus Box of Woodcrafts","reagents":[[21960,4]],"creates":[22291,0,0]}
+{"id":27709,"name":"Create Darnassus Stack of Cards","reagents":[[22140,4]],"creates":[22289,0,0]}
+{"id":27710,"name":"Create Darnassus Pledges of Loyalty","reagents":[[22120,4]],"creates":[22290,0,0]}
+{"id":27711,"name":"Create Orgrimmar Package of Cards","reagents":[[22142,4]],"creates":[22293,0,0]}
+{"id":27712,"name":"Create Orgrimmar Box of Fresh Pies","reagents":[[22175,4]],"creates":[22292,0,0]}
+{"id":27713,"name":"Create Orgrimmar Pledges of Loyalty","reagents":[[22123,4]],"creates":[22294,0,0]}
+{"id":27714,"name":"Create Thunder Bluff Basket of Flowers","reagents":[[22177,4]],"creates":[22296,0,0]}
+{"id":27715,"name":"Create Thunder Bluff Satchel of Cards","reagents":[[22144,4]],"creates":[22295,0,0]}
+{"id":27716,"name":"Create Thunder Bluff Pledges of Loyalty","reagents":[[22122,4]],"creates":[22297,0,0]}
+{"id":27717,"name":"Create Undercity Book of Romantic Poetry","reagents":[[22174,4]],"creates":[22298,0,0]}
+{"id":27718,"name":"Create Undercity Sheaf of Cards","reagents":[[22145,4]],"creates":[22299,0,0]}
+{"id":27719,"name":"Create Undercity Pledges of Loyalty","reagents":[[22121,4]],"creates":[22300,0,0]}
+{"id":27724,"name":"Cenarion Herb Bag","skill":[197],"learnedAt":275,"reagents":[[14048,5],[8831,10],[14341,2]],"creates":[22251,1,1]}
+{"id":27725,"name":"Satchel of Cenarius","skill":[197],"learnedAt":300,"reagents":[[14048,6],[14342,2],[13468,1],[14227,4]],"creates":[22252,1,1]}
+{"id":27738,"name":"Right Piece of Lord Valthalak's Amulet","reagents":[[22047,1],[21984,1]],"creates":[22048,0,0]}
+{"id":27739,"name":"Top Piece of Lord Valthalak's Amulet","reagents":[[21984,1],[22046,1]],"creates":[22048,0,0]}
+{"id":27752,"name":"Create Ectoplasmic Distiller","reagents":[[9282,1]],"creates":[21946,1,1]}
+{"id":27754,"name":"Create Extra-Dimensional Ghost Revealer","reagents":[[9282,1]],"creates":[22115,1,1]}
+{"id":27829,"name":"Titanic Leggings","skill":[164],"learnedAt":300,"reagents":[[12360,12],[12655,20],[7076,10],[13510,2]],"creates":[22385,1,1]}
+{"id":27830,"name":"Persuader","skill":[164],"learnedAt":300,"reagents":[[12360,15],[11371,10],[12808,20],[20520,20],[15417,10]],"creates":[22384,1,1]}
+{"id":27832,"name":"Sageblade","skill":[164],"learnedAt":300,"reagents":[[12360,12],[20725,2],[13512,2],[12810,4]],"creates":[22383,1,1]}
 {"id":27922,"name":"[PH] Get Token","creates":[22484,0,0]}
 {"id":28021,"name":"Arcane Dust","skill":[333],"reagents":[[12363,1]],"creates":[22445,3,3]}
 {"id":28022,"name":"Large Prismatic Shard","skill":[333],"learnedAt":335,"reagents":[[22448,3]],"creates":[22449,1,1]}
@@ -393,6 +1369,7 @@
 {"id":28102,"name":"Create Primal Fire","reagents":[[22574,9]],"creates":[21884,1,1]}
 {"id":28103,"name":"Create Primal Water","reagents":[[22578,9]],"creates":[21885,1,1]}
 {"id":28104,"name":"Create Primal Shadow","reagents":[[22577,9]],"creates":[22456,1,1]}
+{"id":28106,"name":"Create Primal Life","reagents":[[22575,9]],"creates":[21886,1,1]}
 {"id":28543,"name":"Elixir of Camouflage","skill":[171],"learnedAt":305,"reagents":[[22787,1],[22785,1],[3371,1]],"creates":[22823,1,1]}
 {"id":28544,"name":"Elixir of Major Strength","skill":[171],"learnedAt":305,"reagents":[[13465,1],[22785,1],[3371,1]],"creates":[22824,1,1]}
 {"id":28546,"name":"Sneaking Potion","skill":[171],"learnedAt":315,"reagents":[[22787,2],[22785,1],[3371,1]],"creates":[22826,1,1]}
@@ -417,16 +1394,19 @@
 {"id":28581,"name":"Transmute: Primal Water to Shadow","skill":[171],"learnedAt":375,"reagents":[[21885,1]],"creates":[22456,1,1]}
 {"id":28582,"name":"Transmute: Primal Mana to Fire","skill":[171],"learnedAt":375,"reagents":[[22457,1]],"creates":[21884,1,1]}
 {"id":28584,"name":"Transmute: Primal Life to Earth","skill":[171],"learnedAt":375,"reagents":[[21886,1]],"creates":[22452,1,1]}
+{"id":28585,"name":"Transmute: Primal Earth to Life","skill":[171],"learnedAt":375,"reagents":[[22452,1]],"creates":[21886,1,1]}
 {"id":28586,"name":"Super Rejuvenation Potion","skill":[171],"learnedAt":375,"reagents":[[22793,2],[22786,1],[22791,1],[3371,1]],"creates":[22850,1,1]}
 {"id":28587,"name":"Flask of Fortification","skill":[171],"learnedAt":375,"reagents":[[22794,1],[22793,3],[22790,7],[3371,1]],"creates":[22851,2,2]}
 {"id":28588,"name":"Flask of Mighty Restoration","skill":[171],"learnedAt":375,"reagents":[[22794,1],[22793,3],[22786,7],[3371,1]],"creates":[22853,2,2]}
 {"id":28589,"name":"Flask of Relentless Assault","skill":[171],"learnedAt":375,"reagents":[[22794,1],[22793,3],[22789,7],[3371,1]],"creates":[22854,2,2]}
+{"id":28872,"name":"Summon Lobster DND","creates":[13909,0,0]}
 {"id":29356,"name":"Smelt Fel Iron","skill":[186],"learnedAt":275,"reagents":[[23424,2]],"creates":[23445,1,1]}
 {"id":29358,"name":"Smelt Adamantite","skill":[186],"learnedAt":325,"reagents":[[23425,2]],"creates":[23446,1,1]}
 {"id":29359,"name":"Smelt Eternium","skill":[186],"learnedAt":350,"reagents":[[23427,2]],"creates":[23447,1,1]}
 {"id":29361,"name":"Smelt Khorium","skill":[186],"learnedAt":375,"reagents":[[23426,2]],"creates":[23449,1,1]}
 {"id":30303,"name":"Elemental Blasting Powder","skill":[202],"learnedAt":300,"reagents":[[22574,1],[22573,2]],"creates":[23781,4,4]}
 {"id":30305,"name":"Handful of Fel Iron Bolts","skill":[202],"learnedAt":300,"reagents":[[23445,1]],"creates":[23783,1,1]}
+{"id":32169,"name":"Heavy Leather Ball","creates":[18662,1,1]}
 {"id":32454,"name":"Knothide Leather","skill":[165],"learnedAt":300,"reagents":[[25649,5]],"creates":[21887,1,1]}
 {"id":32455,"name":"Heavy Knothide Leather","skill":[165],"learnedAt":325,"reagents":[[21887,5]],"creates":[23793,1,1]}
 {"id":32977,"name":"Greater Planar Essence","reagents":[[22447,2]],"creates":[22446,1,1]}
@@ -449,10 +1429,12 @@
 {"id":42670,"name":"Replace Repaired Diving Gear","creates":[33040,0,0]}
 {"id":42801,"name":"The Mark of Illidari","creates":[32897,5,5]}
 {"id":43521,"name":"Create Darkrune","reagents":[[33784,4]],"creates":[32643,1,1]}
+{"id":43676,"name":"Adamantite Arrow Maker","reagents":[[23446,1],[4470,4],[23783,2]],"creates":[20475,1,1]}
 {"id":44501,"name":"Holiday - Brewfest - Daily - Relay Race - Create Tickets - DND","creates":[37829,2,2]}
 {"id":45061,"name":"Mad Alchemist's Potion","skill":[171],"learnedAt":325,"reagents":[[3371,1],[22787,2]],"creates":[34440,1,1]}
 {"id":45382,"name":"Scroll of Stamina","skill":[773],"learnedAt":35,"reagents":[[39354,1],[37101,1]],"creates":[1180,1,1]}
 {"id":45765,"name":"Void Shatter","skill":[333],"learnedAt":375,"reagents":[[22450,1]],"creates":[22449,2,2]}
+{"id":47043,"name":"Flute of the Ancients","creates":[11445,0,0]}
 {"id":48114,"name":"Scroll of Intellect","skill":[773],"learnedAt":35,"reagents":[[39354,1],[37101,1]],"creates":[955,1,1]}
 {"id":48116,"name":"Scroll of Spirit","skill":[773],"learnedAt":35,"reagents":[[39354,1],[37101,1]],"creates":[1181,1,1]}
 {"id":48956,"name":"Create Direbrew's Shanker","creates":[37597,0,0]}
@@ -463,6 +1445,7 @@
 {"id":49248,"name":"Create Eternal Earth","reagents":[[37701,9]],"creates":[35624,1,1]}
 {"id":49252,"name":"Smelt Cobalt","skill":[186],"learnedAt":350,"reagents":[[36909,1]],"creates":[36916,1,1]}
 {"id":49258,"name":"Smelt Saronite","skill":[186],"learnedAt":400,"reagents":[[36912,2]],"creates":[36913,1,1]}
+{"id":49677,"name":"Dress Shoes","skill":[197],"learnedAt":250,"reagents":[[4339,4],[4304,2]],"creates":[6836,1,1]}
 {"id":50598,"name":"Scroll of Intellect II","skill":[773],"learnedAt":75,"reagents":[[39354,1],[39774,1]],"creates":[2290,1,1]}
 {"id":50599,"name":"Scroll of Intellect III","skill":[773],"learnedAt":165,"reagents":[[39354,2],[43118,1]],"creates":[4419,5,5]}
 {"id":50600,"name":"Scroll of Intellect IV","skill":[773],"learnedAt":215,"reagents":[[39354,2],[43120,1]],"creates":[10308,2,2]}
@@ -523,6 +1506,8 @@
 {"id":54220,"name":"Elixir of Protection","skill":[171],"learnedAt":400,"reagents":[[36906,2],[37701,1],[3371,1]],"creates":[40097,1,1]}
 {"id":54221,"name":"Potion of Speed","skill":[171],"learnedAt":400,"reagents":[[36903,2],[40195,1],[3371,1]],"creates":[40211,1,1]}
 {"id":54222,"name":"Potion of Wild Magic","skill":[171],"learnedAt":400,"reagents":[[36905,2],[40195,1],[3371,1]],"creates":[40212,1,1]}
+{"id":54971,"name":"Create Arathor Battle Tabard","creates":[20132,0,0]}
+{"id":54973,"name":"Create Battle Tabard of the Defilers","creates":[20131,0,0]}
 {"id":54977,"name":"Create Green Trophy Tabard of the Illidari","creates":[31404,0,0]}
 {"id":54982,"name":"Create Purple Trophy Tabard of the Illidari","creates":[31405,0,0]}
 {"id":55208,"name":"Smelt Titansteel","skill":[186],"learnedAt":450,"reagents":[[41163,3],[36860,1],[35624,1],[35627,1]],"creates":[37663,1,1]}
@@ -532,6 +1517,7 @@
 {"id":56043,"name":"Crystallized Life","creates":[37704,10,10]}
 {"id":56044,"name":"Crystallized Shadow","creates":[37703,10,10]}
 {"id":56045,"name":"Crystallized Air","creates":[37700,10,10]}
+{"id":56211,"name":"Create Scepter of Celebras","creates":[17191,0,0]}
 {"id":56349,"name":"Handful of Cobalt Bolts","skill":[202],"learnedAt":350,"reagents":[[36916,2]],"creates":[39681,1,3]}
 {"id":56464,"name":"Overcharged Capacitor","skill":[202],"learnedAt":375,"reagents":[[36916,4],[37701,1]],"creates":[39682,1,1]}
 {"id":56471,"name":"Froststeel Tube","skill":[202],"learnedAt":390,"reagents":[[36916,8],[37705,1]],"creates":[39683,1,1]}
@@ -543,6 +1529,7 @@
 {"id":58480,"name":"Scroll of Agility V","skill":[773],"learnedAt":270,"reagents":[[39354,2],[43122,1]],"creates":[27498,2,2]}
 {"id":58481,"name":"Scroll of Agility VI","skill":[773],"learnedAt":310,"reagents":[[39354,2],[43124,1]],"creates":[33457,2,2]}
 {"id":58482,"name":"Scroll of Agility VII","skill":[773],"learnedAt":370,"reagents":[[39354,2],[43126,1]],"creates":[43463,2,2]}
+{"id":58484,"name":"Scroll of Strength","skill":[773],"learnedAt":15,"reagents":[[39354,1],[37101,2]],"creates":[954,1,1]}
 {"id":58485,"name":"Scroll of Strength II","skill":[773],"learnedAt":80,"reagents":[[39354,1],[39774,1]],"creates":[2289,1,1]}
 {"id":58486,"name":"Scroll of Strength III","skill":[773],"learnedAt":170,"reagents":[[39354,2],[43118,1]],"creates":[4426,5,5]}
 {"id":58487,"name":"Scroll of Strength IV","skill":[773],"learnedAt":220,"reagents":[[39354,2],[43120,1]],"creates":[10310,2,2]}
@@ -551,11 +1538,43 @@
 {"id":58490,"name":"Scroll of Strength VII","skill":[773],"learnedAt":365,"reagents":[[39354,2],[43126,1]],"creates":[43465,2,2]}
 {"id":59042,"name":"Broken Wrath Elixir","reagents":[[43614,4]],"creates":[40068,1,1]}
 {"id":59066,"name":"Broken Spellpower Elixir","reagents":[[43620,4]],"creates":[40070,1,1]}
+{"id":59070,"name":"Broken Noggenfogger Elixir","reagents":[[43621,4]],"creates":[8529,1,1]}
 {"id":59926,"name":"Borean Leather","reagents":[[33567,4]],"creates":[33568,1,1]}
+{"id":60354,"name":"Elixir of Accuracy","skill":[171],"learnedAt":400,"reagents":[[36904,2],[36907,1],[3371,1]],"creates":[44325,1,1]}
+{"id":60355,"name":"Elixir of Deadly Strikes","skill":[171],"learnedAt":400,"reagents":[[36901,1],[36903,2],[3371,1]],"creates":[44327,1,1]}
+{"id":60356,"name":"Elixir of Mighty Defense","skill":[171],"learnedAt":400,"reagents":[[36906,2],[37704,1],[3371,1]],"creates":[44328,1,1]}
 {"id":60357,"name":"Elixir of Expertise","skill":[171],"learnedAt":400,"reagents":[[36901,1],[36903,2],[3371,1]],"creates":[44329,1,1]}
+{"id":60358,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19231,1],[19233,1],[19234,1],[19235,1],[19236,1]],"creates":[19228,0,0]}
+{"id":60359,"name":"Beasts Deck","reagents":[[19227,1],[19231,1],[19232,1],[19233,1],[19234,1],[19235,1],[19236,1]],"creates":[19228,0,0]}
+{"id":60360,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19232,1],[19233,1],[19234,1],[19235,1],[19236,1]],"creates":[19228,0,0]}
+{"id":60361,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19231,1],[19232,1],[19234,1],[19235,1],[19236,1]],"creates":[19228,0,0]}
+{"id":60362,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19231,1],[19232,1],[19233,1],[19235,1],[19236,1]],"creates":[19228,0,0]}
+{"id":60363,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19231,1],[19232,1],[19233,1],[19234,1],[19236,1]],"creates":[19228,0,0]}
+{"id":60364,"name":"Beasts Deck","reagents":[[19227,1],[19230,1],[19231,1],[19232,1],[19233,1],[19234,1],[19235,1]],"creates":[19228,0,0]}
 {"id":60365,"name":"Elixir of Armor Piercing","skill":[171],"learnedAt":400,"reagents":[[36904,2],[3371,1]],"creates":[44330,1,1]}
 {"id":60366,"name":"Elixir of Lightning Speed","skill":[171],"learnedAt":400,"reagents":[[37921,1],[37704,1],[3371,1]],"creates":[44331,1,1]}
 {"id":60367,"name":"Elixir of Mighty Thoughts","skill":[171],"learnedAt":395,"reagents":[[37921,2],[36907,1],[3371,1]],"creates":[44332,1,1]}
+{"id":60368,"name":"Elementals Deck","reagents":[[19268,1],[19270,1],[19271,1],[19272,1],[19273,1],[19274,1],[19275,1]],"creates":[19267,0,0]}
+{"id":60369,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19271,1],[19272,1],[19273,1],[19274,1],[19275,1]],"creates":[19267,0,0]}
+{"id":60370,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19270,1],[19272,1],[19273,1],[19274,1],[19275,1]],"creates":[19267,0,0]}
+{"id":60371,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19270,1],[19271,1],[19273,1],[19274,1],[19275,1]],"creates":[19267,0,0]}
+{"id":60372,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19270,1],[19271,1],[19272,1],[19274,1],[19275,1]],"creates":[19267,0,0]}
+{"id":60373,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19270,1],[19271,1],[19272,1],[19273,1],[19275,1]],"creates":[19267,0,0]}
+{"id":60374,"name":"Elementals Deck","reagents":[[19268,1],[19269,1],[19270,1],[19271,1],[19272,1],[19273,1],[19274,1]],"creates":[19267,0,0]}
+{"id":60375,"name":"Portals Deck","reagents":[[19276,1],[19279,1],[19280,1],[19281,1],[19282,1],[19283,1],[19284,1]],"creates":[19277,0,0]}
+{"id":60376,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19280,1],[19281,1],[19282,1],[19283,1],[19284,1]],"creates":[19277,0,0]}
+{"id":60377,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19279,1],[19281,1],[19282,1],[19283,1],[19284,1]],"creates":[19277,0,0]}
+{"id":60378,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19279,1],[19280,1],[19282,1],[19283,1],[19284,1]],"creates":[19277,0,0]}
+{"id":60379,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19279,1],[19280,1],[19281,1],[19283,1],[19284,1]],"creates":[19277,0,0]}
+{"id":60380,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19279,1],[19280,1],[19281,1],[19282,1],[19284,1]],"creates":[19277,0,0]}
+{"id":60381,"name":"Portals Deck","reagents":[[19276,1],[19278,1],[19279,1],[19280,1],[19281,1],[19282,1],[19283,1]],"creates":[19277,0,0]}
+{"id":60382,"name":"Warlord Deck","reagents":[[19258,1],[19260,1],[19261,1],[19262,1],[19263,1],[19264,1],[19265,1]],"creates":[19257,0,0]}
+{"id":60383,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19261,1],[19262,1],[19263,1],[19264,1],[19265,1]],"creates":[19257,0,0]}
+{"id":60384,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19260,1],[19262,1],[19263,1],[19264,1],[19265,1]],"creates":[19257,0,0]}
+{"id":60385,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19260,1],[19261,1],[19263,1],[19264,1],[19265,1]],"creates":[19257,0,0]}
+{"id":60386,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19260,1],[19261,1],[19262,1],[19264,1],[19265,1]],"creates":[19257,0,0]}
+{"id":60387,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19260,1],[19261,1],[19262,1],[19263,1],[19265,1]],"creates":[19257,0,0]}
+{"id":60388,"name":"Warlord Deck","reagents":[[19258,1],[19259,1],[19260,1],[19261,1],[19262,1],[19263,1],[19264,1]],"creates":[19257,0,0]}
 {"id":61755,"name":"Create Dream Shard","reagents":[[34053,2]],"creates":[34052,1,1]}
 {"id":62410,"name":"Elixir of Water Walking","skill":[171],"learnedAt":400,"reagents":[[44958,3],[3371,1]],"creates":[8827,1,1]}
 {"id":64661,"name":"Borean Leather","skill":[165],"learnedAt":350,"reagents":[[33567,5]],"creates":[33568,1,1]}
@@ -570,7 +1589,11 @@
 {"id":66662,"name":"Transmute: Dreadstone","skill":[171],"learnedAt":450,"reagents":[[35627,1],[36927,1]],"creates":[36928,1,1]}
 {"id":66663,"name":"Transmute: Majestic Zircon","skill":[171],"learnedAt":450,"reagents":[[35623,1],[36924,1]],"creates":[36925,1,1]}
 {"id":66664,"name":"Transmute: Eye of Zul","skill":[171],"learnedAt":450,"reagents":[[36933,3]],"creates":[36934,1,1]}
+{"id":70524,"name":"Enchanted Thorium Bar","skill":[186],"learnedAt":250,"reagents":[[12359,1],[11176,3]],"creates":[12655,1,1]}
+{"id":71969,"name":"Scrape Sticky Tar","creates":[11834,0,0]}
+{"id":73290,"name":"Repair Figurine - Demon Panther","reagents":[[52190,2]],"creates":[9718,1,1]}
 {"id":74493,"name":"Savage Leather","skill":[165],"learnedAt":435,"reagents":[[52977,4]],"creates":[52976,1,1]}
+{"id":78436,"name":"Heavy Savage Leather","skill":[165],"learnedAt":485,"reagents":[[52976,5]],"creates":[56516,1,1]}
 {"id":80269,"name":"Potion of Illusion","skill":[171],"learnedAt":460,"reagents":[[52329,3],[52985,1],[3371,1]],"creates":[58489,1,2]}
 {"id":80478,"name":"Earthen Potion","skill":[171],"learnedAt":450,"reagents":[[52984,2],[3371,1]],"creates":[58090,1,1]}
 {"id":80480,"name":"Elixir of the Naga","skill":[171],"learnedAt":455,"reagents":[[52984,1],[52985,1],[3371,1]],"creates":[58089,1,1]}
@@ -578,12 +1601,15 @@
 {"id":80482,"name":"Potion of Concentration","skill":[171],"learnedAt":465,"reagents":[[52985,2],[3371,1]],"creates":[57194,1,1]}
 {"id":80484,"name":"Elixir of the Cobra","skill":[171],"learnedAt":465,"reagents":[[52985,1],[52983,1],[3371,1]],"creates":[58092,1,1]}
 {"id":80488,"name":"Elixir of Deep Earth","skill":[171],"learnedAt":475,"reagents":[[52986,2],[3371,1]],"creates":[58093,1,1]}
+{"id":80490,"name":"Mighty Rejuvenation Potion","skill":[171],"learnedAt":475,"reagents":[[52988,2],[52329,1],[3371,1]],"creates":[57193,1,1]}
 {"id":80491,"name":"Elixir of Impossible Accuracy","skill":[171],"learnedAt":480,"reagents":[[52983,1],[52986,1],[3371,1]],"creates":[58094,1,1]}
 {"id":80492,"name":"Prismatic Elixir","skill":[171],"learnedAt":480,"reagents":[[52983,1],[52988,1],[3371,1]],"creates":[58143,1,1]}
 {"id":80493,"name":"Elixir of Mighty Speed","skill":[171],"learnedAt":490,"reagents":[[52984,1],[52987,1],[3371,1]],"creates":[58144,1,1]}
+{"id":80494,"name":"Mythical Mana Potion","skill":[171],"learnedAt":485,"reagents":[[52983,1],[52988,1],[3371,1]],"creates":[57192,1,1]}
 {"id":80495,"name":"Potion of the Tol'vir","skill":[171],"learnedAt":485,"reagents":[[52984,1],[52988,1],[3371,1]],"creates":[58145,1,1]}
 {"id":80496,"name":"Golemblood Potion","skill":[171],"learnedAt":490,"reagents":[[52329,1],[52986,1],[3371,1]],"creates":[58146,1,1]}
 {"id":80497,"name":"Elixir of the Master","skill":[171],"learnedAt":495,"reagents":[[52987,1],[52986,1],[3371,1]],"creates":[58148,1,1]}
+{"id":80498,"name":"Mythical Healing Potion","skill":[171],"learnedAt":495,"reagents":[[52987,1],[3371,1]],"creates":[57191,1,1]}
 {"id":80719,"name":"Flask of Steelskin","skill":[171],"learnedAt":500,"reagents":[[52329,8],[52983,8],[52987,8],[3371,1]],"creates":[58085,1,1]}
 {"id":80720,"name":"Flask of the Draconic Mind","skill":[171],"learnedAt":505,"reagents":[[52329,8],[52985,8],[52987,8],[3371,1]],"creates":[58086,1,1]}
 {"id":80721,"name":"Flask of the Winds","skill":[171],"learnedAt":510,"reagents":[[52329,8],[52985,8],[52988,8],[3371,1]],"creates":[58087,1,1]}
@@ -601,6 +1627,7 @@
 {"id":102366,"name":"Mist-Touched Leather","skill":[165],"learnedAt":525,"reagents":[[72162,4]],"creates":[72120,1,1]}
 {"id":102698,"name":"Heavy Windwool Bandage","skill":[129],"learnedAt":550,"reagents":[[72988,3]],"creates":[72986,1,1]}
 {"id":102699,"name":"Heavy Windwool Bandage","skill":[129],"learnedAt":600,"reagents":[[72988,2]],"creates":[72986,1,1]}
+{"id":102781,"name":"Recover Stolen Treats","creates":[17662,0,0]}
 {"id":103848,"name":"Lesser Mysterious Essence","creates":[74250,3,3]}
 {"id":103850,"name":"Create Ethereal Shard","reagents":[[74252,2]],"creates":[74247,1,1]}
 {"id":104298,"name":"Charbroiled Tiger Steak","skill":[185],"learnedAt":525,"reagents":[[74833,1]],"creates":[74642,1,1]}
@@ -611,6 +1638,13 @@
 {"id":104312,"name":"Chun Tian Spring Rolls","skill":[185],"learnedAt":575,"reagents":[[74662,1],[74860,5],[74833,5],[74844,25]],"creates":[74656,10,10]}
 {"id":105190,"name":"Pandaren Banquet","skill":[185],"learnedAt":600,"reagents":[[74853,1],[74863,10],[74833,10],[74849,50]],"creates":[74919,10,10]}
 {"id":105194,"name":"Great Pandaren Banquet","skill":[185],"learnedAt":600,"reagents":[[74853,1],[74863,20],[74833,20],[74849,100]],"creates":[75016,10,10]}
+{"id":106947,"name":"Rigid River's Heart","skill":[755],"learnedAt":550,"reagents":[[76138,1]],"creates":[76636,1,1]}
+{"id":106948,"name":"Stormy River's Heart","skill":[755],"learnedAt":550,"reagents":[[76138,1]],"creates":[76637,1,1]}
+{"id":106949,"name":"Sparkling River's Heart","skill":[755],"learnedAt":550,"reagents":[[76138,1]],"creates":[76638,1,1]}
+{"id":106953,"name":"Misty Wild Jade","skill":[755],"learnedAt":535,"reagents":[[76139,1]],"creates":[76640,1,1]}
+{"id":106954,"name":"Piercing Wild Jade","skill":[755],"learnedAt":535,"reagents":[[76139,1]],"creates":[76641,1,1]}
+{"id":106955,"name":"Lightning Wild Jade","skill":[755],"learnedAt":535,"reagents":[[76139,1]],"creates":[76642,1,1]}
+{"id":106956,"name":"Sensei's Wild Jade","skill":[755],"learnedAt":535,"reagents":[[76139,1]],"creates":[76643,1,1]}
 {"id":107693,"name":"Accurate Imperial Amethyst","skill":[755],"learnedAt":545,"reagents":[[76141,1]],"creates":[76681,1,1]}
 {"id":107694,"name":"Defender's Imperial Amethyst","skill":[755],"learnedAt":545,"reagents":[[76141,1]],"creates":[76690,1,1]}
 {"id":107695,"name":"Etched Imperial Amethyst","skill":[755],"learnedAt":545,"reagents":[[76141,1]],"creates":[76684,1,1]}
@@ -656,6 +1690,7 @@
 {"id":107736,"name":"Willful Vermilion Onyx","skill":[755],"learnedAt":535,"reagents":[[76140,1]],"creates":[76677,1,1]}
 {"id":107740,"name":"Nimble Wild Jade","skill":[755],"learnedAt":535,"reagents":[[76139,1]],"creates":[93705,1,1]}
 {"id":109659,"name":"Cooking","creates":[5478,1,1]}
+{"id":111857,"name":"Darkmoon Card Creation","creates":[19267,0,0]}
 {"id":114751,"name":"Alchemist's Rejuvenation","skill":[171],"learnedAt":500,"reagents":[[3371,1],[72234,1]],"creates":[76094,1,1]}
 {"id":114752,"name":"Master Healing Potion","skill":[171],"learnedAt":500,"reagents":[[3371,1],[72234,1]],"creates":[76097,1,1]}
 {"id":114753,"name":"Potion of the Mountains","skill":[171],"learnedAt":525,"reagents":[[3371,1],[72234,1],[72237,1]],"creates":[76090,1,1]}
@@ -742,3 +1777,4 @@
 {"id":141659,"name":"Create Snow Lily","reagents":[[97622,9]],"creates":[79010,1,1]}
 {"id":141660,"name":"Create Fool's Cap","reagents":[[97623,9]],"creates":[79011,1,1]}
 {"id":149087,"name":"Create Sha Crystal","reagents":[[105718,2]],"creates":[74248,1,1]}
+{"id":354649,"name":"Grant Battleground Marks","creates":[20560,100,100]}
