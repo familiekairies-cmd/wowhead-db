@@ -1611,6 +1611,7 @@
 {"id":9022,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":2,"category":1637}
 {"id":9023,"name":"The Perfect Poison","level":60,"reqLevel":60,"side":3,"category":1377}
 {"id":9025,"name":"Morgan's Discovery","level":60,"reqLevel":1,"side":1,"category":-1004}
+{"id":9029,"name":"A Bubbling Cauldron","level":60,"reqLevel":1,"side":3,"category":0}
 {"id":9034,"name":"Dreadnaught Breastplate","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9036,"name":"Dreadnaught Legplates","level":60,"reqLevel":60,"side":3,"category":3456}
 {"id":9037,"name":"Dreadnaught Helmet","level":60,"reqLevel":60,"side":3,"category":3456}
@@ -1960,6 +1961,7 @@
 {"id":86614,"name":"Silver of the Waves","level":20,"reqLevel":13,"side":1,"category":38}
 {"id":86758,"name":"Twisting the Knife","level":16,"reqLevel":12,"side":1,"category":38}
 {"id":86776,"name":"Ingredients for the Forge","level":30,"reqLevel":15,"side":1,"category":38}
+{"id":86777,"name":"Master Feardred","level":53,"reqLevel":47,"category":16}
 {"id":86784,"name":"Sticks and Bones","level":7,"reqLevel":4,"side":2,"category":85}
 {"id":86812,"name":"Transmuted Tincture","level":53,"reqLevel":47,"side":3,"category":16}
 {"id":86813,"name":"Potential Panacea","level":53,"reqLevel":47,"side":3,"category":16}
@@ -1987,6 +1989,7 @@
 {"id":91564,"name":"Itching for a Fixing","level":57,"reqLevel":54,"side":1,"category":616}
 {"id":91607,"name":"Pay Dirt!","level":53,"reqLevel":50,"side":2,"category":16}
 {"id":91608,"name":"Gettin' Buzzed","level":48,"reqLevel":45,"side":2,"category":16}
+{"id":91610,"name":"Winter Frontier Fishery","level":48,"reqLevel":45,"side":2,"category":16}
 {"id":91611,"name":"Deadliest Catch","level":56,"reqLevel":50,"side":2,"category":16}
 {"id":91685,"name":"Ley of the Land","level":54,"reqLevel":45,"side":2,"category":16}
 {"id":91696,"name":"Open Season","level":58,"reqLevel":54,"side":3,"category":616}
@@ -2087,6 +2090,7 @@
 {"id":93615,"name":"Kits and Cats","level":57,"reqLevel":54,"side":3,"category":616}
 {"id":93617,"name":"Prey and Predator","level":57,"reqLevel":54,"side":3,"category":616}
 {"id":93686,"name":"Kum'isha's Endeavors","level":55,"reqLevel":45,"side":1,"category":4}
+{"id":93739,"name":"Exploring the Horde","level":13,"reqLevel":7,"side":2,"category":1637}
 {"id":93746,"name":"A Firm Response","level":9,"reqLevel":4,"side":2,"category":16593}
 {"id":93759,"name":"The Bounty of Nature","level":56,"reqLevel":54,"side":3,"category":616}
 {"id":93797,"name":"Boughs in the Wind","level":10,"reqLevel":10,"side":1,"category":-161}
@@ -2094,6 +2098,7 @@
 {"id":93834,"name":"Burrow Beetles","level":57,"reqLevel":54,"category":616}
 {"id":93835,"name":"Confront Lorthuna","level":12,"reqLevel":7,"side":1,"category":16593}
 {"id":93848,"name":"Work Well Done","level":60,"reqLevel":54,"side":3,"category":616}
+{"id":93963,"name":"Exploring the Alliance","level":13,"reqLevel":7,"side":1,"category":1519}
 {"id":93971,"name":"Farholde Scouting Report","level":45,"reqLevel":36,"side":3,"category":16591}
 {"id":94003,"name":"The Skybreaker Bulwark","level":10,"reqLevel":10,"side":3,"category":-81}
 {"id":94004,"name":"Craftsman's Writ: Elixir of Ogre's Strength","level":60,"reqLevel":1,"side":3,"category":16941}
@@ -2403,6 +2408,8 @@
 {"id":96622,"name":"A Rest Without Pain","level":57,"reqLevel":54,"side":2,"category":16848}
 {"id":96674,"name":"Ewe Wandered Off","level":56,"reqLevel":54,"side":1,"category":16848}
 {"id":96676,"name":"Unsealing Blackthorne Pact","level":59,"reqLevel":54,"side":1,"category":616}
+{"id":96800,"name":"Past Due","level":38,"reqLevel":30,"side":1,"category":796}
+{"id":96812,"name":"Thicker Than Water","level":54,"reqLevel":45,"side":1,"category":16560}
 {"id":96874,"name":"This Is Spinal Axe","level":10,"reqLevel":6,"side":2,"category":14}
 {"id":96875,"name":"Beasts of Thunder Ridge","level":10,"reqLevel":6,"side":2,"category":14}
 {"id":96982,"name":"Your First Riding Kodo","level":40,"reqLevel":40,"side":2,"category":215}
@@ -2465,6 +2472,7 @@
 {"id":97448,"name":"Just Compensation","level":60,"reqLevel":58,"side":1,"category":1537}
 {"id":97449,"name":"Anthion's Parting Words","level":60,"reqLevel":58,"side":1,"category":1537}
 {"id":97450,"name":"Saving the Best for Last","level":60,"reqLevel":58,"side":1,"category":1537}
+{"id":97485,"name":"Traditions of the Bluff","level":10,"reqLevel":3,"side":2,"category":1638}
 {"id":97490,"name":"Halt the Hail","level":60,"reqLevel":56,"side":3,"category":616}
 {"id":97530,"name":"Dunemaul Dues","level":47,"reqLevel":40,"side":3,"category":440}
 {"id":97558,"name":"Hides for the Forsaken","level":11,"reqLevel":6,"side":2,"category":85}
@@ -2530,14 +2538,17 @@
 {"id":99036,"name":"The Path of Frost","level":60,"reqLevel":60,"side":3,"category":616}
 {"id":99039,"name":"The Path of Frost","level":60,"reqLevel":60,"side":3,"category":616}
 {"id":99042,"name":"The Path of Frost","level":60,"reqLevel":60,"side":3,"category":616}
+{"id":99052,"name":"Threat from Below","level":11,"reqLevel":8,"side":2,"category":14}
 {"id":99053,"name":"Escaping Ban'ethil","level":10,"reqLevel":4,"side":1,"category":141}
 {"id":99082,"name":"The High Chieftain","level":11,"reqLevel":4,"side":2,"category":215}
 {"id":99108,"name":"Sparring Match","level":6,"reqLevel":4,"side":2,"category":215}
+{"id":99123,"name":"Lost in the Shadows","level":8,"reqLevel":4,"side":2,"category":14}
 {"id":99130,"name":"An Enticing Offer","level":7,"reqLevel":4,"side":1,"category":12}
 {"id":99143,"name":"Bottles and Baubles","level":7,"reqLevel":4,"side":1,"category":12}
 {"id":99145,"name":"A Winter Veil Gift","level":1,"reqLevel":1,"category":-22}
 {"id":99156,"name":"Rear Guard Patrol","level":13,"reqLevel":10,"side":2,"category":85}
 {"id":99161,"name":"Rime's Wrath","level":8,"reqLevel":5,"side":1,"category":1}
+{"id":99187,"name":"The Reliquary of Tyr","level":58,"reqLevel":50,"side":2,"category":-141}
 {"id":99210,"name":"An Epic Ride","level":60,"reqLevel":60,"side":1,"category":1}
 {"id":99211,"name":"An Epic Ride","level":60,"reqLevel":60,"side":2,"category":85}
 {"id":99212,"name":"An Epic Ride","level":60,"reqLevel":60,"side":1,"category":1}
